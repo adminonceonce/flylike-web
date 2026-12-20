@@ -5,7 +5,7 @@ const FL = {
   async cargar() {
     if (this.datos) return this.datos;
     const r = await fetch('data/experiencias.json', { cache: 'no-store' });
-    this.datos = (await r.json()).experiencias;
+    this.todo = await r.json(); this.datos = this.todo.experiencias;
     return this.datos;
   },
   param(k) { return new URLSearchParams(location.search).get(k); },
@@ -40,6 +40,17 @@ const FL = {
       ? `<a class="volver" href="${volver}" aria-label="Volver"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4A423A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>`
       : '';
     return `<div class="banda"></div><header class="top"><div class="barra">${izq}<a class="marca" href="index.html"><img src="img/logo.png" alt=""><span>Flylike Experiences</span></a><span style="width:44px"></span></div>
-      ${volver ? '' : `<nav aria-label="Secciones"><a class="${activo === 'viajes' ? 'on' : ''}" href="index.html#viajes">Viajes</a><a class="${activo === 'exp' ? 'on' : ''}" href="index.html#experiencias">Experiencias</a><a href="index.html#como">Cómo viajamos</a><a href="https://flylikestore.com">Tienda</a></nav>`}</header>`;
+      ${volver ? '' : `<nav aria-label="Secciones"><a class="${activo === 'viajes' ? 'on' : ''}" href="index.html#viajes">Viajes</a><a class="${activo === 'exp' ? 'on' : ''}" href="index.html#experiencias">Experiencias</a><a href="index.html#como">Cómo viajamos</a><a href="index.html#viajeras">Viajeras</a><a href="https://flylikestore.com">Tienda</a></nav>`}</header>`;
   }
+};
+
+// Lista de espera: escribe en Supabase (proyecto Flylike) con la clave pública. El visitante puede anotarse pero no leer.
+FL.SB = { url: 'https://lxmovwgtfdrtkdfoknhu.supabase.co', key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx4bW92d2d0ZmRydGtkZm9rbmh1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE0ODUyMDQsImV4cCI6MjA5NzA2MTIwNH0.1Xx9Ye8Ki4Ylq9bL2XuSvj3lP6FlmF8s45DJKVH9sks' };
+FL.anotar = async (datos) => {
+  const r = await fetch(FL.SB.url + '/rest/v1/viaje_solicitudes', {
+    method: 'POST',
+    headers: { apikey: FL.SB.key, Authorization: 'Bearer ' + FL.SB.key, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+    body: JSON.stringify(Object.assign({ slug: 'guatemala', tipo: 'lista_espera', origen: 'web' }, datos))
+  });
+  if (!r.ok) throw new Error(await r.text());
 };

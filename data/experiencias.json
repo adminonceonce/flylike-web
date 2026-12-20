@@ -13,9 +13,12 @@
    "precio_regular": "",
    "cupo": 15,
    "ocupados": 0,
-   "portada": "",
-   "fotos": [],
-   "foto_pendiente": "Puebla · desfile del 5 de Mayo",
+   "portada": "img/charro/puebla__mexico__2018__-_179.jpg",
+   "fotos": [
+    "img/charro/puebla__mexico__2018__-_179.jpg",
+    "img/charro/mole_poblano_de_fiesta.jpg",
+    "img/charro/interior_del_sal_n_tenampa_2.jpg"
+   ],
    "color": "coral",
    "descripcion": "Cinco días para vivir el 5 de Mayo donde nació: el desfile desde el palco principal, los lugares de la batalla contados por un historiador, Cholula, el pulque, la talavera y una cena con sorpresa. La última noche, Ciudad de México y fiesta en el Tenampa.",
    "incluye": [
@@ -41,7 +44,7 @@
      "fecha": "Día 1 · 2 may",
      "lugar": "Puebla",
      "titulo": "Llegada y la Puebla de la batalla",
-     "foto": "",
+     "foto": "img/charro/puebla__mexico__2018__-_179.jpg",
      "momentos": [
       {
        "franja": "Mañana",
@@ -89,7 +92,7 @@
      "fecha": "Día 4 · 5 may",
      "lugar": "Puebla",
      "titulo": "¡5 de Mayo!",
-     "foto": "",
+     "foto": "img/charro/mole_poblano_de_fiesta.jpg",
      "momentos": [
       {
        "franja": "Mañana",
@@ -109,7 +112,7 @@
      "fecha": "Día 5 · 6 may",
      "lugar": "Ciudad de México",
      "titulo": "Ciudad de México y el Tenampa",
-     "foto": "",
+     "foto": "img/charro/interior_del_sal_n_tenampa_2.jpg",
      "momentos": [
       {
        "franja": "Mañana",
@@ -128,14 +131,16 @@
    ],
    "anfitrionas": [
     {
-     "nombre": "El Charro",
-     "ig": "[@ por confirmar]",
-     "foto": ""
+     "nombre": "El Charro González",
+     "ig": "@soyelcharromexican",
+     "foto": "",
+     "ig_url": "https://www.instagram.com/soyelcharromexican/"
     }
    ],
    "acceso": "recomendacion",
-   "anfitrion": "El Charro",
-   "estado": "nuevo"
+   "anfitrion": "El Charro González",
+   "estado": "nuevo",
+   "creditos": "Fotos de Wikimedia Commons (CC BY-SA): Another Believer, Pabliotecario, ProtoplasmaKid. Fotos provisionales, por cambiar."
   },
   {
    "slug": "grito-cdmx-charro",
@@ -149,9 +154,10 @@
    "precio_regular": "",
    "cupo": 15,
    "ocupados": 0,
-   "portada": "",
-   "fotos": [],
-   "foto_pendiente": "Zócalo · noche del Grito",
+   "portada": "img/charro/interior_del_sal_n_tenampa_2.jpg",
+   "fotos": [
+    "img/charro/interior_del_sal_n_tenampa_2.jpg"
+   ],
    "color": "menta",
    "descripcion": "Las fiestas patrias desde dentro: un historiador te cuenta la Independencia en el Centro Histórico, haces tu propio alebrije, conoces el arte de los toritos de fuego y vives la noche del 15 de septiembre con el Charro, para cerrar en el Tenampa.",
    "incluye": [
@@ -239,7 +245,7 @@
      "fecha": "Día 5 · 17 sep",
      "lugar": "Garibaldi",
      "titulo": "Ruta en bus y el Tenampa",
-     "foto": "",
+     "foto": "img/charro/interior_del_sal_n_tenampa_2.jpg",
      "momentos": [
       {
        "franja": "Tarde",
@@ -254,14 +260,16 @@
    ],
    "anfitrionas": [
     {
-     "nombre": "El Charro",
-     "ig": "[@ por confirmar]",
-     "foto": ""
+     "nombre": "El Charro González",
+     "ig": "@soyelcharromexican",
+     "foto": "",
+     "ig_url": "https://www.instagram.com/soyelcharromexican/"
     }
    ],
    "acceso": "recomendacion",
-   "anfitrion": "El Charro",
-   "estado": "nuevo"
+   "anfitrion": "El Charro González",
+   "estado": "nuevo",
+   "creditos": "Fotos de Wikimedia Commons (CC BY-SA): ProtoplasmaKid. Fotos provisionales, por cambiar."
   },
   {
    "slug": "dia-de-muertos-charro",
@@ -277,9 +285,11 @@
    "ocupados": 0,
    "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/mexico-originario/1789613715205_fys9u.jpg",
    "fotos": [
-    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/mexico-originario/1789613715205_fys9u.jpg"
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/mexico-originario/1789613715205_fys9u.jpg",
+    "img/charro/d_a_de_muertos_en_mixquic_i.jpg",
+    "img/charro/altar_de_d_a_de_muertos_iglesia_de_mixquic.jpg",
+    "img/charro/d_a_de_muertos_en_mixquic_x.jpg"
    ],
-   "foto_pendiente": "",
    "color": "lila",
    "descripcion": "La fiesta más mexicana, vivida con familias que la celebran: ofrendas, cementerios iluminados, pan de muerto y calaveritas, con el Charro como anfitrión y una cena con sorpresa.",
    "incluye": [
@@ -303,7 +313,7 @@
      "fecha": "Día 1 · 30 oct",
      "lugar": "Ciudad de México",
      "titulo": "Bienvenida entre ofrendas",
-     "foto": "",
+     "foto": "img/charro/altar_de_d_a_de_muertos_iglesia_de_mixquic.jpg",
      "momentos": [
       {
        "franja": "Tarde",
@@ -335,7 +345,7 @@
      "fecha": "Día 3 · 1 nov",
      "lugar": "Mixquic",
      "titulo": "La noche de Mixquic",
-     "foto": "",
+     "foto": "img/charro/d_a_de_muertos_en_mixquic_i.jpg",
      "momentos": [
       {
        "franja": "Tarde",
@@ -351,7 +361,7 @@
      "fecha": "Día 4 · 2 nov",
      "lugar": "Puebla",
      "titulo": "Las ofrendas monumentales",
-     "foto": "",
+     "foto": "img/charro/d_a_de_muertos_en_mixquic_x.jpg",
      "momentos": [
       {
        "franja": "Día",
@@ -363,7 +373,7 @@
      "fecha": "Día 5 · 3 nov",
      "lugar": "Ciudad de México",
      "titulo": "Despedida en el Tenampa",
-     "foto": "",
+     "foto": "img/charro/interior_del_sal_n_tenampa_2.jpg",
      "momentos": [
       {
        "franja": "Tarde",
@@ -378,14 +388,16 @@
    ],
    "anfitrionas": [
     {
-     "nombre": "El Charro",
-     "ig": "[@ por confirmar]",
-     "foto": ""
+     "nombre": "El Charro González",
+     "ig": "@soyelcharromexican",
+     "foto": "",
+     "ig_url": "https://www.instagram.com/soyelcharromexican/"
     }
    ],
    "acceso": "recomendacion",
-   "anfitrion": "El Charro",
-   "estado": "nuevo"
+   "anfitrion": "El Charro González",
+   "estado": "nuevo",
+   "creditos": "Portada de Flylike; resto de Wikimedia Commons (CC BY-SA): J Mndz, PataDePerra, ProtoplasmaKid. Fotos provisionales, por cambiar."
   },
   {
    "slug": "guatemala-oct26",
@@ -417,7 +429,16 @@
     }
    ],
    "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala-oct26/1789624637464_2e1bw_lago_atitlan_v.jpg",
-   "fotos": [],
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789624588369_vaw5g_1789624466306_ws8mb_lago_atitlan_h_h.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605064739_ed2pd.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605022968_fuz64.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789606056951_ll1yn.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789606847072_ibsjx.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789608805622_0h2le.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609015229_ref04.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609688589_n6v05.jpg"
+   ],
    "descripcion": "Antigua · Chichicastenango · Chontalá · Lago Atitlán · Ciudad de",
    "incluye": [
     "Traslados aeropuerto–hotel–aeropuerto (con el itinerario de vuelos sugerido) y transporte en",
@@ -439,7 +460,7 @@
      "fecha": "Jue 25 feb",
      "lugar": "Antigua",
      "titulo": "Llegada y cena de bienvenida",
-     "foto": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605064739_ed2pd.jpg",
      "momentos": [
       {
        "franja": "Tarde",
@@ -459,7 +480,7 @@
      "fecha": "Vie 26 feb",
      "lugar": "Antigua",
      "titulo": "Recorrido con guía local",
-     "foto": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605022968_fuz64.jpg",
      "momentos": [
       {
        "franja": "Mañana",
@@ -479,7 +500,7 @@
      "fecha": "Sáb 27 feb",
      "lugar": "San Juan del Obispo",
      "titulo": "Con Olga Reiche",
-     "foto": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789606056951_ll1yn.jpg",
      "momentos": [
       {
        "franja": "Mañana",
@@ -503,7 +524,7 @@
      "fecha": "Dom 28 feb",
      "lugar": "Chichicastenango",
      "titulo": "Textiles con memoria",
-     "foto": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789606847072_ibsjx.jpg",
      "momentos": [
       {
        "franja": "Madrugada",
@@ -523,7 +544,7 @@
      "fecha": "Lun 1 mar",
      "lugar": "Chontalá",
      "titulo": "Con Manuela y Pascuala",
-     "foto": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789608805622_0h2le.jpg",
      "momentos": [
       {
        "franja": "Mañana",
@@ -547,7 +568,7 @@
      "fecha": "Mar 2 mar",
      "lugar": "Panajachel (Lago Atitlán)",
      "titulo": "El lago más bello del mundo",
-     "foto": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609015229_ref04.jpg",
      "momentos": [
       {
        "franja": "Mañana",
@@ -563,7 +584,7 @@
      "fecha": "Mié 3 mar",
      "lugar": "Palopó",
      "titulo": "Murales y cerámica",
-     "foto": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609688589_n6v05.jpg",
      "momentos": [
       {
        "franja": "Mañana",
@@ -583,7 +604,7 @@
      "fecha": "Jue 4 mar",
      "lugar": "San Juan La Laguna",
      "titulo": "Sabores del lago",
-     "foto": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789610401846_msz08.jpg",
      "momentos": [
       {
        "franja": "Mañana",
@@ -603,7 +624,7 @@
      "fecha": "Vie 5 mar",
      "lugar": "San Lucas Tolimán",
      "titulo": "Dos talleres",
-     "foto": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789610849456_iqndm.jpg",
      "momentos": [
       {
        "franja": "Mañana",
@@ -627,7 +648,7 @@
      "fecha": "Sáb 6 mar",
      "lugar": "Reserva / Ciudad de Guatemala",
      "titulo": "El ave nacional",
-     "foto": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789611376007_ivo4l.jpg",
      "momentos": [
       {
        "franja": "Madrugada",
@@ -651,7 +672,7 @@
      "fecha": "Dom 7 mar",
      "lugar": "Aeropuerto",
      "titulo": "Fin del recorrido",
-     "foto": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789612425876_bvbkk.jpg",
      "momentos": [
       {
        "franja": "Mañana",
@@ -1637,5 +1658,113 @@
    "color": "coral",
    "foto_pendiente": ""
   }
- ]
+ ],
+ "testimonios": [
+  {
+   "nombre": "Lilian",
+   "pais": "Colombia",
+   "comentario": "Quedé muy contenta con el taller y el resultado de mi faja bordada!",
+   "viaje": "Taller de Bordado",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790567971836_8hwiu_IMG_8912.jpeg"
+  },
+  {
+   "nombre": "Laura",
+   "pais": "Guatemala",
+   "comentario": "Un taller hermoso que despierta la creatividad y nos conecta entre mujeres con la tradición de nuestro bordado guatemalteco. Conecté con una habilidad que desconocía y hoy mi faja la uso como strap de bolso!",
+   "viaje": "Taller de Bordado",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790733254331_gvy22_a604adaa-8f57-44b4-9766-ec73fb284b22.jpeg"
+  },
+  {
+   "nombre": "Susana Herrera",
+   "pais": "España",
+   "comentario": "Marianela! Quería escribirte para darte las gracias por el día tan estupendo que pasamos. La organización fue perfecta y me encantó visitar un rinconcito más de Guate. Fue toda una suerte poder ir a donde tus proveedoras, tener guía y poder compartir en casa de Pascuala. Espero que podamos coincidir en otra ocasión, te mando un abrazo muy fuerte 🥰💙",
+   "viaje": "Day Trip Chichicastenango",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1792471695924_ecews_WhatsApp_Image_2026-10-19_at_22.28.32.jpeg"
+  },
+  {
+   "nombre": "Nicky",
+   "pais": "Guatemala",
+   "comentario": "Amé Chichi Marianela de verdad ese caldo con las Pascualas de mis mejores experiencias!",
+   "viaje": "Day Trip Chichicastenango",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1792472507689_qpp88_IMG_8991.jpeg"
+  },
+  {
+   "nombre": "Karen",
+   "pais": "Guatemala",
+   "comentario": "Comparto algunas fotos. Que gusto conocerlas y haber compartido este viajecito ✨🙌🏻 Lindo todo lo que se puede crear y que nuestra bella Guate sea de inspiración 😊✨",
+   "viaje": "Day Trip Chichicastenango",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1792472786414_n0haa_5b27a6fd-fdf5-41f9-94e4-87e2907ea061.jpeg"
+  },
+  {
+   "nombre": "Katerin",
+   "pais": "Guatemala",
+   "comentario": "Muy bonita experiencia fue un gusto conocerlas chicas 💯🫶🏻✨️gracias por todo!!!✨️😉",
+   "viaje": "Day Trip Chichicastenango",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1792473244549_x4g6l_c4c33987-f49a-4dc8-972d-0cdd4e18162b.jpeg"
+  },
+  {
+   "nombre": "Melania",
+   "pais": "República Dominicana",
+   "comentario": "Gracias por todo , espero que todas hayan llegado con bien, muy linda experiencia!",
+   "viaje": "Day Trip Chichicastenango",
+   "foto": ""
+  },
+  {
+   "nombre": "Lilian",
+   "pais": "Colombia",
+   "comentario": "Una experiencia muy linda y todas con una energía preciosa! Espero poder seguir en contacto! Disfruten sus compras!!",
+   "viaje": "Day Trip Chichicastenango",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1792473334145_aa2pj_0bf2f71c-9e4b-49cf-99b2-2ab9d70f4911.jpeg"
+  },
+  {
+   "nombre": "Ana Rocio",
+   "pais": "Guatemala",
+   "comentario": "Muchas gracias por todas las consideraciones y detalles! Y sobre todo a Marianella por querer tanto a nuestro país y nuestra gente ❤️",
+   "viaje": "Day Trip Chichicastenango",
+   "foto": ""
+  },
+  {
+   "nombre": "Aurora",
+   "pais": "Guatemala",
+   "comentario": "Muy bello todo! Un gusto conocerlas a todas! ✨",
+   "viaje": "Day Trip Chichicastenango",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1792473837197_mb9dy_66a73607-eeda-4005-9931-7b2fc044338a.jpeg"
+  },
+  {
+   "nombre": "Karen",
+   "pais": "Guatemala",
+   "comentario": "Qué linda experiencia me encantaron!  Fue un gusto enorme compartir con todas! 🥰 Karen",
+   "viaje": "Taller Flylike",
+   "foto": ""
+  },
+  {
+   "nombre": "Maria",
+   "pais": "Guatemala",
+   "comentario": "Gracias por la hermosa experiencias y por compartir las fotos",
+   "viaje": "Taller Flylike",
+   "foto": ""
+  },
+  {
+   "nombre": "Julieta",
+   "pais": "Guatemala",
+   "comentario": "Disfruté muchísimo la actividad, fue una experiencia hermosa y muy especial. De verdad recomiendo el taller de bordado, me encantó todo: el ambiente, la dedicación y la calidez con que lo organizan. Los felicito por todo lo que están haciendo, se nota el cariño y el compromiso. Julieta",
+   "viaje": "Taller Flylike",
+   "foto": ""
+  },
+  {
+   "nombre": "Cecilia",
+   "pais": "Argentina",
+   "comentario": "Maravilloso, todo divino! Ame las fajas de guatemala y la molderia de los chalecos es impecable. Calce perfecto. Lo recomiendo 100%",
+   "viaje": "Taller Flylike",
+   "foto": ""
+  },
+  {
+   "nombre": "Mariana",
+   "pais": "Argentina",
+   "comentario": "El taller estuvo genial, hermosas las guardas guatemaltecas! Gracias por enseñarme este mundo creativo!",
+   "viaje": "Taller Flylike",
+   "foto": ""
+  }
+ ],
+ "prensa": []
 }

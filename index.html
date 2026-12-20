@@ -29,7 +29,22 @@
       <li>Aparta tu lugar con la seña. Si nadie te recomienda, te escribimos por WhatsApp.</li>
     </ol>
   </section>
-  <footer class="bloque nota" style="color:var(--suave)">Flylike · accesorios hechos a mano con artesanas de Guatemala y Argentina · <a href="https://flylikestore.com">flylikestore.com</a></footer>
+  <section id="viajeras">
+    <div class="seccion"><h2>Lo que dicen las viajeras</h2><span class="eyebrow">Testimonios reales</span></div>
+    <div class="testis" id="testis"></div>
+  </section>
+  <section id="prensa" class="bloque" hidden>
+    <div class="eyebrow" style="text-align:center;margin-bottom:12px">Nos mencionaron en</div>
+    <div class="prensa" id="prensaLogos"></div>
+  </section>
+  <footer class="pie-web">
+    <div class="pie-cols">
+      <div><b>Viajes</b><a href="index.html#viajes">Próximos viajes</a><a href="index.html#como">Cómo se reserva</a></div>
+      <div><b>Experiencias</b><a href="index.html#experiencias">Talleres y day trips</a><a href="index.html#viajeras">Testimonios</a></div>
+      <div><b>Flylike</b><a href="https://flylikestore.com">Tienda</a><a href="https://www.instagram.com/flylikestore/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+    <div class="nota">Flylike · accesorios y viajes hechos a mano con artesanas de Guatemala y Argentina</div>
+  </footer>
 </main>
 <script src="fl.js"></script>
 <script>
@@ -39,13 +54,13 @@
   const viajes = d.filter(FL.esViaje).sort((a, b) => FL.agotado(a) - FL.agotado(b));
   const otras = d.filter(x => !FL.esViaje(x)).sort((a, b) => FL.agotado(a) - FL.agotado(b));
   document.getElementById('historias').innerHTML = viajes.filter(v => !FL.agotado(v)).map(v =>
-    `<a class="historia" href="viaje.html?v=${v.slug}"><div class="aro">${FL.foto(v, '', '')}</div>${FL.e(v.anfitrion === 'El Charro' ? v.titulo.replace(/ con el Charro/i, '').replace(/^El |^La /, '') : 'Guatemala')}</a>`).join('');
+    `<a class="historia" href="viaje.html?v=${v.slug}"><div class="aro">${FL.foto(v, '', '')}</div>${FL.e(/charro/i.test(v.anfitrion || '') ? v.titulo.replace(/ con el Charro/i, '').replace(/^El |^La /, '') : 'Guatemala')}</a>`).join('');
   document.getElementById('feed').innerHTML = viajes.map(v => {
     const et = FL.etiqueta(v);
     const host = (v.anfitrionas || [])[0] || {};
     return `<a class="post" href="viaje.html?v=${v.slug}">
       ${FL.foto(v, 'media')}<div class="velo"></div>
-      <div class="quien">${host.foto ? `<img src="${FL.e(host.foto)}" alt="">` : '<i></i>'}<span>${FL.e(v.anfitrion === 'El Charro' ? 'El Charro' : '@flylikebuttterfly')}</span></div>
+      <div class="quien">${host.foto ? `<img src="${FL.e(host.foto)}" alt="">` : '<i></i>'}<span>${FL.e(host.ig && !host.ig.startsWith('[') ? host.ig : '@flylikestore')}</span></div>
       ${et ? `<span class="etq">${FL.e(et)}</span>` : ''}
       <div class="pie"><span class="eyebrow" style="color:#fff">${FL.e(v.lugar || 'Guatemala')} · ${FL.e(v.duracion)}</span>
         <h2>${FL.e(v.titulo)}</h2>
@@ -53,6 +68,12 @@
   }).join('');
   document.getElementById('rejilla').innerHTML = otras.map(x =>
     `<a class="celda" href="viaje.html?v=${x.slug}">${FL.foto(x)}<b>${FL.e(x.titulo)}</b>${FL.agotado(x) ? '<span class="agot">Agotado</span>' : ''}</a>`).join('');
+  const T = FL.todo.testimonios || [];
+  document.getElementById('testis').innerHTML = T.map(t => `<figure class="testi">${t.foto ? `<img src="${FL.e(t.foto)}" alt="" loading="lazy">` : ''}
+    <blockquote>«${FL.e(t.comentario)}»</blockquote><figcaption><b>${FL.e(t.nombre)}</b>${t.pais ? ' · ' + FL.e(t.pais) : ''}<small>${FL.e(t.viaje)}</small></figcaption></figure>`).join('');
+  const P = FL.todo.prensa || [];
+  if (P.length) { document.getElementById('prensa').hidden = false;
+    document.getElementById('prensaLogos').innerHTML = P.map(p => `<a href="${FL.e(p.url || '#')}" target="_blank" rel="noopener">${p.logo ? `<img src="${FL.e(p.logo)}" alt="${FL.e(p.medio)}">` : FL.e(p.medio)}</a>`).join(''); }
 })();
 </script>
 </body>
