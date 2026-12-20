@@ -6,6 +6,7 @@ const FL = {
     if (this.datos) return this.datos;
     const r = await fetch('data/experiencias.json', { cache: 'no-store' });
     this.todo = await r.json(); this.datos = this.todo.experiencias;
+    try { await this.envivo(this.datos); } catch (e) { console.warn('Panel no disponible, uso data/experiencias.json', e); }
     return this.datos;
   },
   param(k) { return new URLSearchParams(location.search).get(k); },
@@ -53,4 +54,38 @@ FL.anotar = async (datos) => {
     body: JSON.stringify(Object.assign({ slug: 'guatemala', tipo: 'lista_espera', origen: 'web' }, datos))
   });
   if (!r.ok) throw new Error(await r.text());
+};
+
+// Lo que Marianela edita en su panel (editor de viajes y experiencias, tabla viaje_landing) se ve aquí al momento.
+// Los viajes que no están en el panel (los del Charro) salen de data/experiencias.json.
+FL.envivo = async (lista) => {
+  const r = await fetch(FL.SB.url + '/rest/v1/viaje_landing?select=slug,tipo,titulo_hub,resumen,portada,publicado,data', {
+    headers: { apikey: FL.SB.key, Authorization: 'Bearer ' + FL.SB.key }, cache: 'no-store' });
+  if (!r.ok) throw new Error('viaje_landing ' + r.status);
+  const filas = await r.json();
+  const txt = h => { const d = document.createElement('div'); d.innerHTML = String(h || '').replace(/<\/(p|li|div)>|<br\s*\/?>/gi, '\n'); return d.textContent.replace(/\n{3,}/g, '\n\n').trim(); };
+  const arr = a => Array.isArray(a) ? a.map(txt).filter(Boolean) : null;
+  const ocultos = new Set();
+  for (const f of filas) {
+    const x = lista.find(e => e.slug === f.slug); if (!x) continue;
+    if (f.publicado === false) { ocultos.add(f.slug); continue; }
+    const d = f.data || {};
+    if (f.titulo_hub || d.titulo) x.titulo = (f.titulo_hub || d.titulo).trim();
+    if (d.subtitulo || f.resumen) x.subtitulo = (d.subtitulo || f.resumen).trim();
+    if (d.fechas) x.fechas = d.fechas;
+    if (f.portada || d.hero_foto) x.portada = f.portada || d.hero_foto;
+    if (Array.isArray(d.galeria) && d.galeria.length) x.fotos = d.galeria;
+    if (arr(d.incluye)) x.incluye = arr(d.incluye);
+    if (arr(d.no_incluye)) x.no_incluye = arr(d.no_incluye);
+    if (d.descripcion) x.descripcion = txt(d.descripcion);
+    if (d.duracion || d.card_dias) x.duracion = d.duracion || d.card_dias;
+    if (d.card_estado) x.estado = d.card_estado;
+    if (x.tipo !== 'viaje' && typeof d.precio === 'number') x.precio = 'Q ' + d.precio.toLocaleString('es-GT');
+    if (Array.isArray(d.dias) && d.dias.length) x.dias = d.dias.map((y, i) => ({
+      fecha: y.fecha || '', lugar: y.lugar || '', titulo: y.titulo || y.lugar || '', foto: y.foto || (x.dias && x.dias[i] && x.dias[i].foto) || '',
+      momentos: (y.momentos || []).map(m => ({ franja: m.franja || '', texto: txt(m.texto) })).filter(m => m.texto) }));
+  }
+  const vistos = new Set(filas.map(f => f.slug));
+  // lo que en el panel está despublicado o ya no existe, no se muestra
+  for (let i = lista.length - 1; i >= 0; i--) if (ocultos.has(lista[i].slug) || (lista[i].panel && !vistos.has(lista[i].slug))) lista.splice(i, 1);
 };

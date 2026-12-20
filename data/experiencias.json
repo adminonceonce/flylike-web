@@ -140,7 +140,8 @@
    "acceso": "recomendacion",
    "anfitrion": "El Charro González",
    "estado": "nuevo",
-   "creditos": "Fotos de Wikimedia Commons (CC BY-SA): Another Believer, Pabliotecario, ProtoplasmaKid. Fotos provisionales, por cambiar."
+   "creditos": "Fotos de Wikimedia Commons (CC BY-SA): Another Believer, Pabliotecario, ProtoplasmaKid. Fotos provisionales, por cambiar.",
+   "panel": false
   },
   {
    "slug": "grito-cdmx-charro",
@@ -269,7 +270,8 @@
    "acceso": "recomendacion",
    "anfitrion": "El Charro González",
    "estado": "nuevo",
-   "creditos": "Fotos de Wikimedia Commons (CC BY-SA): ProtoplasmaKid. Fotos provisionales, por cambiar."
+   "creditos": "Fotos de Wikimedia Commons (CC BY-SA): ProtoplasmaKid. Fotos provisionales, por cambiar.",
+   "panel": false
   },
   {
    "slug": "dia-de-muertos-charro",
@@ -397,7 +399,8 @@
    "acceso": "recomendacion",
    "anfitrion": "El Charro González",
    "estado": "nuevo",
-   "creditos": "Portada de Flylike; resto de Wikimedia Commons (CC BY-SA): J Mndz, PataDePerra, ProtoplasmaKid. Fotos provisionales, por cambiar."
+   "creditos": "Portada de Flylike; resto de Wikimedia Commons (CC BY-SA): J Mndz, PataDePerra, ProtoplasmaKid. Fotos provisionales, por cambiar.",
+   "panel": false
   },
   {
    "slug": "guatemala-oct26",
@@ -441,18 +444,18 @@
    ],
    "descripcion": "Antigua · Chichicastenango · Chontalá · Lago Atitlán · Ciudad de",
    "incluye": [
-    "Traslados aeropuerto–hotel–aeropuerto (con el itinerario de vuelos sugerido) y transporte en",
-    "3 noches Antigua · 2 Chichicastenango · 3 Panajachel · 1 San Lucas Tolimán · 1 Ciudad de",
-    "10 desayunos y 9",
-    "5 talleres creativos + excursión del",
-    "Cena de bienvenida y cena de",
-    "Kit de regalitos (¡incluye riñonera de",
-    "Asistencia personalizada antes y durante el"
+    "Traslados aeropuerto–hotel–aeropuerto (con el itinerario de vuelos sugerido) y transporte en lancha.",
+    "3 noches Antigua · 2 Chichicastenango · 3 Panajachel · 1 San Lucas Tolimán · 1 Ciudad de Guatemala.",
+    "10 desayunos y 9 almuerzos.",
+    "5 talleres creativos + excursión del Quetzal.",
+    "Cena de bienvenida y cena de despedida.",
+    "Kit de regalitos (¡incluye riñonera de Flylike!).",
+    "Asistencia personalizada antes y durante el viaje."
    ],
    "no_incluye": [
     "Aéreos.",
-    "Comidas no mencionadas en el",
-    "Seguro de",
+    "Comidas no mencionadas en el itinerario.",
+    "Seguro de viaje.",
     "Propinas."
    ],
    "dias": [
@@ -706,7 +709,8 @@
    "anfitrion": "Marianela",
    "estado": "sold_out",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "guatemala",
@@ -747,18 +751,18 @@
    ],
    "descripcion": "Antigua · Chichicastenango  · Lago Atitlán ·  Tolimán · Ciudad de",
    "incluye": [
-    "Traslados aeropuerto–hotel–aeropuerto (con el itinerario de vuelos sugerido) y transporte en",
-    "3 noches Antigua · 2 Chichicastenango · 3 Panajachel · 1 San Lucas Tolimán · 1 Ciudad de",
-    "10 desayunos y 9",
-    "5 talleres creativos + excursión del",
-    "Cena de bienvenida y cena de",
-    "Kit de regalitos (¡incluye riñonera de",
-    "Asistencia personalizada antes y durante el"
+    "Traslados aeropuerto–hotel–aeropuerto (con el itinerario de vuelos sugerido) y transporte en lancha.",
+    "3 noches Antigua · 2 Chichicastenango · 3 Panajachel · 1 San Lucas Tolimán · 1 Ciudad de Guatemala.",
+    "10 desayunos y 9 almuerzos.",
+    "5 talleres creativos + excursión del Quetzal.",
+    "Cena de bienvenida y cena de despedida.",
+    "Kit de regalitos (¡incluye riñonera de Flylike!).",
+    "Asistencia personalizada antes y durante el viaje."
    ],
    "no_incluye": [
     "Aéreos.",
-    "Comidas no mencionadas en el",
-    "Seguro de",
+    "Comidas no mencionadas en el itinerario.",
+    "Seguro de viaje.",
     "Propinas."
    ],
    "dias": [
@@ -1008,7 +1012,8 @@
    "anfitrion": "Marianela",
    "estado": "",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "daytrip-chichi",
@@ -1035,17 +1040,17 @@
    ],
    "descripcion": "Nos vamos junto a Cristha Fuentes @cristhadesign y Marianela de @flylikebuttterfly a Chichicastenango!\nVamos a recorrer su mercado, descubrir textiles y comprar tus propios huipiles directamente a nuestros proveedores de confianza. Pero esta experiencia va mucho más allá del mercado: nos alejamos de los circuitos tradicionales para conocer la aldea Chontalá, compartir con sus artesanas y acercarnos a una comunidad que nos abre las puertas de su casa y de su día a día.\nAPOYO LOCALPara nosotras, viajar también significa apoyar lo local. Por eso buscamos que nuestras experiencias generen un…",
    "incluye": [
-    "Transporte privado último modelo, con aire acondicionado, seguro de pasajeros. Agua y",
-    "Recorrido por el mercado de",
-    "Visita a proveedores de textiles y",
-    "Visita a",
-    "Caldito de pollo tradicional + café y",
-    "Parada en el mirador de",
-    "Acompañamiento y coordinación durante todo el"
+    "Transporte privado último modelo, con aire acondicionado, seguro de pasajeros. Agua y snacks.",
+    "Recorrido por el mercado de Chichi.",
+    "Visita a proveedores de textiles y huipiles.",
+    "Visita a Chontalá.",
+    "Caldito de pollo tradicional + café y galletas.",
+    "Parada en el mirador de Chichicastenango.",
+    "Acompañamiento y coordinación durante todo el día."
    ],
    "no_incluye": [
     "Desayuno",
-    "Compras",
+    "Compras personales",
     "Propinas"
    ],
    "dias": [],
@@ -1060,7 +1065,8 @@
    "anfitrion": "Marianela",
    "estado": "sold_out",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "exp-quetzal-pedreria-mayu",
@@ -1084,7 +1090,7 @@
    ],
    "descripcion": "Un proyecto pensado especialmente para Guatemala e inspirado en una de sus aves más emblemáticas: el Quetzal. Vamos a bordarlo en pedrería, aprendiendo a combinar diferentes tamaños, colores y texturas para darle brillo, volumen y movimiento a cada parte de nuestro diseño.\nTambién vas a aprender a armar tu prendedor para que puedas lucir tu bordado en cualquier prenda o accesorio. Voy a acompañarte durante todo el proceso y te llevarás material de apoyo para que puedas continuar el proyecto en casa, repasando cada paso y terminándolo con",
    "incluye": [
-    "Materiales y coffee"
+    "Materiales y coffee break"
    ],
    "no_incluye": [],
    "dias": [],
@@ -1099,7 +1105,8 @@
    "anfitrion": "Marianela",
    "estado": "sold_out",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "exp-bandolera-mayu",
@@ -1123,9 +1130,9 @@
    ],
    "descripcion": "Vas a aprender a crear tu propia Cartera Bandolera Viajera. Ideal para llevar a todos lados! Maria te va a acompañar en cada paso enseñándote la técnica ancestral de la costura artesanal a 2 agujas y la técnica de remachado. Te llevas a casa tu cartera + strap terminada!\nPuedes elegir entre color de cuero: caramelo, bordó y",
    "incluye": [
-    "Materiales",
-    "Strap bordada a elegir + cuero",
-    "Coffee"
+    "Materiales seleccionados",
+    "Strap bordada a elegir + cuero argentino",
+    "Coffee Break"
    ],
    "no_incluye": [],
    "dias": [],
@@ -1140,7 +1147,8 @@
    "anfitrion": "Marianela",
    "estado": "",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "exp-portapasaportes-mayu",
@@ -1161,8 +1169,8 @@
    ],
    "descripcion": "Vas a aprender a Crear tu propio Porta pasaportes. Ideal para guardar tus documentos y llevar en todos tus viajes! Maria te va a acompañar en cada paso enseñándote la técnica ancestral de la costura artesanal a 2 agujas. Te llevas a casa tu porta pasaportes",
    "incluye": [
-    "Materiales",
-    "Coffee"
+    "Materiales seleccionados",
+    "Coffee Break"
    ],
    "no_incluye": [],
    "dias": [],
@@ -1177,7 +1185,8 @@
    "anfitrion": "Marianela",
    "estado": "",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "exp-quetzal-hilos-cristha",
@@ -1200,8 +1209,8 @@
    ],
    "descripcion": "Un proyecto pensado especialmente para Guatemala e inspirado en una de sus aves más emblemáticas: el Quetzal. \nVamos a aprender a direccionar cada puntada para construir sus formas y plumas, jugando con los colores para crear luces y sombras y darle profundidad al bordado. Un proceso donde cada puntada va tomando su lugar para darle vida a nuestro Quetzal.\nTambién vas a aprender a armar tu prendedor para que puedas lucir tu bordado en cualquier prenda o accesorio. Voy a acompañarte durante todo el proceso y te llevarás material de apoyo para que puedas continuar el proyecto en casa, teniendo…",
    "incluye": [
-    "Materiales",
-    "Coffee"
+    "Materiales seleccionados",
+    "Coffee Break"
    ],
    "no_incluye": [],
    "dias": [],
@@ -1216,7 +1225,8 @@
    "anfitrion": "Marianela",
    "estado": "",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "exp-bandolera-cristha",
@@ -1240,9 +1250,9 @@
    ],
    "descripcion": "Vas a aprender a crear tu propia Cartera Bandolera Viajera. Ideal para llevar a todos lados! Maria te va a acompañar en cada paso enseñándote la técnica ancestral de la costura artesanal a 2 agujas y la técnica de remachado. Te llevas a casa tu cartera + strap terminada!\nPuedes elegir entre color de cuero: caramelo, bordó y",
    "incluye": [
-    "Materiales",
-    "Strap bordada a elegir + cuero",
-    "Coffee"
+    "Materiales seleccionados",
+    "Strap bordada a elegir + cuero argentino",
+    "Coffee Break"
    ],
    "no_incluye": [],
    "dias": [],
@@ -1257,7 +1267,8 @@
    "anfitrion": "Marianela",
    "estado": "",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "exp-quetzal-pedreria-wayil",
@@ -1280,7 +1291,7 @@
    ],
    "descripcion": "Un proyecto pensado especialmente para Guatemala e inspirado en una de sus aves más emblemáticas: el Quetzal. Vamos a bordarlo en pedrería, aprendiendo a combinar diferentes tamaños, colores y texturas para darle brillo, volumen y movimiento a cada parte de nuestro diseño.\nTambién vas a aprender a armar tu prendedor para que puedas lucir tu bordado en cualquier prenda o accesorio. Voy a acompañarte durante todo el proceso y te llevarás material de apoyo para que puedas continuar el proyecto en casa, repasando cada paso y terminándolo con",
    "incluye": [
-    "Materiales + Coffee"
+    "Materiales + Coffee Break"
    ],
    "no_incluye": [],
    "dias": [],
@@ -1295,7 +1306,8 @@
    "anfitrion": "Marianela",
    "estado": "sold_out",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "cafecito-creativo-jwe",
@@ -1323,7 +1335,8 @@
    "anfitrion": "Marianela",
    "estado": "sold_out",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "avistamiento-del-quetzal-x8r",
@@ -1350,14 +1363,14 @@
    ],
    "descripcion": "Una escapada para conectar con la naturaleza y vivir una experiencia única en Guatemala.\nNos vamos junto a Marianela de @flylikebuttterfly a descubrir uno de los tesoros más fascinantes de Guatemala: ¡el quetzal, el ave nacional, en su hábitat natural!\nSerá una experiencia de 2 días y 1 noche, con alojamiento en el encantador Hotel Tolimán, un espacio rodeado de naturaleza, con piscina, jardines preciosos, huerta propia y una gastronomía deliciosa.\nDÍA 1 | Nos vamos a San Lucas Tolimán6:30 am: Salida puntual desde Zona 14 (punto de encuentro a definir).\nViajamos hacia San Lucas Tolimán en…",
    "incluye": [
-    "⁠Transporte privado de",
-    "Una noche de",
-    "Desayuno, impuestos, uso de kayaks, piscina, jardines y",
-    "⁠Excursión para el avistamiento del quetzal (¡que es realmente"
+    "⁠Transporte privado de ida/vuelta.",
+    "Una noche de alojamiento.",
+    "Desayuno, impuestos, uso de kayaks, piscina, jardines y wifi.",
+    "⁠Excursión para el avistamiento del quetzal (¡que es realmente increíble!)"
    ],
    "no_incluye": [
     "Cena",
-    "Compras",
+    "Compras personales",
     "Propinas"
    ],
    "dias": [],
@@ -1372,7 +1385,8 @@
    "anfitrion": "Marianela",
    "estado": "activo",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "taller-de-bordado-con-manuela-y-pascuala-t9e",
@@ -1399,7 +1413,7 @@
    ],
    "descripcion": "¿Te gustaría bordar en comunidad? 🪡🧵Así son nuestros talleres de bordado en Antigua y Ciudad de Guatemala 🇬🇹\n\nDe la mano de Manuela y Pascuala, bordadoras de Chichicastenango, vas a aprender sus técnicas, descubrir cómo eligen colores y diseños, y bordar tu propia faja paso a paso. Ellas te guían, te comparten sus saberes y te acompañan en todo el proceso, ya sea que elijas uno de nuestros diseños o traigas el tuyo propio.\n\nNuestros talleres incluyen todos los materiales, coffee break y, sobre todo, un espacio para crear, compartir y conectar.\n\nMuy pronto estaremos anunciando la próxima",
    "incluye": [
-    "Materiales y Coffee"
+    "Materiales y Coffee Break"
    ],
    "no_incluye": [],
    "dias": [],
@@ -1419,7 +1433,8 @@
    "anfitrion": "Marianela",
    "estado": "proximamente",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "day-trip-chichicastenango-e8t",
@@ -1447,17 +1462,17 @@
    ],
    "descripcion": "Nos vamos junto a Marianela de @flylikebuttterfly a Chichicastenango!\nVamos a recorrer su mercado, descubrir textiles y comprar tus propios huipiles directamente a nuestros proveedores de confianza. Pero esta experiencia va mucho más allá del mercado: nos alejamos de los circuitos tradicionales para conocer la aldea Chontalá, compartir con sus artesanas y acercarnos a una comunidad que nos abre las puertas de su casa y de su día a día.\nAPOYO LOCALPara nosotras, viajar también significa apoyar lo local. Por eso buscamos que nuestras experiencias generen un impacto directo en las personas y…",
    "incluye": [
-    "Transporte privado último modelo, con aire acondicionado, seguro de pasajeros. Agua y",
-    "Recorrido por el mercado de Chichi con un guía local los primeros 45",
-    "Visita a proveedores de textiles y",
-    "Visita a",
-    "Caldito de pollo tradicional + café y",
-    "Parada en el mirador de",
-    "Acompañamiento y coordinación durante todo el"
+    "Transporte privado último modelo, con aire acondicionado, seguro de pasajeros. Agua y snacks.",
+    "Recorrido por el mercado de Chichi con un guía local los primeros 45 minutos.",
+    "Visita a proveedores de textiles y huipiles.",
+    "Visita a Chontalá.",
+    "Caldito de pollo tradicional + café y galletas.",
+    "Parada en el mirador de Chichicastenango.",
+    "Acompañamiento y coordinación durante todo el día."
    ],
    "no_incluye": [
     "Desayuno",
-    "Compras",
+    "Compras personales",
     "Propinas"
    ],
    "dias": [],
@@ -1472,7 +1487,8 @@
    "anfitrion": "Marianela",
    "estado": "sold_out",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "bolsa-chapina-kk5",
@@ -1496,8 +1512,8 @@
    ],
    "descripcion": "🇬🇹 NUEVO TALLER BOLSA CHAPINA 🇬🇹\nPañuelo o bolsa… ¡tú eliges! 😍\nMaría te va a enseñar a trabajar con cueros y tientos para darle una vida única a este hermoso diseño ilustrado exclusivamente para @flylikestore por @jessicaguttelewitz\nY además vas a realizar el CHARM colgante de la flor nacional de Guatemala: la monja blanca 🤍\nUn diseño increíble y súper cool para llevar a todos lados y con orgullo las raíces de tu tierra 🤲🌸🦜\nCupos",
    "incluye": [
-    "Materiales (siii incluye el pañuelo de",
-    "Coffee"
+    "Materiales (siii incluye el pañuelo de FLYLIKE)",
+    "Coffee Break"
    ],
    "no_incluye": [],
    "dias": [],
@@ -1512,7 +1528,8 @@
    "anfitrion": "Marianela",
    "estado": "activo",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "day-trip-chichicastenango-15-de-nov-sdb",
@@ -1540,17 +1557,17 @@
    ],
    "descripcion": "Nos vamos junto a Marianela de @flylikebuttterfly a Chichicastenango!\nVamos a recorrer su mercado, descubrir textiles y comprar tus propios huipiles directamente a nuestros proveedores de confianza. Pero esta experiencia va mucho más allá del mercado: nos alejamos de los circuitos tradicionales para conocer la aldea Chontalá, compartir con sus artesanas y acercarnos a una comunidad que nos abre las puertas de su casa y de su día a día.\nAPOYO LOCALPara nosotras, viajar también significa apoyar lo local. Por eso buscamos que nuestras experiencias generen un impacto directo en las personas y…",
    "incluye": [
-    "Transporte privado último modelo, con aire acondicionado, seguro de",
-    "Recorrido por el mercado de Chichi con un guía local los primeros 45",
-    "Visita a proveedores de textiles y",
-    "Visita a",
-    "Caldito de pollo tradicional + café y",
-    "Parada en el mirador de",
-    "Acompañamiento y coordinación durante todo el"
+    "Transporte privado último modelo, con aire acondicionado, seguro de pasajeros.",
+    "Recorrido por el mercado de Chichi con un guía local los primeros 45 minutos.",
+    "Visita a proveedores de textiles y huipiles.",
+    "Visita a Chontalá.",
+    "Caldito de pollo tradicional + café y galletas.",
+    "Parada en el mirador de Chichicastenango.",
+    "Acompañamiento y coordinación durante todo el día."
    ],
    "no_incluye": [
     "Desayuno",
-    "Compras",
+    "Compras personales",
     "Propinas"
    ],
    "dias": [],
@@ -1575,7 +1592,8 @@
    "anfitrion": "Marianela",
    "estado": "sold_out",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "chaleco-de-cuero-strap-uyp",
@@ -1599,9 +1617,9 @@
    ],
    "descripcion": "Vas a aprender a realizar tu propio Chaleco a mano y con cuero vacuno argentino. Vamos a fusionar sus piezas en conjunto con fajas bordadas de Guatemala, vas a llevarlo terminado y listo para usar.\nVeremos la técnica de remachado y la costura con",
    "incluye": [
-    "Materiales",
-    "Strap bordada a elegir + cuero",
-    "Coffee"
+    "Materiales seleccionados",
+    "Strap bordada a elegir + cuero argentino",
+    "Coffee Break"
    ],
    "no_incluye": [],
    "dias": [],
@@ -1616,7 +1634,8 @@
    "anfitrion": "Marianela",
    "estado": "activo",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   },
   {
    "slug": "corazon-guatemalteco-4s8",
@@ -1641,7 +1660,7 @@
    ],
    "descripcion": "Técnica Mixta es uno de los proyectos que voy a compartir con ustedes en este viaje, combinando hilos, pedrería y diferentes materiales para crear una pieza llena de color, detalles y mucha identidad guatemalteca.",
    "incluye": [
-    "Materiales + Coffee"
+    "Materiales + Coffee Break"
    ],
    "no_incluye": [],
    "dias": [],
@@ -1656,7 +1675,8 @@
    "anfitrion": "Marianela",
    "estado": "activo",
    "color": "coral",
-   "foto_pendiente": ""
+   "foto_pendiente": "",
+   "panel": true
   }
  ],
  "testimonios": [
