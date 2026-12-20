@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flylike Experiences · ¿Quién te recomendó?</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="fl.css">
+</head>
+<body class="test">
+<div id="cab"></div>
+<div class="progreso"><div id="barra" style="width:33%"></div></div>
+<main class="wrap bloque" id="app" style="padding-top:28px"></main>
+<script src="fl.js"></script>
+<script>
+(async () => {
+  const x = await FL.una();
+  document.getElementById('cab').innerHTML = FL.cabecera('viajes', `viaje.html?v=${x.slug}`);
+  // Por ahora las respuestas no se guardan: el siguiente paso es enviarlas a la base de Flylike (viaje_solicitudes).
+  const pasos = [
+    () => `<div class="eyebrow">Paso 1 de 3</div><h1 style="font-size:30px;line-height:1.15;margin:10px 0">¿Quién te recomendó este viaje?</h1>
+      <p style="color:var(--suave);font-size:15px;line-height:1.5">Viajamos con gente que llega de boca en boca.</p>
+      <label class="campo">Instagram o nombre de quien te recomienda<input id="rec" placeholder="@viajera" autocomplete="off"></label>
+      <button class="opcion" style="border:0;background:none;color:var(--jade);text-decoration:underline;padding:12px 0" onclick="ir(1)">Nadie me recomendó, quiero conocerlas</button>`,
+    () => `<div class="eyebrow">Paso 2 de 3</div><h1 style="font-size:30px;line-height:1.15;margin:10px 0 18px">¿Qué te mueve de este viaje?</h1>
+      ${['Los talleres con artesanas', 'Conocer comunidades', 'La fiesta y la tradición', 'Viajar en grupo de mujeres'].map(o => `<button class="opcion" onclick="ir(2)">${o}</button>`).join('')}`,
+    () => `<div class="eyebrow">Paso 3 de 3</div><h1 style="font-size:30px;line-height:1.15;margin:10px 0 18px">¿Dónde te escribimos?</h1>
+      <div style="display:flex;flex-direction:column;gap:14px"><label class="campo">Tu nombre<input autocomplete="name"></label>
+      <label class="campo">Tu Instagram<input placeholder="@tuusuario"></label><label class="campo">WhatsApp<input type="tel" autocomplete="tel" placeholder="+52 …"></label></div>`,
+    () => `<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#3f7366" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>
+      <h1 style="font-size:30px;line-height:1.15;margin:12px 0">Vienes recomendada</h1>
+      <p style="color:var(--suave);font-size:15px;line-height:1.5">Ya puedes apartar tu lugar en <strong>${FL.e(x.titulo)}</strong>, o hablar antes con ${FL.e(x.anfitrion)}.</p>
+      <a class="btn btn-tinta" href="pago.html?v=${x.slug}" style="margin-top:18px">Apartar mi lugar</a>`
+  ];
+  let paso = 0;
+  window.ir = n => { paso = n; pintar(); };
+  function pintar() {
+    document.getElementById('barra').style.width = Math.min(paso + 1, 3) / 3 * 100 + '%';
+    const conBoton = paso === 0 || paso === 2;
+    document.getElementById('app').innerHTML = pasos[paso]() + (conBoton ? `<button class="btn btn-tinta" style="width:100%;margin-top:26px" onclick="ir(${paso + 1})">Continuar</button>` : '');
+  }
+  pintar();
+})();
+</script>
+</body>
+</html>

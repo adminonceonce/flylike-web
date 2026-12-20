@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flylike Experiences · Comprobante</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="fl.css">
+</head>
+<body style="background:#F3F1EE;color:#2E2924">
+<main class="wrap" style="padding:24px 14px" id="app"></main>
+<script src="fl.js"></script>
+<script>
+(async () => {
+  const x = await FL.una();
+  const s = FL.sena(x) || { hoy: '[IMPORTE]', saldo: null };
+  // Esta pantalla es también el modelo del correo de confirmación que se enviará tras el pago.
+  document.getElementById('app').innerHTML = `
+  <div style="background:#fff;border:1px solid #E4E0DA">
+    <div style="padding:22px 24px;border-bottom:1px solid #E4E0DA;display:flex;justify-content:space-between;align-items:center">
+      <span class="marca"><img src="img/logo.png" alt=""><span>Flylike Experiences</span></span><span class="nota">Comprobante de pago</span></div>
+    <div style="padding:26px 24px">
+      <h1 style="font-size:26px;margin-bottom:8px">Tu lugar está reservado</h1>
+      <p style="font-size:14px;line-height:1.6;color:#4A4540;margin:0 0 22px">Hola [Nombre], recibimos tu pago. Este correo es tu comprobante; guárdalo.</p>
+      <table class="tabla"><tbody>
+        <tr><td style="color:#6B645C">Número de reserva</td><td><strong>FLY-[0000]</strong></td></tr>
+        <tr><td style="color:#6B645C">Experiencia</td><td>${FL.e(x.titulo)}</td></tr>
+        <tr><td style="color:#6B645C">Fechas</td><td>${FL.e(x.fechas || x.duracion || '')}</td></tr>
+        <tr><td style="color:#6B645C">Fecha de pago</td><td>[DD/MM/AAAA]</td></tr>
+        <tr><td style="color:#6B645C">Medio de pago</td><td>Tarjeta terminada en [0000]</td></tr>
+        <tr class="total"><td>Pagado</td><td>${s.hoy}</td></tr>
+        ${s.saldo ? `<tr><td style="color:#6B645C;border:0">Saldo pendiente</td><td style="color:#6B645C;border:0">${s.saldo}</td></tr>` : ''}
+      </tbody></table>
+      <div style="background:#F7F5F2;border:1px solid #ECE8E2;padding:16px 18px;font-size:14px;line-height:1.6;margin-top:22px"><strong>Próximos pasos</strong><br>
+        1. ${FL.e(x.anfitrion)} te escribe por WhatsApp para darte la bienvenida.<br>2. Te sumamos al grupo 15 días antes.${s.saldo ? '<br>3. Te enviamos el link del saldo un mes antes.' : ''}</div>
+    </div>
+    <div class="nota" style="padding:16px 24px;border-top:1px solid #E4E0DA">Flylike · [RAZÓN SOCIAL] · Pago procesado por Stripe.</div>
+  </div>
+  <p style="text-align:center;margin-top:18px"><a href="index.html">Volver a Flylike Experiences</a></p>`;
+})();
+</script>
+</body>
+</html>

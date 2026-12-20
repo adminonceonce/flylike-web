@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flylike Experiences · Viaje</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="fl.css">
+</head>
+<body>
+<div id="cab"></div>
+<main class="wrap" id="app"></main>
+<script src="fl.js"></script>
+<script>
+(async () => {
+  document.getElementById('cab').innerHTML = FL.cabecera('viajes', 'index.html');
+  const x = await FL.una();
+  document.title = x.titulo + ' · Flylike Experiences';
+  const fotos = (x.fotos && x.fotos.length) ? x.fotos : [];
+  const carr = fotos.length
+    ? fotos.map(u => `<img src="${FL.e(u)}" alt="" loading="lazy">`).join('')
+    : `<div class="ph ph-${x.color || 'coral'}">${FL.e(x.foto_pendiente || 'Foto por poner')}</div>`;
+  const chips = [x.duracion, x.lugar, x.cupo ? `Grupo de ${x.cupo}` : ''].filter(Boolean).map(c => `<span class="chip">${FL.e(c)}</span>`).join('');
+  const dias = (x.dias || []).map((d, i) => `<div class="dia">${d.foto ? `<img class="mini" src="${FL.e(d.foto)}" alt="">` : `<div class="mini ph ph-${x.color || 'coral'}"></div>`}
+      <div><small>${FL.e(d.fecha || 'Día ' + (i + 1))}</small><div style="font-weight:600;margin:2px 0 4px">${FL.e(d.titulo || d.lugar)}</div>
+      <div style="font-size:13.5px;line-height:1.5;color:var(--suave)">${(d.momentos || []).map(m => FL.e(m.texto)).join(' ')}</div></div></div>`).join('');
+  const lista = arr => arr && arr.length ? `<ul class="lista">${arr.map(i => `<li>${FL.e(i)}</li>`).join('')}</ul>` : '';
+  const host = (x.anfitrionas || [])[0] || { nombre: x.anfitrion };
+  const agot = FL.agotado(x);
+  const cta = agot ? `<span class="btn" style="background:#E8E0D2;color:var(--suave)">Agotado · avísame del próximo</span>`
+    : `<a class="btn btn-terra" href="${FL.siguiente(x)}">${x.acceso === 'recomendacion' ? 'Quiero mi lugar' : 'Reservar'}</a>`;
+  document.getElementById('app').innerHTML = `
+    <div class="carrusel">${carr}</div>
+    <div class="bloque" style="display:flex;flex-direction:column;gap:12px">
+      <div class="eyebrow">${FL.e(x.fechas)}</div>
+      <h1 style="font-size:30px;line-height:1.1">${FL.e(x.titulo)}</h1>
+      ${x.subtitulo ? `<div style="color:var(--suave);font-size:14px">${FL.e(x.subtitulo)}</div>` : ''}
+      <div style="display:flex;flex-wrap:wrap;gap:8px">${chips}</div>
+      ${x.descripcion ? `<p class="lead" style="margin:0;white-space:pre-line">${FL.e(x.descripcion)}</p>` : ''}
+      ${x.precio && !String(x.precio).startsWith('[') ? `<div style="font-size:15px">Desde <strong>${FL.e(x.precio)}</strong>${x.precio_regular ? ` <s style="color:var(--suave)">${FL.e(x.precio_regular)}</s>` : ''}${x.tipo === 'viaje' ? ' por persona' : ''}</div>` : ''}
+    </div>
+    ${dias ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:12px">La ruta, día a día</h2>${dias}</div>` : ''}
+    ${x.incluye && x.incluye.length ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:8px">Incluye</h2>${lista(x.incluye)}${x.no_incluye && x.no_incluye.length ? `<h3 style="font-size:17px;margin:14px 0 6px">No incluye</h3>${lista(x.no_incluye)}` : ''}</div>` : ''}
+    <div class="bloque"><div class="host">${host.foto ? `<img src="${FL.e(host.foto)}" alt="">` : '<i></i>'}<div style="font-size:14px"><strong>Con ${FL.e(host.nombre || x.anfitrion)}</strong><br><span style="color:var(--suave)">${FL.e(host.ig || '')}</span></div></div></div>
+    <div class="pegado">${cta}<div style="text-align:center;font-size:12px;color:var(--suave);margin-top:8px">${x.acceso === 'recomendacion' ? 'Acceso por recomendación · 1 minuto' : 'Reserva directa'}</div></div>`;
+})();
+</script>
+</body>
+</html>

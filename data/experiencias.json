@@ -1,0 +1,1641 @@
+{
+ "actualizado": "2026-12-21",
+ "experiencias": [
+  {
+   "slug": "5-de-mayo-puebla-charro",
+   "tipo": "viaje",
+   "titulo": "El 5 de Mayo en Puebla con el Charro",
+   "subtitulo": "Puebla · Cholula · ruta del pulque · Ciudad de México",
+   "fechas": "2 – 6 de mayo, 2027",
+   "duracion": "5 días · 4 noches",
+   "lugar": "Puebla, México",
+   "precio": "[PRECIO]",
+   "precio_regular": "",
+   "cupo": 15,
+   "ocupados": 0,
+   "portada": "",
+   "fotos": [],
+   "foto_pendiente": "Puebla · desfile del 5 de Mayo",
+   "color": "coral",
+   "descripcion": "Cinco días para vivir el 5 de Mayo donde nació: el desfile desde el palco principal, los lugares de la batalla contados por un historiador, Cholula, el pulque, la talavera y una cena con sorpresa. La última noche, Ciudad de México y fiesta en el Tenampa.",
+   "incluye": [
+    "4 noches de hotel (3 en Puebla, 1 en Ciudad de México)",
+    "Lugar en el palco principal del desfile del 5 de Mayo",
+    "Recorrido guiado con historiador por los sitios de la batalla y los túneles históricos",
+    "Excursión a Cholula",
+    "Ruta del pulque con visita a un tinacal",
+    "Taller de talavera",
+    "Comida comunitaria en la calle y cena en El Mural de los Poblanos",
+    "Ruta en bus por Ciudad de México y noche en el Tenampa",
+    "Transporte durante todo el viaje",
+    "El Charro como anfitrión"
+   ],
+   "no_incluye": [
+    "Vuelos hasta Puebla o Ciudad de México",
+    "Comidas no indicadas",
+    "Seguro de viaje",
+    "Gastos personales"
+   ],
+   "dias": [
+    {
+     "fecha": "Día 1 · 2 may",
+     "lugar": "Puebla",
+     "titulo": "Llegada y la Puebla de la batalla",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Llegada a Puebla y bienvenida del Charro."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Recorrido con un historiador por los fuertes de Loreto y Guadalupe, donde se libró la batalla de 1862, y por los túneles históricos del centro."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Cena de bienvenida en El Mural de los Poblanos. Al final, una sorpresa: conocerás a una persona especial."
+      }
+     ]
+    },
+    {
+     "fecha": "Día 2 · 3 may",
+     "lugar": "Cholula",
+     "titulo": "Cholula y la talavera",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Cholula: la gran pirámide y el santuario de los Remedios con los volcanes de fondo."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Taller de talavera con artesanos poblanos: cada viajera pinta su propia pieza."
+      }
+     ]
+    },
+    {
+     "fecha": "Día 3 · 4 may",
+     "lugar": "Ruta del pulque",
+     "titulo": "La ruta del pulque",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Día",
+       "texto": "Salida al campo poblano: visita a un tinacal, del maguey al pulque, con comida de temporada. [Pueblo por confirmar]"
+      }
+     ]
+    },
+    {
+     "fecha": "Día 4 · 5 may",
+     "lugar": "Puebla",
+     "titulo": "¡5 de Mayo!",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "El desfile del 5 de Mayo desde el palco principal."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Comida comunitaria en la calle con vecinos y cocineras del barrio."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Fiesta en Puebla."
+      }
+     ]
+    },
+    {
+     "fecha": "Día 5 · 6 may",
+     "lugar": "Ciudad de México",
+     "titulo": "Ciudad de México y el Tenampa",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Traslado a Ciudad de México."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Ruta en bus por la ciudad."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Final en el Salón Tenampa, en Garibaldi, con mariachi. Noche en Ciudad de México."
+      }
+     ]
+    }
+   ],
+   "anfitrionas": [
+    {
+     "nombre": "El Charro",
+     "ig": "[@ por confirmar]",
+     "foto": ""
+    }
+   ],
+   "acceso": "recomendacion",
+   "anfitrion": "El Charro",
+   "estado": "nuevo"
+  },
+  {
+   "slug": "grito-cdmx-charro",
+   "tipo": "viaje",
+   "titulo": "La noche del Grito en México con el Charro",
+   "subtitulo": "Centro Histórico · Garibaldi · talleres de alebrijes y toritos",
+   "fechas": "13 – 17 de septiembre, 2027",
+   "duracion": "5 días · 4 noches",
+   "lugar": "Ciudad de México",
+   "precio": "[PRECIO]",
+   "precio_regular": "",
+   "cupo": 15,
+   "ocupados": 0,
+   "portada": "",
+   "fotos": [],
+   "foto_pendiente": "Zócalo · noche del Grito",
+   "color": "menta",
+   "descripcion": "Las fiestas patrias desde dentro: un historiador te cuenta la Independencia en el Centro Histórico, haces tu propio alebrije, conoces el arte de los toritos de fuego y vives la noche del 15 de septiembre con el Charro, para cerrar en el Tenampa.",
+   "incluye": [
+    "4 noches de hotel en el Centro Histórico",
+    "Recorrido guiado con historiador por los lugares de la Independencia",
+    "Taller de alebrijes con artesanos",
+    "Visita a un taller de toritos y pirotecnia artesanal [por confirmar]",
+    "Noche del Grito con lugar reservado [por confirmar]",
+    "Comida comunitaria y cena con sorpresa",
+    "Ruta en bus por la ciudad y noche en el Tenampa",
+    "El Charro como anfitrión"
+   ],
+   "no_incluye": [
+    "Vuelos hasta Ciudad de México",
+    "Comidas no indicadas",
+    "Seguro de viaje",
+    "Gastos personales"
+   ],
+   "dias": [
+    {
+     "fecha": "Día 1 · 13 sep",
+     "lugar": "Ciudad de México",
+     "titulo": "Bienvenida al México patrio",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Tarde",
+       "texto": "Llegada y paseo por el Centro Histórico ya vestido de verde, blanco y rojo."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Cena de bienvenida con el Charro, con sorpresa al final."
+      }
+     ]
+    },
+    {
+     "fecha": "Día 2 · 14 sep",
+     "lugar": "Centro Histórico",
+     "titulo": "La Independencia contada en sus calles",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Recorrido con un historiador por los lugares de la Independencia."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Taller de alebrijes: diseñas y pintas el tuyo."
+      }
+     ]
+    },
+    {
+     "fecha": "Día 3 · 15 sep",
+     "lugar": "Zócalo",
+     "titulo": "¡Viva México! La noche del Grito",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Tarde",
+       "texto": "Comida comunitaria de antojitos patrios."
+      },
+      {
+       "franja": "Noche",
+       "texto": "La noche del Grito con el Charro."
+      }
+     ]
+    },
+    {
+     "fecha": "Día 4 · 16 sep",
+     "lugar": "Ciudad de México",
+     "titulo": "Desfile y toritos",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Desfile del 16 de septiembre."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Visita a un taller de toritos y pirotecnia artesanal. [por confirmar]"
+      }
+     ]
+    },
+    {
+     "fecha": "Día 5 · 17 sep",
+     "lugar": "Garibaldi",
+     "titulo": "Ruta en bus y el Tenampa",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Tarde",
+       "texto": "Ruta en bus por la ciudad."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Despedida en el Salón Tenampa, en Garibaldi."
+      }
+     ]
+    }
+   ],
+   "anfitrionas": [
+    {
+     "nombre": "El Charro",
+     "ig": "[@ por confirmar]",
+     "foto": ""
+    }
+   ],
+   "acceso": "recomendacion",
+   "anfitrion": "El Charro",
+   "estado": "nuevo"
+  },
+  {
+   "slug": "dia-de-muertos-charro",
+   "tipo": "viaje",
+   "titulo": "Día de Muertos con el Charro",
+   "subtitulo": "Ciudad de México · Mixquic · Puebla",
+   "fechas": "30 de octubre – 3 de noviembre, 2027",
+   "duracion": "5 días · 4 noches",
+   "lugar": "Ciudad de México y Puebla",
+   "precio": "[PRECIO]",
+   "precio_regular": "",
+   "cupo": 15,
+   "ocupados": 0,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/mexico-originario/1789613715205_fys9u.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/mexico-originario/1789613715205_fys9u.jpg"
+   ],
+   "foto_pendiente": "",
+   "color": "lila",
+   "descripcion": "La fiesta más mexicana, vivida con familias que la celebran: ofrendas, cementerios iluminados, pan de muerto y calaveritas, con el Charro como anfitrión y una cena con sorpresa.",
+   "incluye": [
+    "4 noches de hotel",
+    "Noche de velación en Mixquic",
+    "Visita a las ofrendas monumentales de Huaquechula, Puebla [por confirmar]",
+    "Taller de pan de muerto",
+    "Taller de calaveritas de azúcar",
+    "Comida comunitaria y cena con sorpresa",
+    "Ruta en bus y noche en el Tenampa",
+    "El Charro como anfitrión"
+   ],
+   "no_incluye": [
+    "Vuelos",
+    "Comidas no indicadas",
+    "Seguro de viaje",
+    "Gastos personales"
+   ],
+   "dias": [
+    {
+     "fecha": "Día 1 · 30 oct",
+     "lugar": "Ciudad de México",
+     "titulo": "Bienvenida entre ofrendas",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Tarde",
+       "texto": "Llegada y paseo por las ofrendas del Centro Histórico."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Cena de bienvenida con el Charro, con sorpresa al final."
+      }
+     ]
+    },
+    {
+     "fecha": "Día 2 · 31 oct",
+     "lugar": "Ciudad de México",
+     "titulo": "Pan de muerto y calaveritas",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Taller de pan de muerto en una panadería tradicional."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Taller de calaveritas de azúcar."
+      }
+     ]
+    },
+    {
+     "fecha": "Día 3 · 1 nov",
+     "lugar": "Mixquic",
+     "titulo": "La noche de Mixquic",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Tarde",
+       "texto": "Comida comunitaria."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Velación en el panteón de Mixquic, iluminado con velas."
+      }
+     ]
+    },
+    {
+     "fecha": "Día 4 · 2 nov",
+     "lugar": "Puebla",
+     "titulo": "Las ofrendas monumentales",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Día",
+       "texto": "Viaje a Puebla para visitar las ofrendas monumentales de Huaquechula con las familias que las levantan. [por confirmar]"
+      }
+     ]
+    },
+    {
+     "fecha": "Día 5 · 3 nov",
+     "lugar": "Ciudad de México",
+     "titulo": "Despedida en el Tenampa",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Tarde",
+       "texto": "Regreso a Ciudad de México y ruta en bus."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Despedida en el Salón Tenampa, en Garibaldi."
+      }
+     ]
+    }
+   ],
+   "anfitrionas": [
+    {
+     "nombre": "El Charro",
+     "ig": "[@ por confirmar]",
+     "foto": ""
+    }
+   ],
+   "acceso": "recomendacion",
+   "anfitrion": "El Charro",
+   "estado": "nuevo"
+  },
+  {
+   "slug": "guatemala-oct26",
+   "tipo": "viaje",
+   "titulo": "Un viaje a los orígenes del bordado Maya",
+   "subtitulo": "Antigua · Chichicastenango · Chontalá · Lago Atitlán · Ciudad de Guatemala",
+   "fechas": "27 de octubre – 7 de noviembre, 2026",
+   "duracion": "11 días",
+   "lugar": "",
+   "precio": "u$s 2.350",
+   "precio_regular": "u$s 2.700",
+   "cupo": 14,
+   "ocupados": 5,
+   "habitaciones": [
+    {
+     "sub": "por persona",
+     "tipo": "Base doble (Twin)",
+     "precio": "u$s 2.350"
+    },
+    {
+     "sub": "suplemento",
+     "tipo": "Single (individual)",
+     "precio": "a consultar"
+    },
+    {
+     "sub": "por persona",
+     "tipo": "Triple",
+     "precio": "a consultar"
+    }
+   ],
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala-oct26/1789624637464_2e1bw_lago_atitlan_v.jpg",
+   "fotos": [],
+   "descripcion": "Antigua · Chichicastenango · Chontalá · Lago Atitlán · Ciudad de",
+   "incluye": [
+    "Traslados aeropuerto–hotel–aeropuerto (con el itinerario de vuelos sugerido) y transporte en",
+    "3 noches Antigua · 2 Chichicastenango · 3 Panajachel · 1 San Lucas Tolimán · 1 Ciudad de",
+    "10 desayunos y 9",
+    "5 talleres creativos + excursión del",
+    "Cena de bienvenida y cena de",
+    "Kit de regalitos (¡incluye riñonera de",
+    "Asistencia personalizada antes y durante el"
+   ],
+   "no_incluye": [
+    "Aéreos.",
+    "Comidas no mencionadas en el",
+    "Seguro de",
+    "Propinas."
+   ],
+   "dias": [
+    {
+     "fecha": "Jue 25 feb",
+     "lugar": "Antigua",
+     "titulo": "Llegada y cena de bienvenida",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Tarde",
+       "texto": "Llegada al Aeropuerto Internacional La Aurora."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Traslado a la Antigua, check-in y descanso."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Cena de bienvenida con el grupo."
+      }
+     ]
+    },
+    {
+     "fecha": "Vie 26 feb",
+     "lugar": "Antigua",
+     "titulo": "Recorrido con guía local",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Desayuno y recorrido con guía local por Antigua."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo y tiempo libre."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Atardecer opcional en terraza con vista al volcán."
+      }
+     ]
+    },
+    {
+     "fecha": "Sáb 27 feb",
+     "lugar": "San Juan del Obispo",
+     "titulo": "Con Olga Reiche",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Salida a San Juan del Obispo (4 km)."
+      },
+      {
+       "franja": "Mañana",
+       "texto": "Taller de teñido con índigo con Olga Reiche: reserva con stencils sobre algodón."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Museo Casa del Tejido Antiguo. Tarde libre."
+      }
+     ]
+    },
+    {
+     "fecha": "Dom 28 feb",
+     "lugar": "Chichicastenango",
+     "titulo": "Textiles con memoria",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Madrugada",
+       "texto": "Check-out y salida temprano a Chichicastenango."
+      },
+      {
+       "franja": "Mañana",
+       "texto": "Recorrido por el Mercado de Chichi con Marianela: fajas, hilos y huipiles."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo y tarde libre."
+      }
+     ]
+    },
+    {
+     "fecha": "Lun 1 mar",
+     "lugar": "Chontalá",
+     "titulo": "Con Manuela y Pascuala",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Desayuno y traslado a la aldea de Chontalá (20 min)."
+      },
+      {
+       "franja": "Mañana",
+       "texto": "Taller de bordado de 3 h: técnicas ancestrales, bordamos una faja."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo en su hogar: caldito de pollo. Charla, café y galletas."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Regreso al hotel."
+      }
+     ]
+    },
+    {
+     "fecha": "Mar 2 mar",
+     "lugar": "Panajachel (Lago Atitlán)",
+     "titulo": "El lago más bello del mundo",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Desayuno temprano y traslado a Panajachel, a orillas del Lago Atitlán."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo y tarde libre frente al lago."
+      }
+     ]
+    },
+    {
+     "fecha": "Mié 3 mar",
+     "lugar": "Palopó",
+     "titulo": "Murales y cerámica",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Desayuno frente al lago. Santa Catarina Palopó: murales inspirados en el textil maya."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "San Antonio Palopó: almuerzo y fábrica de cerámica local."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Regreso al alojamiento a descansar."
+      }
+     ]
+    },
+    {
+     "fecha": "Jue 4 mar",
+     "lugar": "San Juan La Laguna",
+     "titulo": "Sabores del lago",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Lancha a San Juan La Laguna, uno de los pueblos más auténticos del lago."
+      },
+      {
+       "franja": "Mañana",
+       "texto": "Taller de cocina tradicional Tz'utujil."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo y Mirador Kaqasiiwaan con vista al lago y los volcanes. Regreso."
+      }
+     ]
+    },
+    {
+     "fecha": "Vie 5 mar",
+     "lugar": "San Lucas Tolimán",
+     "titulo": "Dos talleres",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Check-out y traslado a San Lucas Tolimán. Taller de telar de cintura en los jardines del hotel."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo con vista al lago y los volcanes."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Bordado con Leti y una comunidad de mujeres: bordás tu propia tote bag."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Regreso al hotel. Tiempo libre."
+      }
+     ]
+    },
+    {
+     "fecha": "Sáb 6 mar",
+     "lugar": "Reserva / Ciudad de Guatemala",
+     "titulo": "El ave nacional",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Madrugada",
+       "texto": "3:30 AM · salida a la reserva: avistamiento del Quetzal con telescopio."
+      },
+      {
+       "franja": "Mañana",
+       "texto": "Regreso, desayuno y check-out."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo y traslado a la Ciudad de Guatemala. Check-in."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Cena de despedida en el Restaurante Giratorio del Hotel Vista Quince."
+      }
+     ]
+    },
+    {
+     "fecha": "Dom 7 mar",
+     "lugar": "Aeropuerto",
+     "titulo": "Fin del recorrido",
+     "foto": "",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Último desayuno en el Hotel Vista Quince."
+      },
+      {
+       "franja": "Mañana",
+       "texto": "Check-out y traslado al aeropuerto. Fin del recorrido."
+      }
+     ]
+    }
+   ],
+   "anfitrionas": [
+    {
+     "nombre": "Marianela Gette Gil",
+     "ig": "@flylikebuttterfly",
+     "foto": "https://randomuser.me/api/portraits/women/68.jpg"
+    },
+    {
+     "nombre": "María · Sono Handmade",
+     "ig": "@sono.handmade",
+     "foto": "https://randomuser.me/api/portraits/women/44.jpg"
+    },
+    {
+     "nombre": "Valeria González",
+     "ig": "@valito.gonzalezz",
+     "foto": "https://randomuser.me/api/portraits/women/32.jpg"
+    }
+   ],
+   "acceso": "recomendacion",
+   "anfitrion": "Marianela",
+   "estado": "sold_out",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "guatemala",
+   "tipo": "viaje",
+   "titulo": "Viaje cultural para mujeres creativas",
+   "subtitulo": "Antigua · Chichicastenango  · Lago Atitlán ·  Tolimán · Ciudad de Guatemala",
+   "fechas": "25 de febrero – 7 de marzo, 2027",
+   "duracion": "11 días",
+   "lugar": "",
+   "precio": "u$s 2.350",
+   "precio_regular": "u$s 2.700",
+   "cupo": 15,
+   "ocupados": 9,
+   "habitaciones": [
+    {
+     "sub": "por persona",
+     "tipo": "Base doble (Twin)",
+     "precio": "$ 2,350 usd",
+     "precio_reg": "2700"
+    },
+    {
+     "sub": "por persona",
+     "tipo": "Single (individual)",
+     "precio": "$ 2,700 usd",
+     "precio_reg": "3100"
+    }
+   ],
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789624887877_wac52_IMG_3363_Original_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789624588369_vaw5g_1789624466306_ws8mb_lago_atitlan_h_h.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605064739_ed2pd.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605022968_fuz64.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789606056951_ll1yn.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789606847072_ibsjx.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789608805622_0h2le.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609015229_ref04.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609688589_n6v05.jpg"
+   ],
+   "descripcion": "Antigua · Chichicastenango  · Lago Atitlán ·  Tolimán · Ciudad de",
+   "incluye": [
+    "Traslados aeropuerto–hotel–aeropuerto (con el itinerario de vuelos sugerido) y transporte en",
+    "3 noches Antigua · 2 Chichicastenango · 3 Panajachel · 1 San Lucas Tolimán · 1 Ciudad de",
+    "10 desayunos y 9",
+    "5 talleres creativos + excursión del",
+    "Cena de bienvenida y cena de",
+    "Kit de regalitos (¡incluye riñonera de",
+    "Asistencia personalizada antes y durante el"
+   ],
+   "no_incluye": [
+    "Aéreos.",
+    "Comidas no mencionadas en el",
+    "Seguro de",
+    "Propinas."
+   ],
+   "dias": [
+    {
+     "fecha": "Jue 25 feb",
+     "lugar": "Antigua",
+     "titulo": "Llegada y cena de bienvenida",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605064739_ed2pd.jpg",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Llegada al Aeropuerto Internacional La Aurora."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Traslado a la Antigua, check-in y descanso."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Cena de bienvenida con el grupo."
+      }
+     ]
+    },
+    {
+     "fecha": "Vie 26 feb",
+     "lugar": "Antigua",
+     "titulo": "Antigua",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605022968_fuz64.jpg",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Recorrido con guía local por los principales atractivos de Antigua. "
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo y tiempo libre."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Atardecer opcional en terraza con vista al volcán."
+      }
+     ]
+    },
+    {
+     "fecha": "Sáb 27 feb",
+     "lugar": "Antigua",
+     "titulo": "Antigua",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789606056951_ll1yn.jpg",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": " Salimos temprano para San Juan del Obispo, a tan solo 4 kilómetros de Antigua Guatemala para nuestro primer taller."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo en San Juan del Obispo"
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Después del almuerzo nos dirijimos al Museo Casa del Tejido Antiguo en San Antonio Aguas Calientes. Tarde libre."
+      }
+     ]
+    },
+    {
+     "fecha": "Dom 28 feb",
+     "lugar": "Chichicastenango",
+     "titulo": "Chichicastenango",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789606847072_ibsjx.jpg",
+     "momentos": [
+      {
+       "franja": "Madrugada",
+       "texto": "Salimos súper temprano a Chichicastenango, donde se celebra uno de los mercados más emblemáticos de Centroamérica"
+      },
+      {
+       "franja": "Mañana",
+       "texto": "Recorreremos el famoso Mercado de Chichi, el lugar ideal para encontrar fajas, hilos y huipiles: textiles con carácter y memoria. Marianela nos guiará para descubrir esos verdaderos tesoros"
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo y tarde libre."
+      }
+     ]
+    },
+    {
+     "fecha": "Lun 1 mar",
+     "lugar": "Chichicastenango",
+     "titulo": "Chichicastenango",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789608805622_0h2le.jpg",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Desayunamos temprano y nos dirigiremos a la aldea de Chontalá (20 minutos), donde viven Manuela, Pascuala y el grupo de bordadoras que nos recibirán en sus casas. "
+      },
+      {
+       "franja": "Mañana",
+       "texto": "Viviremos un taller de bordado impartido por Manuela y Pascuala de 3 horas, donde aprenderemos sus técnicas ancestrales y bordaremos una faja."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo en la casa de las bordadoras: caldito de pollo. Charla, café y galletas."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Regreso al hotel."
+      }
+     ]
+    },
+    {
+     "fecha": "Mar 2 mar",
+     "lugar": "Panajachel (Lago Atitlán)",
+     "titulo": "El lago más bello del mundo",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609015229_ref04.jpg",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Desayuno temprano y traslado a Panajachel, a orillas del Lago Atitlán."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo y tarde libre frente al lago."
+      }
+     ]
+    },
+    {
+     "fecha": "Mié 3 mar",
+     "lugar": "Panajachel (Lago Atitlán)",
+     "titulo": "Panajachel (Lago Atitlán)",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609688589_n6v05.jpg",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Desayuno en el hotel frente al Lago Atitlan, el lago más bello del mundo. Comenzamos el día visitando Santa Catarina Palopó, un pintoresco pueblo conocido por su proyecto de arte comunitario: sus coloridos murales inspirados en el textil maya. "
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Más tarde continuaremos hacia San Antonio Palopó, el pueblo vecino, donde almorzaremos y visitaremos una fábrica de cerámica elaborada por artesanos locales. "
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Regreso al alojamiento a descansar. Tarde libre"
+      }
+     ]
+    },
+    {
+     "fecha": "Jue 4 mar",
+     "lugar": "Panajachel (Lago Atitlán)",
+     "titulo": "Panajachel (Lago Atitlán)",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789610401846_msz08.jpg",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Desayuno en el hotel y, por primera vez, nos dirigimos al embarcadero para tomar la lancha rumbo a San Juan La Laguna, uno de los pueblos más auténticos del Lago Atitlan."
+      },
+      {
+       "franja": "Mañana",
+       "texto": "Realizaremos un taller de cocina tradicional Tz’utujil. Almuerzo en el lugar"
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Despues de dar un recorrido por el pueblo cerramos la visita subiendo al Mirador Kaqasiiwaan, desde donde tendremos una vista panorámica privilegiada del lago y los volcanes que lo rodean"
+      }
+     ]
+    },
+    {
+     "fecha": "Vie 5 mar",
+     "lugar": "San Lucas Tolimán",
+     "titulo": "San Lucas Toliman",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789610849456_iqndm.jpg",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Después de desayunar hacemos el check out y partimos hacia el pueblo San Lucas Tolimán. Chech-in en el nuevo hotel. "
+      },
+      {
+       "franja": "Mañana",
+       "texto": "Haremos un taller de telar de cintura en los jardines del hotel. Al finalizar, cada una se llevará un souvenir tejido a casa.  Almuerzo con vista al lago y los volcanes."
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Por la tarde visitaremos a una comunidad de bordadoras que ha atravesado situaciones de violencia de género. Nos enseñarán en este taller de bordado una técnica distinta, y cada una bordará su propia tote bag! Regreso al hotel y tiempo libre."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Regreso al hotel. Tiempo libre."
+      }
+     ]
+    },
+    {
+     "fecha": "Sáb 6 mar",
+     "lugar": "Reserva / Ciudad de Guatemala",
+     "titulo": "El ave nacional",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789611376007_ivo4l.jpg",
+     "momentos": [
+      {
+       "franja": "Madrugada",
+       "texto": "Nos levantaremos 3:30 de la mañana para hacer una excursion muy especial: Avistamiento del ave nacional Quetzal."
+      },
+      {
+       "franja": "Mañana",
+       "texto": "Desayuno y check-out. Tiempo libre"
+      },
+      {
+       "franja": "Tarde",
+       "texto": "Almuerzo y traslado a la Ciudad de Guatemala. Check-in. Dia de relax en el hotel o visita al centro historico de la ciudad (opcional)."
+      },
+      {
+       "franja": "Noche",
+       "texto": "Cena de despedida en el Restaurante Giratorio del Hotel Vista Quince"
+      }
+     ]
+    },
+    {
+     "fecha": "Dom 7 mar",
+     "lugar": "Aeropuerto",
+     "titulo": "Fin del recorrido",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789612425876_bvbkk.jpg",
+     "momentos": [
+      {
+       "franja": "Mañana",
+       "texto": "Desayuno en el Hotel Vista Quince."
+      },
+      {
+       "franja": "Mañana",
+       "texto": "Check-out y traslado al aeropuerto. Fin del recorrido."
+      }
+     ]
+    }
+   ],
+   "anfitrionas": [
+    {
+     "nombre": "Marianela Gette Gil",
+     "ig": "@flylikebuttterfly",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789612600001_mxare.jpg"
+    },
+    {
+     "nombre": "Manuela",
+     "ig": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789612732803_09yqz.jpg"
+    },
+    {
+     "nombre": "Pascuala",
+     "ig": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789612812000_b59v7.jpg"
+    }
+   ],
+   "acceso": "recomendacion",
+   "anfitrion": "Marianela",
+   "estado": "",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "daytrip-chichi",
+   "tipo": "daytrip",
+   "titulo": "Day trip a Chichicastenango",
+   "subtitulo": "Desde Ciudad de Guatemala",
+   "fechas": "",
+   "duracion": "1 día",
+   "lugar": "",
+   "precio": "Q 750",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789660768532_kd269_IMG_2444_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789699327630_62q3q_IMG_0093.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789699328911_cd8la_IMG_3181__1_.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789699419049_z98gs_IMG_0662.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789699440338_41s7r_IMG_2472.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789752753062_8wzx4_IMG_1105.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789752761381_4npq7_aafe9b07-4194-4677-b532-960482cce5a3.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789752761798_de2od_f8da9f79-7b46-4db1-a0ac-43889c97b8be.jpeg"
+   ],
+   "descripcion": "Nos vamos junto a Cristha Fuentes @cristhadesign y Marianela de @flylikebuttterfly a Chichicastenango!\nVamos a recorrer su mercado, descubrir textiles y comprar tus propios huipiles directamente a nuestros proveedores de confianza. Pero esta experiencia va mucho más allá del mercado: nos alejamos de los circuitos tradicionales para conocer la aldea Chontalá, compartir con sus artesanas y acercarnos a una comunidad que nos abre las puertas de su casa y de su día a día.\nAPOYO LOCALPara nosotras, viajar también significa apoyar lo local. Por eso buscamos que nuestras experiencias generen un…",
+   "incluye": [
+    "Transporte privado último modelo, con aire acondicionado, seguro de pasajeros. Agua y",
+    "Recorrido por el mercado de",
+    "Visita a proveedores de textiles y",
+    "Visita a",
+    "Caldito de pollo tradicional + café y",
+    "Parada en el mirador de",
+    "Acompañamiento y coordinación durante todo el"
+   ],
+   "no_incluye": [
+    "Desayuno",
+    "Compras",
+    "Propinas"
+   ],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "Marianela",
+     "ig": "https://www.instagram.com/flylikebuttterfly/",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789677354276_5212v.jpg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "sold_out",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "exp-quetzal-pedreria-mayu",
+   "tipo": "taller",
+   "titulo": "Taller de bordado de Quetzal",
+   "subtitulo": "Mayú Handmade",
+   "fechas": "24 de octubre",
+   "duracion": "5 horas",
+   "lugar": "",
+   "precio": "Q 666",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-pedreria-mayu/1789623593968_7bida_1789619701207_9611v_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-pedreria-mayu/1789700227854_6gjrn_1789699621804_5r0hf_IMG_8046_h.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-pedreria-mayu/1789700266135_y4weg_1789699622819_v6klq_IMG_8045_h.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-pedreria-mayu/1789699624560_vuf7v_IMG_8042.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-pedreria-mayu/1789700458943_cj9w3_1789700334160_7imfy_1789700297209_xzv2v_1789699627139_dth8d_IMG_8044_h_h_h.jpg"
+   ],
+   "descripcion": "Un proyecto pensado especialmente para Guatemala e inspirado en una de sus aves más emblemáticas: el Quetzal. Vamos a bordarlo en pedrería, aprendiendo a combinar diferentes tamaños, colores y texturas para darle brillo, volumen y movimiento a cada parte de nuestro diseño.\nTambién vas a aprender a armar tu prendedor para que puedas lucir tu bordado en cualquier prenda o accesorio. Voy a acompañarte durante todo el proceso y te llevarás material de apoyo para que puedas continuar el proyecto en casa, repasando cada paso y terminándolo con",
+   "incluye": [
+    "Materiales y coffee"
+   ],
+   "no_incluye": [],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "Valeria Gonzalez",
+     "ig": "@valito.gonzalezz",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-pedreria-mayu/1789619999430_mmflg.jpg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "sold_out",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "exp-bandolera-mayu",
+   "tipo": "taller",
+   "titulo": "Bandolera Viajera + Strap",
+   "subtitulo": "Mayú Handmade",
+   "fechas": "",
+   "duracion": "5 horas",
+   "lugar": "Ciudad de Guatemala",
+   "precio": "Q 890",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-bandolera-mayu/1789678100151_ty3kf_19_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-bandolera-mayu/1789678935465_hbb19_IMG_5611.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-bandolera-mayu/1789701433838_c8aww_IMG_6994.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-bandolera-mayu/1789701434766_tslpl_IMG_7000.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-bandolera-mayu/1789702368124_tskmz_1789702334784_xqp1e_IMG_7033_h_h.jpg"
+   ],
+   "descripcion": "Vas a aprender a crear tu propia Cartera Bandolera Viajera. Ideal para llevar a todos lados! Maria te va a acompañar en cada paso enseñándote la técnica ancestral de la costura artesanal a 2 agujas y la técnica de remachado. Te llevas a casa tu cartera + strap terminada!\nPuedes elegir entre color de cuero: caramelo, bordó y",
+   "incluye": [
+    "Materiales",
+    "Strap bordada a elegir + cuero",
+    "Coffee"
+   ],
+   "no_incluye": [],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "María · Sono Handmade",
+     "ig": "@sono.handmade",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-bandolera-mayu/1789679544258_ej166.jpeg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "exp-portapasaportes-mayu",
+   "tipo": "taller",
+   "titulo": "Porta Pasaporte en cuero",
+   "subtitulo": "Mayú Handmade",
+   "fechas": "",
+   "duracion": "4 horas",
+   "lugar": "Ciudad de Guatemala",
+   "precio": "Q 670",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-portapasaportes-mayu/1789689854698_ci85f_IMG_8534_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-portapasaportes-mayu/1789689958857_92w5x_IMG_8534_h.jpg"
+   ],
+   "descripcion": "Vas a aprender a Crear tu propio Porta pasaportes. Ideal para guardar tus documentos y llevar en todos tus viajes! Maria te va a acompañar en cada paso enseñándote la técnica ancestral de la costura artesanal a 2 agujas. Te llevas a casa tu porta pasaportes",
+   "incluye": [
+    "Materiales",
+    "Coffee"
+   ],
+   "no_incluye": [],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "María · Sono Handmade",
+     "ig": "@sono.handmade",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-portapasaportes-mayu/1789690028733_44f5s.jpeg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "exp-quetzal-hilos-cristha",
+   "tipo": "taller",
+   "titulo": "Quetzal bordado en hilos",
+   "subtitulo": "Cristha Fuentes",
+   "fechas": "",
+   "duracion": "5 horas ",
+   "lugar": "Ciudad de Guatemala",
+   "precio": "Q 592",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-hilos-cristha/1789690428525_n3mso_0c137819-dea9-4c6b-b18f-04a94a066f65_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-hilos-cristha/1789690709948_8ujwr_IMG_8032_h.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-hilos-cristha/1792371353253_aorg1_1789765496634_my2bv_1789765481598_7algt_0c137819-dea9-4c6b-b18f-04a94a066f65_h_h.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-hilos-cristha/1789765701030_1crgk_taller_de_quetzal_con_hilo.jpg"
+   ],
+   "descripcion": "Un proyecto pensado especialmente para Guatemala e inspirado en una de sus aves más emblemáticas: el Quetzal. \nVamos a aprender a direccionar cada puntada para construir sus formas y plumas, jugando con los colores para crear luces y sombras y darle profundidad al bordado. Un proceso donde cada puntada va tomando su lugar para darle vida a nuestro Quetzal.\nTambién vas a aprender a armar tu prendedor para que puedas lucir tu bordado en cualquier prenda o accesorio. Voy a acompañarte durante todo el proceso y te llevarás material de apoyo para que puedas continuar el proyecto en casa, teniendo…",
+   "incluye": [
+    "Materiales",
+    "Coffee"
+   ],
+   "no_incluye": [],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "Valito González",
+     "ig": "@valito.gonzalezz",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-hilos-cristha/1789697801644_zubyx.jpeg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "exp-bandolera-cristha",
+   "tipo": "taller",
+   "titulo": "Bandolera Viajera + Strap",
+   "subtitulo": "Cristha Fuentes",
+   "fechas": "",
+   "duracion": "",
+   "lugar": "Ciudad de Guatemala",
+   "precio": "Q 890",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-bandolera-cristha/1789765794807_ots45_1789762261455_7uilf_IMG_8585_v_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-bandolera-cristha/1789766077853_u2l1l_IMG_5579.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-bandolera-cristha/1789766078843_e15fx_IMG_5548.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-bandolera-cristha/1789766144905_6rnj3_IMG_5338.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-bandolera-cristha/1789766146558_q6ayw_IMG_5595.jpeg"
+   ],
+   "descripcion": "Vas a aprender a crear tu propia Cartera Bandolera Viajera. Ideal para llevar a todos lados! Maria te va a acompañar en cada paso enseñándote la técnica ancestral de la costura artesanal a 2 agujas y la técnica de remachado. Te llevas a casa tu cartera + strap terminada!\nPuedes elegir entre color de cuero: caramelo, bordó y",
+   "incluye": [
+    "Materiales",
+    "Strap bordada a elegir + cuero",
+    "Coffee"
+   ],
+   "no_incluye": [],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "María · Sono Handmade",
+     "ig": "@sono.handmade",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-bandolera-cristha/1789702851234_ec9g3.jpeg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "exp-quetzal-pedreria-wayil",
+   "tipo": "taller",
+   "titulo": "Taller de Bordado Quetzal",
+   "subtitulo": "MAYÚ Handmade · Ciudad de Guatemala",
+   "fechas": "24 de octubre",
+   "duracion": "5 horas",
+   "lugar": "",
+   "precio": "Q 666",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-pedreria-wayil/1789620385194_ykupc.jpeg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-pedreria-wayil/1789767879245_tqjq2_IMG_7969.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-pedreria-wayil/1789767880662_72qiz_95698756-cb64-40d6-80ec-a24a1dbb07c0.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-pedreria-wayil/1789767945018_914ag_IMG_8044.jpeg"
+   ],
+   "descripcion": "Un proyecto pensado especialmente para Guatemala e inspirado en una de sus aves más emblemáticas: el Quetzal. Vamos a bordarlo en pedrería, aprendiendo a combinar diferentes tamaños, colores y texturas para darle brillo, volumen y movimiento a cada parte de nuestro diseño.\nTambién vas a aprender a armar tu prendedor para que puedas lucir tu bordado en cualquier prenda o accesorio. Voy a acompañarte durante todo el proceso y te llevarás material de apoyo para que puedas continuar el proyecto en casa, repasando cada paso y terminándolo con",
+   "incluye": [
+    "Materiales + Coffee"
+   ],
+   "no_incluye": [],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "Valeria Gonzalez",
+     "ig": "@valito.gonzalezz",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-pedreria-wayil/1789620586512_mlvm7.jpg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "sold_out",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "cafecito-creativo-jwe",
+   "tipo": "evento",
+   "titulo": "Cafecito Creativo en Guate",
+   "subtitulo": "Gratis",
+   "fechas": "",
+   "duracion": "2 horas",
+   "lugar": "",
+   "precio": "",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/cafecito-creativo-jwe/1790559349366_tptxe_Tezza-8243_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/cafecito-creativo-jwe/1790559228545_9et7z_Disen_o_sin_ti_tulo__25_.png"
+   ],
+   "descripcion": "Si sos artista, artesana, diseñadora o emprendedora, te queremos invitar a compartir una tarde diferente en Guatemala para tomar un cafecito, charlar, conocernos, compartir experiencias, ideas y generar nuevos vínculos entre personas del mundo creativo.\n\n📍 Cristha Fuentes · Avenida La Reforma 13-70, Cdad. de Guatemala\n📅 Viernes 23 de octubre\n⏰ 17:30 hs\nTus anfitrionas\nValeria González https://www.instagram.com/valito.gonzalezz/\nMarianela Gette https://www.instagram.com/flylikebuttterfly/\nMaria Martínez https://www.instagram.com/sono.handmade/\nChrista…",
+   "incluye": [],
+   "no_incluye": [],
+   "dias": [],
+   "anfitrionas": [],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "sold_out",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "avistamiento-del-quetzal-x8r",
+   "tipo": "experiencia",
+   "titulo": "Avistamiento del Quetzal",
+   "subtitulo": "Desde Ciudad de Guatemala",
+   "fechas": "",
+   "duracion": "1 noche y 2 días",
+   "lugar": "",
+   "precio": "",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/avistamiento-del-quetzal-x8r/1795552593016_rbhuf_4861c348-30bb-493c-9aec-3bd1c028893e_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/avistamiento-del-quetzal-x8r/1795555145039_fw14l_78d6a5b4-68d5-4526-a310-2ff397150447.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/avistamiento-del-quetzal-x8r/1795555244074_2setx_IMG_3430.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/avistamiento-del-quetzal-x8r/1795555248876_pkrz8_IMG_3293.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/avistamiento-del-quetzal-x8r/1795555252238_g8khc_IMG_3119.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/avistamiento-del-quetzal-x8r/1795555253067_u42d1_IMG_8572.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/avistamiento-del-quetzal-x8r/1795555255563_urvvq_IMG_8893.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/avistamiento-del-quetzal-x8r/1795555396478_nyqrr_IMG_2280.jpeg"
+   ],
+   "descripcion": "Una escapada para conectar con la naturaleza y vivir una experiencia única en Guatemala.\nNos vamos junto a Marianela de @flylikebuttterfly a descubrir uno de los tesoros más fascinantes de Guatemala: ¡el quetzal, el ave nacional, en su hábitat natural!\nSerá una experiencia de 2 días y 1 noche, con alojamiento en el encantador Hotel Tolimán, un espacio rodeado de naturaleza, con piscina, jardines preciosos, huerta propia y una gastronomía deliciosa.\nDÍA 1 | Nos vamos a San Lucas Tolimán6:30 am: Salida puntual desde Zona 14 (punto de encuentro a definir).\nViajamos hacia San Lucas Tolimán en…",
+   "incluye": [
+    "⁠Transporte privado de",
+    "Una noche de",
+    "Desayuno, impuestos, uso de kayaks, piscina, jardines y",
+    "⁠Excursión para el avistamiento del quetzal (¡que es realmente"
+   ],
+   "no_incluye": [
+    "Cena",
+    "Compras",
+    "Propinas"
+   ],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "Marianela Gette Gil",
+     "ig": "https://www.instagram.com/flylikebuttterfly",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/avistamiento-del-quetzal-x8r/1795557899148_c2vkn.jpeg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "activo",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "taller-de-bordado-con-manuela-y-pascuala-t9e",
+   "tipo": "taller",
+   "titulo": "Taller de Bordado",
+   "subtitulo": "",
+   "fechas": "",
+   "duracion": "3 horas",
+   "lugar": "",
+   "precio": "",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790558672377_ww8k9_FLYLIKESTORE-70_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560170971_9a1pm_FLYLIKESTORE-70.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560174146_rn87y_FLYLIKESTORE-73.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560777809_6a18m_FLYLIKESTORE-1.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560803347_pwcm7_FLYLIKESTORE-63.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560833440_viqvz_FLYLIKESTORE-74.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560838244_vpgox_FLYLIKESTORE-80.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560841225_jy06e_FLYLIKESTORE-75.jpg"
+   ],
+   "descripcion": "¿Te gustaría bordar en comunidad? 🪡🧵Así son nuestros talleres de bordado en Antigua y Ciudad de Guatemala 🇬🇹\n\nDe la mano de Manuela y Pascuala, bordadoras de Chichicastenango, vas a aprender sus técnicas, descubrir cómo eligen colores y diseños, y bordar tu propia faja paso a paso. Ellas te guían, te comparten sus saberes y te acompañan en todo el proceso, ya sea que elijas uno de nuestros diseños o traigas el tuyo propio.\n\nNuestros talleres incluyen todos los materiales, coffee break y, sobre todo, un espacio para crear, compartir y conectar.\n\nMuy pronto estaremos anunciando la próxima",
+   "incluye": [
+    "Materiales y Coffee"
+   ],
+   "no_incluye": [],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "Lilian",
+     "ig": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790567971836_8hwiu_IMG_8912.jpeg"
+    },
+    {
+     "nombre": "Laura",
+     "ig": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790733254331_gvy22_a604adaa-8f57-44b4-9766-ec73fb284b22.jpeg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "proximamente",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "day-trip-chichicastenango-e8t",
+   "tipo": "daytrip",
+   "titulo": "Day trip a Chichicastenango",
+   "subtitulo": "Desde Ciudad de Guatemala",
+   "fechas": "",
+   "duracion": "12 horas",
+   "lugar": "",
+   "precio": "Q 750",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-e8t/1794704136538_wew64_IMG_0095_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-e8t/1794704969285_57ew6_1794704930946_q5ofn_IMG_0008_h_h.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-e8t/1790880281928_4ax26_chichi2.JPG",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-e8t/1794704387294_15hw9_IMG_9769.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-e8t/1794704391575_cobq7_IMG_9015.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-e8t/1794704394574_85529_c7518951-72f9-42fb-9a81-5d75ecbb10bd.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-e8t/1794704396196_ukwt7_a68c2b14-537f-4d4d-aa9e-c0e3b8db7cb1.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-e8t/1794704399085_kgo8c_IMG_0275.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-e8t/1794704516682_s23qh_IMG_0554.jpeg"
+   ],
+   "descripcion": "Nos vamos junto a Marianela de @flylikebuttterfly a Chichicastenango!\nVamos a recorrer su mercado, descubrir textiles y comprar tus propios huipiles directamente a nuestros proveedores de confianza. Pero esta experiencia va mucho más allá del mercado: nos alejamos de los circuitos tradicionales para conocer la aldea Chontalá, compartir con sus artesanas y acercarnos a una comunidad que nos abre las puertas de su casa y de su día a día.\nAPOYO LOCALPara nosotras, viajar también significa apoyar lo local. Por eso buscamos que nuestras experiencias generen un impacto directo en las personas y…",
+   "incluye": [
+    "Transporte privado último modelo, con aire acondicionado, seguro de pasajeros. Agua y",
+    "Recorrido por el mercado de Chichi con un guía local los primeros 45",
+    "Visita a proveedores de textiles y",
+    "Visita a",
+    "Caldito de pollo tradicional + café y",
+    "Parada en el mirador de",
+    "Acompañamiento y coordinación durante todo el"
+   ],
+   "no_incluye": [
+    "Desayuno",
+    "Compras",
+    "Propinas"
+   ],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "Marianela Gette Gil",
+     "ig": "https://www.instagram.com/flylikebuttterfly/",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-e8t/1790880053762_hve8y.jpg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "sold_out",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "bolsa-chapina-kk5",
+   "tipo": "taller",
+   "titulo": "Bolsa Chapina",
+   "subtitulo": "Cristha Fuentes · Ciudad de Guatemala",
+   "fechas": "",
+   "duracion": "4 horas",
+   "lugar": "",
+   "precio": "Q 816",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/bolsa-chapina-kk5/1792115075797_txyiw_IMG_9775_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/bolsa-chapina-kk5/1792115411302_ki578_IMG_9775.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/bolsa-chapina-kk5/1792115412289_wqipc_0d0ed8a0-0c4e-46a6-9f54-df2a3a2b818d.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/bolsa-chapina-kk5/1792115414008_nhn27_IMG_9753.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/bolsa-chapina-kk5/1792115416138_2f72z_IMG_9780.jpeg"
+   ],
+   "descripcion": "🇬🇹 NUEVO TALLER BOLSA CHAPINA 🇬🇹\nPañuelo o bolsa… ¡tú eliges! 😍\nMaría te va a enseñar a trabajar con cueros y tientos para darle una vida única a este hermoso diseño ilustrado exclusivamente para @flylikestore por @jessicaguttelewitz\nY además vas a realizar el CHARM colgante de la flor nacional de Guatemala: la monja blanca 🤍\nUn diseño increíble y súper cool para llevar a todos lados y con orgullo las raíces de tu tierra 🤲🌸🦜\nCupos",
+   "incluye": [
+    "Materiales (siii incluye el pañuelo de",
+    "Coffee"
+   ],
+   "no_incluye": [],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "Maria",
+     "ig": "https://www.instagram.com/sono.handmade/",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/bolsa-chapina-kk5/1792115649802_xeoke.jpeg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "activo",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "day-trip-chichicastenango-15-de-nov-sdb",
+   "tipo": "daytrip",
+   "titulo": "Day Trip Chichicastenango",
+   "subtitulo": "Desde Ciudad de Guatemala",
+   "fechas": "",
+   "duracion": "12 horas",
+   "lugar": "",
+   "precio": "Q 750",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1790905691309_tw87k_IMG_0136_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1790905889548_p6h8k_IMG_0136.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1790905890071_x8gf7_IMG_0148.JPG",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1790905890536_zefnt_viaje_grupal_-_grupo_gisella.JPG",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1790906018201_k9h9u_artesanas1.jpg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1790906056569_995a2_chichi3.JPG",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1792472053690_scdnz_IMG_9015.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1792472058316_g8w6c_IMG_8993.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1792472114396_tw3yf_IMG_0101.jpeg"
+   ],
+   "descripcion": "Nos vamos junto a Marianela de @flylikebuttterfly a Chichicastenango!\nVamos a recorrer su mercado, descubrir textiles y comprar tus propios huipiles directamente a nuestros proveedores de confianza. Pero esta experiencia va mucho más allá del mercado: nos alejamos de los circuitos tradicionales para conocer la aldea Chontalá, compartir con sus artesanas y acercarnos a una comunidad que nos abre las puertas de su casa y de su día a día.\nAPOYO LOCALPara nosotras, viajar también significa apoyar lo local. Por eso buscamos que nuestras experiencias generen un impacto directo en las personas y…",
+   "incluye": [
+    "Transporte privado último modelo, con aire acondicionado, seguro de",
+    "Recorrido por el mercado de Chichi con un guía local los primeros 45",
+    "Visita a proveedores de textiles y",
+    "Visita a",
+    "Caldito de pollo tradicional + café y",
+    "Parada en el mirador de",
+    "Acompañamiento y coordinación durante todo el"
+   ],
+   "no_incluye": [
+    "Desayuno",
+    "Compras",
+    "Propinas"
+   ],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "Marianela Gette Gil",
+     "ig": "https://www.instagram.com/flylikebuttterfly/",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1790881117681_poazs.jpg"
+    },
+    {
+     "nombre": "Susana Herrera",
+     "ig": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1792471695924_ecews_WhatsApp_Image_2026-10-19_at_22.28.32.jpeg"
+    },
+    {
+     "nombre": "Nicky ",
+     "ig": "",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/day-trip-chichicastenango-15-de-nov-sdb/1792472507689_qpp88_IMG_8991.jpeg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "sold_out",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "chaleco-de-cuero-strap-uyp",
+   "tipo": "taller",
+   "titulo": "Chaleco de Cuero + Strap",
+   "subtitulo": "Mayú Handmade",
+   "fechas": "Sábado 24 de Octubre ",
+   "duracion": "5 horas",
+   "lugar": "",
+   "precio": "Q 1335",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/chaleco-de-cuero-strap-uyp/1791821446586_z87r7_IMG_0399_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/chaleco-de-cuero-strap-uyp/1791823071617_uvbbx_3f14cf6d-658e-46f4-b474-936f2807a788.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/chaleco-de-cuero-strap-uyp/1791823073206_qeuk5_IMG_0538.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/chaleco-de-cuero-strap-uyp/1791823075743_bzuos_IMG_0483.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/chaleco-de-cuero-strap-uyp/1791823078121_ipocg_fd445d4c-55b3-4c92-9131-8df6711ca2bd.jpeg"
+   ],
+   "descripcion": "Vas a aprender a realizar tu propio Chaleco a mano y con cuero vacuno argentino. Vamos a fusionar sus piezas en conjunto con fajas bordadas de Guatemala, vas a llevarlo terminado y listo para usar.\nVeremos la técnica de remachado y la costura con",
+   "incluye": [
+    "Materiales",
+    "Strap bordada a elegir + cuero",
+    "Coffee"
+   ],
+   "no_incluye": [],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "María · Sono Handmade",
+     "ig": "https://www.instagram.com/sono.handmade/",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/chaleco-de-cuero-strap-uyp/1791822139589_dg4bs.jpeg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "activo",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
+   "slug": "corazon-guatemalteco-4s8",
+   "tipo": "taller",
+   "titulo": "Corazón Guatemalteco",
+   "subtitulo": "MAYÚ  · Ciudad de Guatemala",
+   "fechas": "",
+   "duracion": "",
+   "lugar": "",
+   "precio": "Q 703",
+   "precio_regular": "",
+   "cupo": null,
+   "ocupados": null,
+   "habitaciones": null,
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/corazon-guatemalteco-4s8/1792269585629_fvf86_1792269567329_nwf4b_1792269549992_5oxft_9a7e7633-2828-461d-8268-e957e4a082b0_v_v_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/corazon-guatemalteco-4s8/1792269887819_2ctkx_IMG_8572.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/corazon-guatemalteco-4s8/1792269890791_pzz35_IMG_8574.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/corazon-guatemalteco-4s8/1792269894808_erfsf_IMG_8573.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/corazon-guatemalteco-4s8/1792269898043_r2mc1_IMG_8571.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/corazon-guatemalteco-4s8/1792269901668_8pkku_652892e0-b48e-4558-ad4f-d607cc872710.jpeg"
+   ],
+   "descripcion": "Técnica Mixta es uno de los proyectos que voy a compartir con ustedes en este viaje, combinando hilos, pedrería y diferentes materiales para crear una pieza llena de color, detalles y mucha identidad guatemalteca.",
+   "incluye": [
+    "Materiales + Coffee"
+   ],
+   "no_incluye": [],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "Valito Gonzalez",
+     "ig": "https://www.instagram.com/valito.gonzalezz/",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/corazon-guatemalteco-4s8/1792269480199_e2kdp.jpeg"
+    }
+   ],
+   "acceso": "abierto",
+   "anfitrion": "Marianela",
+   "estado": "activo",
+   "color": "coral",
+   "foto_pendiente": ""
+  }
+ ]
+}

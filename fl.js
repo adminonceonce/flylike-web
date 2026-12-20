@@ -1,0 +1,45 @@
+// Flylike Experiences · lógica compartida.
+// Todo el contenido sale de data/experiencias.json: para cambiar un viaje, una foto o un precio, se edita ese archivo.
+const FL = {
+  datos: null,
+  async cargar() {
+    if (this.datos) return this.datos;
+    const r = await fetch('data/experiencias.json', { cache: 'no-store' });
+    this.datos = (await r.json()).experiencias;
+    return this.datos;
+  },
+  param(k) { return new URLSearchParams(location.search).get(k); },
+  async una() { const d = await this.cargar(); return d.find(e => e.slug === this.param('v')) || d[0]; },
+  e(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); },
+  foto(x, clase = '', alt = '') {
+    const u = x.portada || (x.fotos || [])[0];
+    if (u) return `<img class="${clase}" src="${this.e(u)}" alt="${this.e(alt || x.titulo)}" loading="lazy">`;
+    return `<div class="${clase} ph ph-${x.color || 'coral'}">${this.e(x.foto_pendiente || 'Foto por poner')}</div>`;
+  },
+  agotado(x) { return x.estado === 'sold_out'; },
+  etiqueta(x) {
+    if (this.agotado(x)) return 'Agotado';
+    if (x.estado === 'nuevo') return 'Nuevo';
+    if (x.estado === 'proximamente') return 'Próximamente';
+    if (x.cupo && x.ocupados != null && x.cupo - x.ocupados <= 6) return `Quedan ${x.cupo - x.ocupados} lugares`;
+    return '';
+  },
+  esViaje(x) { return x.tipo === 'viaje'; },
+  // Viajes de varios días: por recomendación. Talleres y day trips: reserva directa.
+  siguiente(x) { return x.acceso === 'recomendacion' ? `acceso.html?v=${x.slug}` : `pago.html?v=${x.slug}`; },
+  sena(x) {
+    const m = String(x.precio || '').match(/([^\d]*)([\d.,]+)/);
+    if (!m) return null;
+    const n = parseFloat(m[2].replace(/\./g, '').replace(',', '.'));
+    const pref = m[1].trim() || '$';
+    const f = v => pref + ' ' + v.toLocaleString('es-MX', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    return this.esViaje(x) ? { total: f(n), hoy: f(n / 2), saldo: f(n / 2), pct: '50%' } : { total: f(n), hoy: f(n), saldo: null, pct: '100%' };
+  },
+  cabecera(activo = 'viajes', volver = '') {
+    const izq = volver
+      ? `<a class="volver" href="${volver}" aria-label="Volver"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4A423A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>`
+      : '';
+    return `<div class="banda"></div><header class="top"><div class="barra">${izq}<a class="marca" href="index.html"><img src="img/logo.png" alt=""><span>Flylike Experiences</span></a><span style="width:44px"></span></div>
+      ${volver ? '' : `<nav aria-label="Secciones"><a class="${activo === 'viajes' ? 'on' : ''}" href="index.html#viajes">Viajes</a><a class="${activo === 'exp' ? 'on' : ''}" href="index.html#experiencias">Experiencias</a><a href="index.html#como">Cómo viajamos</a><a href="https://flylikestore.com">Tienda</a></nav>`}</header>`;
+  }
+};

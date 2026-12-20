@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flylike Experiences · Viajes y talleres</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="fl.css">
+</head>
+<body>
+<div id="cab"></div>
+<main class="wrap ancho">
+  <div class="historias" id="historias" aria-label="Destacados"></div>
+  <section id="viajes">
+    <div class="seccion"><h2>Próximos viajes</h2><span class="eyebrow">Por recomendación</span></div>
+    <div class="feed" id="feed"></div>
+  </section>
+  <section id="experiencias">
+    <div class="seccion"><h2>Talleres y day trips</h2><span class="eyebrow">Reserva directa</span></div>
+    <div class="rejilla" id="rejilla"></div>
+  </section>
+  <section id="como" class="bloque">
+    <h2 style="font-size:26px;margin-bottom:8px">Cómo se reserva un viaje</h2>
+    <p class="lead" style="margin:0 0 14px;color:var(--suave)">Los viajes se llenan de boca en boca. Si alguien que ya viajó te recomienda, entras directo.</p>
+    <ol class="lista" style="color:var(--tinta)">
+      <li>Responde a la campaña con la palabra del viaje: GUATE, CHARRO, GRITO o MUERTOS.</li>
+      <li>Mira el viaje: fechas, ruta, anfitrión y precio.</li>
+      <li>Dinos quién te recomendó. Un minuto.</li>
+      <li>Aparta tu lugar con la seña. Si nadie te recomienda, te escribimos por WhatsApp.</li>
+    </ol>
+  </section>
+  <footer class="bloque nota" style="color:var(--suave)">Flylike · accesorios hechos a mano con artesanas de Guatemala y Argentina · <a href="https://flylikestore.com">flylikestore.com</a></footer>
+</main>
+<script src="fl.js"></script>
+<script>
+(async () => {
+  document.getElementById('cab').innerHTML = FL.cabecera('viajes');
+  const d = await FL.cargar();
+  const viajes = d.filter(FL.esViaje).sort((a, b) => FL.agotado(a) - FL.agotado(b));
+  const otras = d.filter(x => !FL.esViaje(x)).sort((a, b) => FL.agotado(a) - FL.agotado(b));
+  document.getElementById('historias').innerHTML = viajes.filter(v => !FL.agotado(v)).map(v =>
+    `<a class="historia" href="viaje.html?v=${v.slug}"><div class="aro">${FL.foto(v, '', '')}</div>${FL.e(v.anfitrion === 'El Charro' ? v.titulo.replace(/ con el Charro/i, '').replace(/^El |^La /, '') : 'Guatemala')}</a>`).join('');
+  document.getElementById('feed').innerHTML = viajes.map(v => {
+    const et = FL.etiqueta(v);
+    const host = (v.anfitrionas || [])[0] || {};
+    return `<a class="post" href="viaje.html?v=${v.slug}">
+      ${FL.foto(v, 'media')}<div class="velo"></div>
+      <div class="quien">${host.foto ? `<img src="${FL.e(host.foto)}" alt="">` : '<i></i>'}<span>${FL.e(v.anfitrion === 'El Charro' ? 'El Charro' : '@flylikebuttterfly')}</span></div>
+      ${et ? `<span class="etq">${FL.e(et)}</span>` : ''}
+      <div class="pie"><span class="eyebrow" style="color:#fff">${FL.e(v.lugar || 'Guatemala')} · ${FL.e(v.duracion)}</span>
+        <h2>${FL.e(v.titulo)}</h2>
+        <div class="chips"><span>${FL.e(v.fechas)}</span>${v.precio && !String(v.precio).startsWith('[') ? `<span>Desde ${FL.e(v.precio)}</span>` : ''}</div></div></a>`;
+  }).join('');
+  document.getElementById('rejilla').innerHTML = otras.map(x =>
+    `<a class="celda" href="viaje.html?v=${x.slug}">${FL.foto(x)}<b>${FL.e(x.titulo)}</b>${FL.agotado(x) ? '<span class="agot">Agotado</span>' : ''}</a>`).join('');
+})();
+</script>
+</body>
+</html>
