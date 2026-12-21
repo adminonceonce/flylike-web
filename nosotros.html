@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flylike Experiences · Sobre nosotros</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="fl.css?v=1797856713">
+</head>
+<body>
+<div id="cab"></div>
+<main class="wrap ancho">
+  <section id="nosotros" class="nosotros" style="margin-top:0">
+    <div class="nos-txt">
+      <div class="eyebrow">Sobre nosotros</div>
+      <h2 id="nosF1"></h2>
+      <h2 class="acento" id="nosF2"></h2>
+      <p class="lead" id="nosTexto"></p>
+    </div>
+    <div class="nos-fotos" id="nosFotos"></div>
+  </section>
+  <section id="equipo">
+    <div class="seccion"><h2>Quién está detrás</h2><span class="eyebrow">Toca para conocerlas</span></div>
+    <div class="equipo" id="equipoLista"></div>
+  </section>
+  <footer class="pie-web">
+    <div class="pie-cols">
+      <div><b>Viajes</b><a href="index.html#viajes">Próximos viajes</a><a href="index.html#como">Cómo se reserva</a></div>
+      <div><b>Experiencias</b><a href="talleres.html">Talleres y day trips</a><a href="index.html#viajeras">Testimonios</a><a href="index.html#preguntas">Preguntas frecuentes</a></div>
+      <div><b>Nosotros</b><a href="nosotros.html">Quiénes somos</a><a href="nosotros.html#equipo">Quién está detrás</a><a href="index.html#impacto">Impacto</a></div>
+      <div><b>Flylike</b><a href="https://flylikestore.com">Tienda</a><a href="https://www.instagram.com/flylikestore/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+    <div class="nota">Flylike · accesorios y viajes hechos a mano con artesanas de Guatemala y Argentina</div>
+  </footer>
+</main>
+<script src="fl.js?v=1797856713"></script>
+<script>
+(async () => {
+  const d = await FL.cargar();
+  document.getElementById('cab').innerHTML = FL.cabecera('nos', '', d);
+  FL.menuViajes();
+  const todo = FL.todo, $ = id => document.getElementById(id);
+  const N = todo.nosotros || {};
+  $('nosF1').textContent = N.frase1 || ''; $('nosF2').textContent = N.frase2 || ''; $('nosTexto').textContent = N.texto || '';
+  $('nosFotos').innerHTML = (N.fotos || []).map(u => `<img src="${FL.e(u)}" alt="" loading="lazy">`).join('');
+  $('equipoLista').innerHTML = (todo.equipo || []).map(p => `<details class="persona"><summary>
+      <img src="${FL.e(p.foto)}" alt="${FL.e(p.nombre)}" loading="lazy"><b>${FL.e(p.nombre)}</b><small>${FL.e(p.rol)}</small></summary>
+      <div class="persona-bio"><p>${FL.e(p.bio)}</p>${p.lugar ? `<small>${FL.e(p.lugar)}</small>` : ''}${p.ig ? `<a href="${FL.e(p.ig)}" target="_blank" rel="noopener">Instagram</a>` : ''}</div></details>`).join('');
+})();
+</script>
+</body>
+</html>

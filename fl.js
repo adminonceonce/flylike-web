@@ -58,7 +58,7 @@ const FL = {
       ? `<a class="volver" href="${volver}" aria-label="Volver"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4A423A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>`
       : '';
     return `<div class="banda"></div><header class="top"><div class="barra">${izq}<a class="marca" href="index.html"><img src="img/logo.png" alt=""><span>Flylike Experiences</span></a><span style="width:44px"></span></div>
-      ${volver ? '' : `<nav aria-label="Secciones"><button type="button" class="nav-viajes ${activo === 'viajes' ? 'on' : ''}" aria-expanded="false" aria-controls="menuViajes">Viajes grupales <span aria-hidden="true">▾</span></button><a class="${activo === 'exp' ? 'on' : ''}" href="index.html#experiencias">Talleres</a><a href="index.html#viajeras">Viajeras</a><a href="index.html#nosotros">Nosotros</a><a href="index.html#impacto">Impacto</a><a href="index.html#preguntas">Preguntas</a><a href="https://flylikestore.com">Tienda</a></nav>
+      ${volver ? '' : `<nav aria-label="Secciones"><button type="button" class="nav-viajes ${activo === 'viajes' ? 'on' : ''}" aria-expanded="false" aria-controls="menuViajes">Viajes grupales <span aria-hidden="true">▾</span></button><a class="${activo === 'exp' ? 'on' : ''}" href="talleres.html">Talleres</a><a href="index.html#viajeras">Viajeras</a><a class="${activo === 'nos' ? 'on' : ''}" href="nosotros.html">Nosotros</a><a href="index.html#impacto">Impacto</a><a href="index.html#preguntas">Preguntas</a><a href="https://flylikestore.com">Tienda</a></nav>
       <div class="menu-viajes" id="menuViajes" hidden></div>`}</header>`;
   }
 };
