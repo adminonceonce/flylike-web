@@ -29,4 +29,4 @@ Los tres viajes del Charro (5 de Mayo, Grito, Día de Muertos) son nuevos.
 - Guardar las respuestas del test en la base y conectar el link de pago de Stripe.
 - Desde el panel aún no se editan: precios de los viajes, cupos, testimonios de la portada, prensa, ni los viajes del Charro (estos siguen en data/experiencias.json).
 
-La versión anterior (maqueta) está en **mockup/**.
+El enlace mockup/ lleva a la web actual. La maqueta original quedó guardada en **mockup/maqueta-original.html**.
