@@ -273,3 +273,11 @@ h1,h2,h3{font-family:var(--serif);font-weight:600}
 .cifras b{font-family:var(--serif);font-weight:600}
 .nosotros h2.acento{font-family:var(--serif);font-weight:500}
 .testi > img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;object-position:center}
+
+/* Portada: video en computadora, foto en celular */
+.portada-video{display:none;width:100%;height:auto;aspect-ratio:1080/608;object-fit:cover}
+@media(min-width:900px){
+  .portada-video{display:block;border-radius:20px}
+  .portada .portada-foto{display:none}
+}
+@media(prefers-reduced-motion:reduce){.portada-video{display:none!important}.portada .portada-foto{display:block!important}}
