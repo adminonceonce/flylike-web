@@ -222,3 +222,9 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0}
   .portada-txt p{color:#fff;font-size:22px;text-shadow:0 1px 8px rgba(0,0,0,.4)}
   .pb-2{border-color:#fff;color:#fff}
 }
+
+/* Logos de prensa repartidos a lo ancho */
+.prensa-banda{background:#fff;padding:26px 16px 22px}
+.prensa-logos{display:flex;flex-wrap:wrap;justify-content:space-evenly;align-items:center;gap:18px 10px;max-width:1100px;margin:0 auto}
+.prensa-logos img{width:auto;height:auto;max-width:86px;max-height:40px;object-fit:contain}
+@media(min-width:900px){.prensa-banda{margin:16px 16px 0;border-radius:20px}.prensa-logos{gap:26px 22px}.prensa-logos img{max-width:118px;max-height:52px}}
