@@ -1,6 +1,23 @@
 // Flylike Experiences · lógica compartida.
 // Todo el contenido sale de data/experiencias.json: para cambiar un viaje, una foto o un precio, se edita ese archivo.
 const FL = {
+  // Menú "Viajes grupales": los viajes agrupados por región y país
+  pais(x) { return /m[eé]xico|puebla|cdmx|charro/i.test([x.lugar, x.anfitrion, x.titulo].join(' ')) ? 'México' : 'Guatemala'; },
+  async menuViajes() {
+    const btn = document.querySelector('.nav-viajes'), panel = document.getElementById('menuViajes');
+    if (!btn || !panel) return;
+    const d = await this.cargar();
+    const viajes = d.filter(x => this.esViaje(x));
+    const regiones = [['Norteamérica', ['México']], ['Centroamérica', ['Guatemala']]];
+    panel.innerHTML = '<div class="mv-cols">' + regiones.map(([r, paises]) => `<div><div class="eyebrow">${r}</div>` + paises.map(p => {
+      const vs = viajes.filter(v => this.pais(v) === p);
+      return `<b>${p}</b>` + (vs.length ? vs.map(v => `<a href="viaje.html?v=${v.slug}">${this.e(v.titulo)}${this.agotado(v) ? ' <em>agotado</em>' : ''}</a>`).join('') : '<span class="mv-pronto">Próximamente</span>');
+    }).join('') + '</div>').join('') + '</div>';
+    const abre = on => { panel.hidden = !on; btn.setAttribute('aria-expanded', on); };
+    btn.onclick = e => { e.stopPropagation(); abre(panel.hidden); };
+    document.addEventListener('click', e => { if (!panel.contains(e.target)) abre(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') abre(false); });
+  },
   datos: null,
   async cargar() {
     if (this.datos) return this.datos;
@@ -41,7 +58,8 @@ const FL = {
       ? `<a class="volver" href="${volver}" aria-label="Volver"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4A423A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>`
       : '';
     return `<div class="banda"></div><header class="top"><div class="barra">${izq}<a class="marca" href="index.html"><img src="img/logo.png" alt=""><span>Flylike Experiences</span></a><span style="width:44px"></span></div>
-      ${volver ? '' : `<nav aria-label="Secciones"><a class="${activo === 'viajes' ? 'on' : ''}" href="index.html#viajes">Viajes</a><a class="${activo === 'exp' ? 'on' : ''}" href="index.html#experiencias">Experiencias</a><a href="index.html#como">Cómo viajamos</a><a href="index.html#viajeras">Viajeras</a><a href="https://flylikestore.com">Tienda</a></nav>`}</header>`;
+      ${volver ? '' : `<nav aria-label="Secciones"><button type="button" class="nav-viajes ${activo === 'viajes' ? 'on' : ''}" aria-expanded="false" aria-controls="menuViajes">Viajes grupales <span aria-hidden="true">▾</span></button><a class="${activo === 'exp' ? 'on' : ''}" href="index.html#experiencias">Talleres</a><a href="index.html#viajeras">Viajeras</a><a href="index.html#nosotros">Nosotros</a><a href="index.html#impacto">Impacto</a><a href="index.html#preguntas">Preguntas</a><a href="https://flylikestore.com">Tienda</a></nav>
+      <div class="menu-viajes" id="menuViajes" hidden></div>`}</header>`;
   }
 };
 

@@ -39,6 +39,35 @@
     <div class="seccion"><h2>Lo que dicen las viajeras</h2><span class="eyebrow">Testimonios reales</span></div>
     <div class="testis" id="testis"></div>
   </section>
+  <section id="momentos">
+    <div class="seccion"><h2>Momentos de viajes pasados</h2><span class="eyebrow">Fotos reales</span></div>
+    <div class="galeria" id="galeria"></div>
+  </section>
+  <section id="nosotros" class="nosotros">
+    <div class="nos-txt">
+      <div class="eyebrow">Sobre nosotros</div>
+      <h2 id="nosF1"></h2>
+      <h2 class="acento" id="nosF2"></h2>
+      <p class="lead" id="nosTexto"></p>
+    </div>
+    <div class="nos-fotos" id="nosFotos"></div>
+  </section>
+  <section id="equipo">
+    <div class="seccion"><h2>Quién está detrás</h2><span class="eyebrow">Toca para conocerlas</span></div>
+    <div class="equipo" id="equipoLista"></div>
+  </section>
+  <section id="impacto" class="impacto">
+    <div class="eyebrow">Impacto</div>
+    <h2 id="impTitulo"></h2>
+    <p class="lead" id="impTexto"></p>
+    <div class="cifras" id="cifras"></div>
+    <p class="fuente" id="impFuente"></p>
+  </section>
+  <section id="preguntas" class="bloque faq">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq-tabs" role="tablist" id="faqTabs"></div>
+    <div id="faqLista"></div>
+  </section>
   <section id="prensa" class="bloque" hidden>
     <div class="eyebrow" style="text-align:center;margin-bottom:12px">Nos mencionaron en</div>
     <div class="prensa" id="prensaLogos"></div>
@@ -46,7 +75,8 @@
   <footer class="pie-web">
     <div class="pie-cols">
       <div><b>Viajes</b><a href="index.html#viajes">Próximos viajes</a><a href="index.html#como">Cómo se reserva</a></div>
-      <div><b>Experiencias</b><a href="index.html#experiencias">Talleres y day trips</a><a href="index.html#viajeras">Testimonios</a></div>
+      <div><b>Experiencias</b><a href="index.html#experiencias">Talleres y day trips</a><a href="index.html#viajeras">Testimonios</a><a href="index.html#preguntas">Preguntas frecuentes</a></div>
+      <div><b>Nosotros</b><a href="index.html#nosotros">Quiénes somos</a><a href="index.html#equipo">Quién está detrás</a><a href="index.html#impacto">Impacto</a></div>
       <div><b>Flylike</b><a href="https://flylikestore.com">Tienda</a><a href="https://www.instagram.com/flylikestore/" target="_blank" rel="noopener">Instagram</a></div>
     </div>
     <div class="nota">Flylike · accesorios y viajes hechos a mano con artesanas de Guatemala y Argentina</div>
@@ -55,8 +85,9 @@
 <script src="fl.js"></script>
 <script>
 (async () => {
-  document.getElementById('cab').innerHTML = FL.cabecera('viajes');
   const d = await FL.cargar();
+  document.getElementById('cab').innerHTML = FL.cabecera('viajes', '', d);
+  FL.menuViajes();
   const viajes = d.filter(FL.esViaje).sort((a, b) => FL.agotado(a) - FL.agotado(b));
   const otras = d.filter(x => !FL.esViaje(x)).sort((a, b) => FL.agotado(a) - FL.agotado(b));
   document.getElementById('rejilla').innerHTML = otras.map(x =>
@@ -103,6 +134,27 @@
     const tic = ahora => { if (!pausa && !quieto && n > 1) { const p = (ahora - t0) / DUR; if (p >= 1) ir(i + 1); else pinta(p); } requestAnimationFrame(tic); };
     muestra(); if (quieto) pinta(1); requestAnimationFrame(tic);
   })();
+
+  // Momentos, nosotros, equipo, impacto y preguntas (todo sale de data/experiencias.json)
+  const todo = FL.todo, $ = id => document.getElementById(id);
+  $('galeria').innerHTML = (todo.galeria || []).map(u => `<img src="${FL.e(u)}" alt="Momento de un viaje Flylike" loading="lazy">`).join('');
+  if (!(todo.galeria || []).length) $('momentos').hidden = true;
+  const N = todo.nosotros || {};
+  $('nosF1').textContent = N.frase1 || ''; $('nosF2').textContent = N.frase2 || ''; $('nosTexto').textContent = N.texto || '';
+  $('nosFotos').innerHTML = (N.fotos || []).map(u => `<img src="${FL.e(u)}" alt="" loading="lazy">`).join('');
+  $('equipoLista').innerHTML = (todo.equipo || []).map(p => `<details class="persona"><summary>
+      <img src="${FL.e(p.foto)}" alt="${FL.e(p.nombre)}" loading="lazy"><b>${FL.e(p.nombre)}</b><small>${FL.e(p.rol)}</small></summary>
+      <div class="persona-bio"><p>${FL.e(p.bio)}</p>${p.lugar ? `<small>${FL.e(p.lugar)}</small>` : ''}${p.ig ? `<a href="${FL.e(p.ig)}" target="_blank" rel="noopener">Instagram</a>` : ''}</div></details>`).join('');
+  const I = todo.impacto || {};
+  $('impTitulo').textContent = I.titulo || ''; $('impTexto').textContent = I.texto || ''; $('impFuente').textContent = I.fuente || '';
+  $('cifras').innerHTML = (I.cifras || []).map(c => `<div><b>${FL.e(c.n)}</b><span>${FL.e(c.t)}</span></div>`).join('');
+  const F = todo.faq || [], grupos = [...new Set(F.map(f => f.grupo))];
+  const pintaFaq = g => {
+    $('faqTabs').innerHTML = grupos.map(x => `<button type="button" role="tab" aria-selected="${x === g}" class="${x === g ? 'on' : ''}" data-g="${FL.e(x)}">${FL.e(x)}</button>`).join('');
+    $('faqLista').innerHTML = F.filter(f => f.grupo === g).map(f => `<details class="preg"><summary>${FL.e(f.p)}</summary><p>${FL.e(f.r)}</p></details>`).join('');
+  };
+  $('faqTabs').onclick = e => { const b = e.target.closest('button'); if (b) pintaFaq(b.dataset.g); };
+  if (grupos.length) pintaFaq(grupos[0]); else $('preguntas').hidden = true;
   const T = FL.todo.testimonios || [];
   document.getElementById('testis').innerHTML = T.map(t => `<figure class="testi">${t.foto ? `<img src="${FL.e(t.foto)}" alt="" loading="lazy">` : ''}
     <blockquote>«${FL.e(t.comentario)}»</blockquote><figcaption><b>${FL.e(t.nombre)}</b>${t.pais ? ' · ' + FL.e(t.pais) : ''}<small>${FL.e(t.viaje)}</small></figcaption></figure>`).join('');

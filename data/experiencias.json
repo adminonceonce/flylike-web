@@ -1788,5 +1788,192 @@
    "foto": ""
   }
  ],
- "prensa": []
+ "prensa": [],
+ "galeria": [
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789624588369_vaw5g_1789624466306_ws8mb_lago_atitlan_h_h.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605064739_ed2pd.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605022968_fuz64.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789606056951_ll1yn.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789606847072_ibsjx.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789608805622_0h2le.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609015229_ref04.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609688589_n6v05.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560170971_9a1pm_FLYLIKESTORE-70.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560174146_rn87y_FLYLIKESTORE-73.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560777809_6a18m_FLYLIKESTORE-1.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560803347_pwcm7_FLYLIKESTORE-63.jpg"
+ ],
+ "nosotros": {
+  "frase1": "No vendemos viajes.",
+  "frase2": "Vendemos historias, experiencias y conexión.",
+  "texto": "Flylike nació en Guatemala, de la mano de las artesanas que bordan nuestras straps. Cada viaje es una invitación a sentarse con ellas: bordar en Chontalá, teñir con índigo, cocinar en San Juan La Laguna y volver a casa con algo hecho por tus manos y muchas historias para contar.",
+  "fotos": [
+   "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789624588369_vaw5g_1789624466306_ws8mb_lago_atitlan_h_h.jpg",
+   "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560170971_9a1pm_FLYLIKESTORE-70.jpg"
+  ]
+ },
+ "equipo": [
+  {
+   "nombre": "Marianela Gette Gil",
+   "rol": "Fundadora de Flylike",
+   "lugar": "Guatemala y Argentina",
+   "ig": "https://www.instagram.com/flylikebuttterfly/",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789612600001_mxare.jpg",
+   "bio": "Emprendedora, fotógrafa y viajera. Visitó más de 50 países y en 2020 encontró en Guatemala un lugar al que vuelve cada año. Diseña cada viaje y lo acompaña de principio a fin."
+  },
+  {
+   "nombre": "Manuela y Pascuala",
+   "rol": "Bordadoras",
+   "lugar": "Chontalá, Chichicastenango",
+   "ig": "",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1793057623941_k19p4wfmcgk.jpg",
+   "bio": "Hermanas y líderes de su comunidad. Bordan las straps de Flylike y abren las puertas de su casa para el taller de bordado."
+  },
+  {
+   "nombre": "Leti",
+   "rol": "Bordadora",
+   "lugar": "San Lucas Tolimán, lago Atitlán",
+   "ig": "",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1793057393021_rcswnvi28pp.jpg",
+   "bio": "Bordadora y líder comunitaria. Acompaña a un grupo de mujeres bordadoras de San Lucas Tolimán."
+  },
+  {
+   "nombre": "Olga Reiche",
+   "rol": "Tintes naturales",
+   "lugar": "San Juan del Obispo, Antigua",
+   "ig": "https://www.instagram.com/reicheolga/",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1793055830925_crv3msjsuuw.jpg",
+   "bio": "Diseñadora textil e investigadora. Trabaja hace años con tejedoras mayas y enseña a teñir con índigo y plantas."
+  },
+  {
+   "nombre": "Esmeralda",
+   "rol": "Cocina maya tz’utujil",
+   "lugar": "San Juan La Laguna, lago Atitlán",
+   "ig": "https://www.instagram.com/deleiteancestral/",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1793056984714_80we8kgy7f.jpg",
+   "bio": "Creadora de Deleite Ancestral. Junto a Josías comparte la cocina tradicional de su pueblo."
+  },
+  {
+   "nombre": "K’amaya’l",
+   "rol": "Telar de cintura",
+   "lugar": "San Lucas Tolimán, lago Atitlán",
+   "ig": "https://www.instagram.com/kamayal.gt/",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1793057159050_cvv0gztto8n.jpg",
+   "bio": "Turismo comunitario ligado a los saberes mayas. Enseñan a tejer en telar de cintura."
+  },
+  {
+   "nombre": "María · Sono Handmade",
+   "rol": "Diseñadora y marroquinera",
+   "lugar": "Argentina",
+   "ig": "https://www.instagram.com/sono.handmade/",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1793055536028_8xm95yzs1em.jpg",
+   "bio": "Diseñadora y profe de marroquinería. En el viaje enseña a armar tu propia strap con cuero argentino."
+  },
+  {
+   "nombre": "Valeria «Valito» González",
+   "rol": "Artista textil",
+   "lugar": "Ciudad de Guatemala",
+   "ig": "https://www.instagram.com/valito.gonzalezz/",
+   "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/exp-quetzal-pedreria-wayil/1789620586512_mlvm7.jpg",
+   "bio": "Bordadora con más de 10 años de trayectoria. Da los talleres de bordado con pedrería en Ciudad de Guatemala."
+  }
+ ],
+ "impacto": {
+  "titulo": "Lo que deja cada viaje",
+  "texto": "Viajamos con las comunidades, no por encima de ellas. Cada taller se paga de forma justa y las viajeras compran directo a quienes hacen las piezas.",
+  "cifras": [
+   {
+    "n": "2",
+    "t": "viajes grupales a Guatemala"
+   },
+   {
+    "n": "18",
+    "t": "viajeras nos eligieron"
+   },
+   {
+    "n": "6",
+    "t": "talleres con artesanas en cada viaje"
+   },
+   {
+    "n": "US$ 11.366",
+    "t": "que las viajeras gastaron directo en 47 comercios y talleres locales"
+   },
+   {
+    "n": "65",
+    "t": "calditos de pollo servidos en Chontalá"
+   },
+   {
+    "n": "8",
+    "t": "artesanas y colectivos con los que trabajamos"
+   }
+  ],
+  "fuente": "Datos de los viajes de octubre de 2026."
+ },
+ "faq": [
+  {
+   "grupo": "El viaje",
+   "p": "¿Qué incluye el precio?",
+   "r": "Cada viaje tiene su lista en su página. En el viaje a Guatemala incluye traslados desde y hacia el aeropuerto, todos los hoteles, desayunos y almuerzos, los talleres con las artesanas, la cena de bienvenida y la de despedida, y acompañamiento antes y durante el viaje."
+  },
+  {
+   "grupo": "El viaje",
+   "p": "¿Qué no incluye?",
+   "r": "Los vuelos, el seguro de viaje, las propinas y las comidas que no figuran en el itinerario."
+  },
+  {
+   "grupo": "El viaje",
+   "p": "¿Cuántas personas viajan?",
+   "r": "Grupos pequeños, de hasta 15 personas. Así cabemos en las casas y en los talleres de las artesanas."
+  },
+  {
+   "grupo": "El viaje",
+   "p": "¿Puedo viajar sola?",
+   "r": "Sí. El viaje está pensado para que te sumes sola o con amigas. Desde el primer día compartís todo con el grupo."
+  },
+  {
+   "grupo": "El viaje",
+   "p": "¿Quién nos acompaña?",
+   "r": "Marianela acompaña el viaje de principio a fin. Cada taller lo dan las propias artesanas, en su casa o en su taller."
+  },
+  {
+   "grupo": "El viaje",
+   "p": "¿Cómo reservo mi lugar?",
+   "r": "Reservás con una seña y pagás el resto antes de viajar. Te explicamos por escrito los plazos y las condiciones antes de que pagues."
+  },
+  {
+   "grupo": "El viaje",
+   "p": "¿Qué pasa si el viaje está lleno?",
+   "r": "Dejá tus datos en la lista de espera del viaje. Si se libera un lugar o abrimos una nueva fecha, te escribimos primero a vos."
+  },
+  {
+   "grupo": "Antes de viajar",
+   "p": "¿Necesito visa?",
+   "r": "Depende de tu pasaporte. Muchos países de Latinoamérica no necesitan visa para Guatemala, pero confirmalo con el consulado antes de comprar los vuelos. Si tenés dudas, te ayudamos a revisarlo."
+  },
+  {
+   "grupo": "Antes de viajar",
+   "p": "¿Tengo que contratar un seguro de viaje?",
+   "r": "Sí, te lo recomendamos siempre. No está incluido en el precio."
+  },
+  {
+   "grupo": "Antes de viajar",
+   "p": "¿A qué aeropuerto llego?",
+   "r": "Al de Ciudad de Guatemala. Te pasamos el horario de vuelos sugerido para que coincidas con el traslado del grupo."
+  },
+  {
+   "grupo": "Antes de viajar",
+   "p": "¿Qué llevo en la valija?",
+   "r": "Ropa en capas, porque en la montaña refresca de noche, calzado cómodo para caminar por los pueblos y espacio libre para lo que vas a crear y comprar."
+  },
+  {
+   "grupo": "Antes de viajar",
+   "p": "¿Hace falta estar en forma?",
+   "r": "No. Hay caminatas suaves por pueblos y mercados. Si tenés alguna condición de salud o de movilidad, contanos y lo vemos juntas."
+  },
+  {
+   "grupo": "Antes de viajar",
+   "p": "¿Es seguro?",
+   "r": "Nos movemos en transporte privado, con guías locales y con anfitrionas que conocemos hace años. Antes del viaje te mandamos todas las recomendaciones."
+  }
+ ]
 }
