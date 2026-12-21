@@ -40,12 +40,6 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0}
 .volver{width:44px;height:44px;display:flex;align-items:center;justify-content:center}
 
 /* A · Inicio tipo Instagram */
-.historias{display:flex;gap:14px;overflow-x:auto;padding:16px;scrollbar-width:none}
-.historias::-webkit-scrollbar{display:none}
-.historia{flex:0 0 auto;width:74px;text-align:center;text-decoration:none;color:var(--tinta);font-size:11.5px;font-weight:600}
-.historia .aro{width:70px;height:70px;border-radius:50%;padding:3px;background:var(--banda)}
-.historia .aro>*{width:100%;height:100%;border-radius:50%;border:3px solid var(--crema);object-fit:cover}
-.historia .aro .ph{font-size:0}
 .post{position:relative;display:block;margin:0 0 18px;text-decoration:none;color:#fff;overflow:hidden;background:#2b231c}
 .post .media{width:100%;aspect-ratio:4/5;object-fit:cover}
 .post .velo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,15,10,.1) 0%,rgba(20,15,10,0) 35%,rgba(20,15,10,.8) 100%)}
@@ -64,7 +58,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0}
 .celda img,.celda .ph{width:100%;height:100%;object-fit:cover}
 .celda b{position:absolute;left:6px;right:6px;bottom:6px;font-size:11.5px;line-height:1.2;text-shadow:0 1px 6px rgba(0,0,0,.7)}
 .celda .agot{position:absolute;inset:0;background:rgba(40,30,20,.45);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-@media (min-width:900px){.feed{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:0 16px}.post{border-radius:16px;margin:0}.rejilla{gap:8px;padding:0 16px}.celda{border-radius:10px}.wrap.ancho{max-width:1100px}}
+@media (min-width:900px){.post{border-radius:16px}.rejilla{gap:8px;padding:0 16px}.celda{border-radius:10px}.wrap.ancho{max-width:1100px}}
 
 /* B · Detalle */
 .carrusel{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px}
@@ -112,3 +106,17 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0}
 .pie-cols a{display:block;color:var(--tinta);text-decoration:none;padding:4px 0}
 .pie-web .nota{margin-top:18px;font-size:12px;color:var(--suave)}
 @media(min-width:900px){.testis{padding:4px 0 18px}.testi{flex-basis:300px}}
+
+/* Viajes en carrusel horizontal, con barras de progreso arriba como las historias de Instagram */
+.carru{position:relative}
+.carru .feed{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:0 16px;scroll-padding:0 16px}
+.carru .feed::-webkit-scrollbar{display:none}
+.carru .post{flex:0 0 100%;margin:0;scroll-snap-align:start;border-radius:16px}
+.barras{position:absolute;z-index:3;top:8px;left:26px;right:26px;display:flex;gap:4px;pointer-events:none}
+.barras i{flex:1;height:2.5px;border-radius:2px;background:rgba(255,255,255,.4);overflow:hidden}
+.barras b{display:block;height:100%;width:0;background:#fff}
+.carru .post .quien{top:20px}
+.carru .post .etq{top:18px}
+.flecha{position:absolute;z-index:3;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:var(--tinta);font-size:24px;line-height:1;cursor:pointer;display:none;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.flecha.izq{left:4px}.flecha.der{right:4px}
+@media (min-width:900px){.carru .post{flex-basis:calc((100% - 20px)/2.4)}.carru{padding-top:12px}.barras{left:16px;right:16px;top:0}.barras i{background:#E6DCCB}.barras b{background:var(--terracota)}.flecha{display:block}.carru .post .quien{top:12px}.carru .post .etq{top:12px}}

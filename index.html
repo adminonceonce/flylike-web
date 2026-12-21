@@ -10,10 +10,9 @@
 <body>
 <div id="cab"></div>
 <main class="wrap ancho">
-  <div class="historias" id="historias" aria-label="Destacados"></div>
   <section id="viajes">
     <div class="seccion"><h2>Próximos viajes</h2><span class="eyebrow">Por recomendación</span></div>
-    <div class="feed" id="feed"></div>
+    <div class="carru" id="carru"><div class="barras" id="barras" aria-hidden="true"></div><div class="feed" id="feed"></div><button class="flecha izq" type="button" aria-label="Viaje anterior">‹</button><button class="flecha der" type="button" aria-label="Viaje siguiente">›</button></div>
   </section>
   <section id="experiencias">
     <div class="seccion"><h2>Talleres y day trips</h2><span class="eyebrow">Reserva directa</span></div>
@@ -53,8 +52,6 @@
   const d = await FL.cargar();
   const viajes = d.filter(FL.esViaje).sort((a, b) => FL.agotado(a) - FL.agotado(b));
   const otras = d.filter(x => !FL.esViaje(x)).sort((a, b) => FL.agotado(a) - FL.agotado(b));
-  document.getElementById('historias').innerHTML = viajes.filter(v => !FL.agotado(v)).map(v =>
-    `<a class="historia" href="viaje.html?v=${v.slug}"><div class="aro">${FL.foto(v, '', '')}</div>${FL.e(/charro/i.test(v.anfitrion || '') ? v.titulo.replace(/ con el Charro/i, '').replace(/^El |^La /, '') : 'Guatemala')}</a>`).join('');
   document.getElementById('feed').innerHTML = viajes.map(v => {
     const et = FL.etiqueta(v);
     const host = (v.anfitrionas || [])[0] || {};
@@ -68,6 +65,24 @@
   }).join('');
   document.getElementById('rejilla').innerHTML = otras.map(x =>
     `<a class="celda" href="viaje.html?v=${x.slug}">${FL.foto(x)}<b>${FL.e(x.titulo)}</b>${FL.agotado(x) ? '<span class="agot">Agotado</span>' : ''}</a>`).join('');
+  // Carrusel horizontal de viajes con barras arriba, como las historias de Instagram
+  (() => {
+    const feed = document.getElementById('feed'), barras = document.getElementById('barras'), n = feed.children.length;
+    barras.innerHTML = Array.from({ length: n }, () => '<i><b></b></i>').join('');
+    const segs = [...barras.children], quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let i = 0, t0 = performance.now(), pausa = false; const DUR = 5000;
+    const ancho = () => feed.children[0].getBoundingClientRect().width + parseFloat(getComputedStyle(feed).columnGap || 0);
+    const ir = k => { i = (k + n) % n; t0 = performance.now(); feed.scrollTo({ left: i * ancho(), behavior: 'smooth' }); pinta(0); };
+    const pinta = p => segs.forEach((s, j) => s.firstChild.style.width = (j < i ? 100 : j === i ? p * 100 : 0) + '%');
+    feed.addEventListener('scroll', () => { const k = Math.round(feed.scrollLeft / ancho()); if (k !== i) { i = k; t0 = performance.now(); pinta(0); } }, { passive: true });
+    ['pointerdown', 'mouseenter', 'focusin'].forEach(ev => feed.addEventListener(ev, () => pausa = true));
+    ['mouseleave', 'focusout'].forEach(ev => feed.addEventListener(ev, () => { pausa = false; t0 = performance.now(); }));
+    feed.addEventListener('pointerup', () => { pausa = false; t0 = performance.now(); });
+    document.querySelector('.flecha.izq').onclick = () => ir(i - 1);
+    document.querySelector('.flecha.der').onclick = () => ir(i + 1);
+    const tic = ahora => { if (!pausa && !quieto && n > 1) { const p = (ahora - t0) / DUR; if (p >= 1) ir(i + 1); else pinta(p); } requestAnimationFrame(tic); };
+    pinta(quieto ? 1 : 0); requestAnimationFrame(tic);
+  })();
   const T = FL.todo.testimonios || [];
   document.getElementById('testis').innerHTML = T.map(t => `<figure class="testi">${t.foto ? `<img src="${FL.e(t.foto)}" alt="" loading="lazy">` : ''}
     <blockquote>«${FL.e(t.comentario)}»</blockquote><figcaption><b>${FL.e(t.nombre)}</b>${t.pais ? ' · ' + FL.e(t.pais) : ''}<small>${FL.e(t.viaje)}</small></figcaption></figure>`).join('');
