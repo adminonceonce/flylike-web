@@ -281,3 +281,12 @@ h1,h2,h3{font-family:var(--serif);font-weight:600}
   .portada .portada-foto{display:none}
 }
 @media(prefers-reduced-motion:reduce){.portada-video{display:none!important}.portada .portada-foto{display:block!important}}
+
+/* Portada de borde a borde en computadora, como Heart of Travel */
+@media(min-width:900px){
+  .portada{width:100vw;margin-left:calc(50% - 50vw);padding:0}
+  .portada-video{border-radius:0}
+  .portada::after{left:0;right:0;top:0;border-radius:0}
+  .portada-txt{left:max(48px,calc(50vw - 520px))}
+}
+html,body{overflow-x:hidden}
