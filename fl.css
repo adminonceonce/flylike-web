@@ -272,3 +272,4 @@ h1,h2,h3{font-family:var(--serif);font-weight:600}
 .portada-txt p{font-size:18px}
 .cifras b{font-family:var(--serif);font-weight:600}
 .nosotros h2.acento{font-family:var(--serif);font-weight:500}
+.testi > img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;object-position:center}
