@@ -259,3 +259,13 @@ body{background:#fff;color:var(--tinta)}
   .portada-txt h1{font-size:50px}
   .portada-txt p{font-size:20px;max-width:560px}
 }
+
+/* Encuadre de la portada: más cerca del telar */
+.portada-marco{overflow:hidden;position:relative}
+.portada-marco img{width:118%;max-width:none;margin-left:0;margin-top:-12%}
+@media(min-width:900px){.portada-marco{border-radius:20px}.portada img{border-radius:0}}
+@media(min-width:900px){
+  .portada::after{background:linear-gradient(0deg,rgba(20,15,10,.78) 0%,rgba(20,15,10,.45) 32%,rgba(20,15,10,0) 58%)}
+  .portada-txt{left:auto;right:56px;text-align:right;max-width:560px}
+  .portada-btns{justify-content:flex-end}
+}
