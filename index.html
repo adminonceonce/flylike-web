@@ -167,7 +167,8 @@
   };
   $('faqTabs').onclick = e => { const b = e.target.closest('button'); if (b) pintaFaq(b.dataset.g); };
   if (grupos.length) pintaFaq(grupos[0]); else $('preguntas').hidden = true;
-  const T = FL.todo.testimonios || [];
+  // Solo viajeras (viajes y day trips); los comentarios de talleres no se muestran aquí
+  const T = (FL.todo.testimonios || []).filter(t => !/taller/i.test(t.viaje || ''));
   document.getElementById('testis').innerHTML = T.map(t => `<figure class="testi">${t.foto ? `<img src="${FL.e(t.foto)}" alt="" loading="lazy">` : ''}
     <blockquote>«${FL.e(t.comentario)}»</blockquote><figcaption><b>${FL.e(t.nombre)}</b>${t.pais ? ' · ' + FL.e(t.pais) : ''}<small>${FL.e(t.viaje)}</small></figcaption></figure>`).join('');
 })();
