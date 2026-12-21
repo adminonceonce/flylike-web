@@ -234,3 +234,15 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0}
 .testi:not(:has(img)) figcaption{margin-top:6px}
 .testi img{height:auto;object-fit:initial}
 .testi figcaption img.bandera,.bandera{display:inline-block;width:18px;height:auto;vertical-align:-1px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+
+/* Colores: fondo blanco y textos en negro; logo más grande; marca sin cursiva */
+:root{--crema:#FFFFFF;--tinta:#141414;--suave:#555049;--linea:#E7E3DC}
+body{background:#fff;color:var(--tinta)}
+.top{background:#fff}
+.top nav a,.nav-viajes{color:#141414}
+.top nav a.on,.nav-viajes.on{color:#141414;box-shadow:inset 0 -2px 0 #141414}
+.top .barra{height:72px}
+.marca img{width:46px;height:46px}
+.marca span{font-style:normal;font-weight:500;font-size:22px;letter-spacing:.01em}
+.eyebrow{color:#141414}
+.mv-cols a em{color:#141414}
