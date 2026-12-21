@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viajes grupales</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797857905">
+<link rel="stylesheet" href="fl.css?v=1797858485">
 </head>
 <body>
 <div id="cab"></div>
@@ -60,7 +60,7 @@
     <p class="lead" id="impTexto"></p>
     <img class="imp-foto" style="height:auto" src="img/impacto-comunidad.jpg" alt="Viajeras junto a las bordadoras de Chontalá y sus familias" loading="lazy" width="1357" height="905">
     <div class="cifras" id="cifras"></div>
-    <p class="fuente" id="impFuente"></p>
+    
   </section>
   <section id="preguntas" class="bloque faq">
     <h2>Preguntas frecuentes</h2>
@@ -132,7 +132,7 @@
   $('galeria').innerHTML = (todo.galeria || []).map(u => `<img src="${FL.e(u)}" alt="Momento de un viaje Flylike" loading="lazy">`).join('');
   if (!(todo.galeria || []).length) $('momentos').hidden = true;
   const I = todo.impacto || {};
-  $('impTitulo').textContent = I.titulo || ''; $('impTexto').textContent = I.texto || ''; $('impFuente').textContent = I.fuente || '';
+  $('impTitulo').textContent = I.titulo || ''; $('impTexto').textContent = I.texto || '';
   $('cifras').innerHTML = (I.cifras || []).map(c => `<div><b>${FL.e(c.n)}</b><span>${FL.e(c.t)}</span></div>`).join('');
   const F = todo.faq || [], grupos = [...new Set(F.map(f => f.grupo))];
   const pintaFaq = g => {

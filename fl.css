@@ -246,3 +246,10 @@ body{background:#fff;color:var(--tinta)}
 .marca span{font-style:normal;font-weight:500;font-size:22px;letter-spacing:.01em}
 .eyebrow{color:#141414}
 .mv-cols a em{color:#141414}
+
+/* Franja de prensa con sombra para diferenciarla */
+.prensa-banda{background:#fff;box-shadow:0 10px 30px -12px rgba(20,20,20,.28),0 0 0 1px rgba(20,20,20,.05)}
+@media(max-width:899px){.prensa-banda{margin:16px 12px 0;border-radius:16px}}
+/* Títulos grandes y en mayúscula: viajeras y momentos */
+#viajeras .seccion h2,#momentos .seccion h2{font-family:var(--ui);font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:26px;line-height:1.15}
+@media(min-width:900px){#viajeras .seccion h2,#momentos .seccion h2{font-size:34px}}
