@@ -253,3 +253,9 @@ body{background:#fff;color:var(--tinta)}
 /* Títulos grandes y en mayúscula: viajeras y momentos */
 #viajeras .seccion h2,#momentos .seccion h2{font-family:var(--ui);font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:26px;line-height:1.15}
 @media(min-width:900px){#viajeras .seccion h2,#momentos .seccion h2{font-size:34px}}
+@media(min-width:900px){
+  .portada::after{background:linear-gradient(0deg,rgba(20,15,10,.75) 0%,rgba(20,15,10,.45) 30%,rgba(20,15,10,0) 55%)}
+  .portada-txt{top:auto;bottom:44px;transform:none;max-width:640px}
+  .portada-txt h1{font-size:50px}
+  .portada-txt p{font-size:20px;max-width:560px}
+}
