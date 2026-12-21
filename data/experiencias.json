@@ -1013,7 +1013,9 @@
    "estado": "",
    "color": "coral",
    "foto_pendiente": "",
-   "panel": true
+   "panel": true,
+   "historia": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789624887877_wac52_IMG_3363_Original_v.jpg",
+   "historia_frase": "Telares, volcanes y un grupo pequeño de mujeres creativas."
   },
   {
    "slug": "daytrip-chichi",
