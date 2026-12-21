@@ -143,6 +143,9 @@
   if (grupos.length) pintaFaq(grupos[0]); else $('preguntas').hidden = true;
   // Solo viajeras (viajes y day trips); los comentarios de talleres no se muestran aquí
   const T = (FL.todo.testimonios || []).filter(t => !/taller/i.test(t.viaje || ''));
+  // Mezcla: uno del viaje grupal, uno del day trip, y así
+  { const g = T.filter(t => /viaje grupal/i.test(t.viaje || '')), o = T.filter(t => !/viaje grupal/i.test(t.viaje || ''));
+    T.length = 0; for (let i = 0; i < Math.max(g.length, o.length); i++) { if (g[i]) T.push(g[i]); if (o[i]) T.push(o[i]); } }
   document.getElementById('testis').innerHTML = T.map(t => `<figure class="testi">${t.foto ? `<img src="${FL.e(t.foto)}" alt="" loading="lazy">` : ''}
     <blockquote>«${FL.e(t.comentario)}»</blockquote><figcaption><b>${FL.e(t.nombre)}</b>${t.pais ? ' · ' + FL.e(t.pais) + FL.bandera(t.pais) : ''}<small>${FL.e(t.viaje)}</small></figcaption></figure>`).join('');
 })();
