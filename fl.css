@@ -233,3 +233,4 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0}
 .testi:not(:has(img))::before{content:"";display:block;height:5px;background:var(--banda)}
 .testi:not(:has(img)) figcaption{margin-top:6px}
 .testi img{height:auto;object-fit:initial}
+.testi figcaption img.bandera,.bandera{display:inline-block;width:18px;height:auto;vertical-align:-1px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.08)}

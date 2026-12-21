@@ -1,6 +1,11 @@
 // Flylike Experiences · lógica compartida.
 // Todo el contenido sale de data/experiencias.json: para cambiar un viaje, una foto o un precio, se edita ese archivo.
 const FL = {
+  // Banderita del país (imagen, para que se vea igual en Mac, Windows y celular)
+  bandera(pais) {
+    const c = { 'argentina': 'ar', 'uruguay': 'uy', 'estados unidos': 'us', 'guatemala': 'gt', 'españa': 'es', 'colombia': 'co', 'república dominicana': 'do', 'méxico': 'mx', 'mexico': 'mx', 'perú': 'pe', 'peru': 'pe', 'chile': 'cl' }[String(pais || '').trim().toLowerCase()];
+    return c ? ` <img class="bandera" src="https://flagcdn.com/${c}.svg" alt="" width="18" height="13">` : '';
+  },
   // Menú "Viajes grupales": los viajes agrupados por región y país
   pais(x) { return /m[eé]xico|puebla|cdmx|charro/i.test([x.lugar, x.anfitrion, x.titulo].join(' ')) ? 'México' : 'Guatemala'; },
   async menuViajes() {

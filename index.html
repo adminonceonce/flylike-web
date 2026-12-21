@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viajes grupales</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797857468">
+<link rel="stylesheet" href="fl.css?v=1797857758">
 </head>
 <body>
 <div id="cab"></div>
@@ -77,7 +77,7 @@
     <div class="nota">Flylike · accesorios y viajes hechos a mano con artesanas de Guatemala y Argentina</div>
   </footer>
 </main>
-<script src="fl.js?v=1797856713"></script>
+<script src="fl.js?v=1797857758"></script>
 <script>
 (async () => {
   const d = await FL.cargar();
@@ -144,7 +144,7 @@
   // Solo viajeras (viajes y day trips); los comentarios de talleres no se muestran aquí
   const T = (FL.todo.testimonios || []).filter(t => !/taller/i.test(t.viaje || ''));
   document.getElementById('testis').innerHTML = T.map(t => `<figure class="testi">${t.foto ? `<img src="${FL.e(t.foto)}" alt="" loading="lazy">` : ''}
-    <blockquote>«${FL.e(t.comentario)}»</blockquote><figcaption><b>${FL.e(t.nombre)}</b>${t.pais ? ' · ' + FL.e(t.pais) : ''}<small>${FL.e(t.viaje)}</small></figcaption></figure>`).join('');
+    <blockquote>«${FL.e(t.comentario)}»</blockquote><figcaption><b>${FL.e(t.nombre)}</b>${t.pais ? ' · ' + FL.e(t.pais) + FL.bandera(t.pais) : ''}<small>${FL.e(t.viaje)}</small></figcaption></figure>`).join('');
 })();
 </script>
 </body>
