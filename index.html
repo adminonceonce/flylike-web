@@ -10,6 +10,13 @@
 <body>
 <div id="cab"></div>
 <main class="wrap ancho">
+  <section class="portada" aria-label="Flylike Experiences">
+    <img src="img/portada-collage.jpg" alt="Lago Atitlán, el arco de Santa Catalina en Antigua y una artesana bordando una strap" width="1568" height="784">
+  </section>
+  <section id="prensa" class="prensa-banda" aria-label="Nos mencionaron en">
+    <div class="eyebrow">Nos mencionaron en</div>
+    <img src="img/prensa-logos.jpg" alt="Marie Claire, Guatemala.com, Ohlalá!, La Nación, Vogue México y Latinoamérica, ¡Hola!, Fashion United, Flybondi, Bio Guía, Balance BTO, Semana de la Moda Guatemala, Airbnb, Lugares, Guatemala Fashion Week, República y Femenina" loading="lazy" width="1568" height="672">
+  </section>
   <section id="viajes" aria-label="Próximos viajes">
     <div class="story" id="story">
       <div class="st-barras" id="stBarras" aria-hidden="true"></div>
@@ -60,6 +67,7 @@
     <div class="eyebrow">Impacto</div>
     <h2 id="impTitulo"></h2>
     <p class="lead" id="impTexto"></p>
+    <img class="imp-foto" src="img/impacto-comunidad.jpg" alt="Viajeras junto a las bordadoras de Chontalá y sus familias" loading="lazy" width="1357" height="905">
     <div class="cifras" id="cifras"></div>
     <p class="fuente" id="impFuente"></p>
   </section>
@@ -67,10 +75,6 @@
     <h2>Preguntas frecuentes</h2>
     <div class="faq-tabs" role="tablist" id="faqTabs"></div>
     <div id="faqLista"></div>
-  </section>
-  <section id="prensa" class="bloque" hidden>
-    <div class="eyebrow" style="text-align:center;margin-bottom:12px">Nos mencionaron en</div>
-    <div class="prensa" id="prensaLogos"></div>
   </section>
   <footer class="pie-web">
     <div class="pie-cols">
@@ -158,9 +162,6 @@
   const T = FL.todo.testimonios || [];
   document.getElementById('testis').innerHTML = T.map(t => `<figure class="testi">${t.foto ? `<img src="${FL.e(t.foto)}" alt="" loading="lazy">` : ''}
     <blockquote>«${FL.e(t.comentario)}»</blockquote><figcaption><b>${FL.e(t.nombre)}</b>${t.pais ? ' · ' + FL.e(t.pais) : ''}<small>${FL.e(t.viaje)}</small></figcaption></figure>`).join('');
-  const P = FL.todo.prensa || [];
-  if (P.length) { document.getElementById('prensa').hidden = false;
-    document.getElementById('prensaLogos').innerHTML = P.map(p => `<a href="${FL.e(p.url || '#')}" target="_blank" rel="noopener">${p.logo ? `<img src="${FL.e(p.logo)}" alt="${FL.e(p.medio)}">` : FL.e(p.medio)}</a>`).join(''); }
 })();
 </script>
 </body>
