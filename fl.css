@@ -232,3 +232,4 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0}
 .testis{align-items:flex-start}
 .testi:not(:has(img))::before{content:"";display:block;height:5px;background:var(--banda)}
 .testi:not(:has(img)) figcaption{margin-top:6px}
+.testi img{height:auto;object-fit:initial}
