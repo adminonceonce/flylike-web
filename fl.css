@@ -1,6 +1,6 @@
 /* Flylike Experiences · estilos compartidos. La letra es la misma en todas las etapas (es marca);
    lo que cambia es la "temperatura": redes (cálido, suelto) -> detalle -> test (sobrio) -> pago (banco). */
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Montserrat:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap');
 :root{
   --crema:#FBF6EC; --tinta:#4A423A; --suave:#6f6355; --linea:#EADFCB;
   --terracota:#B4604C; --jade:#3f7366; --amarillo:#F4EFA0;
@@ -259,3 +259,16 @@ body{background:#fff;color:var(--tinta)}
   .portada-txt h1{font-size:50px}
   .portada-txt p{font-size:20px;max-width:560px}
 }
+
+/* Letras: Cormorant Garamond en títulos, DM Sans en textos y menú */
+:root{--serif:'Cormorant Garamond',Georgia,serif;--texto:'DM Sans',system-ui,sans-serif;--ui:'DM Sans',system-ui,sans-serif}
+body{font-family:var(--ui)}
+h1,h2,h3{font-family:var(--serif);font-weight:600}
+.marca span{font-family:var(--serif);font-weight:600;font-size:25px}
+.portada-txt h1{font-weight:600;letter-spacing:-.005em}
+.portada-txt p,.lead,.st-pie p,.testi blockquote{font-family:var(--texto);font-style:normal}
+.testi blockquote{font-size:15.5px;line-height:1.55}
+.lead{font-size:18px;line-height:1.55}
+.portada-txt p{font-size:18px}
+.cifras b{font-family:var(--serif);font-weight:600}
+.nosotros h2.acento{font-family:var(--serif);font-weight:500}
