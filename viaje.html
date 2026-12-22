@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viaje</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797971286">
+<link rel="stylesheet" href="fl.css?v=1797972162">
 </head>
 <body>
 <div id="cab"></div>
 <main class="wrap pag-viaje" id="app"></main>
-<script src="fl.js?v=1797969024"></script>
+<script src="fl.js?v=1797972138"></script>
 <script>
 (async () => {
   document.getElementById('cab').innerHTML = FL.cabecera('viajes', 'index.html');
@@ -42,7 +42,7 @@
     </div>
     ${dias ? `<div class="bloque"><h2 class="v-h2">La ruta, día a día</h2>${dias}</div>` : ''}
     ${x.talleres_viaje && x.talleres_viaje.length ? `<div class="bloque marco marco-rosa"><h2 class="v-h2">Los talleres del viaje</h2><div class="tv">${x.talleres_viaje.map(t => `<article class="it"><img src="${FL.e(t.foto)}" alt="${FL.e(t.t)}" loading="lazy"><div>${t.duracion ? `<span class="it-dur">${FL.e(t.duracion)}</span>` : ''}<b>${FL.e(t.t)}</b><small>${FL.e(t.quien)}<br>${FL.e(t.lugar)}</small><p>${FL.e(t.r)}</p></div></article>`).join('')}</div></div>` : ''}
-    ${x.te_llevas ? `<div class="bloque llevas marco marco-celeste"><h2 class="v-h2">Lo que te llevas a casa</h2><p class="v-sub">${FL.e(x.te_llevas.intro)}</p><div class="llevas-g">${x.te_llevas.items.map(i => `<div>${i.foto ? `<img src="${FL.e(i.foto)}" alt="${FL.e(i.t)}" loading="lazy">` : ''}<b>${FL.e(i.t)}</b><small>${FL.e(i.quien)}</small><p>${FL.e(i.r)}</p></div>`).join('')}</div></div>` : ''}
+    ${x.te_llevas ? `<div class="bloque llevas marco marco-celeste"><h2 class="v-h2">Lo que te llevas a casa</h2><p class="v-sub">${FL.e(x.te_llevas.intro)}</p><div class="llevas-g">${x.te_llevas.items.map(i => `<div>${i.foto ? `<img src="${FL.e(i.foto)}" alt="${FL.e(i.t)}" loading="lazy">` : ''}<b>${FL.e(i.t)}</b><dl class="ll-meta"><dt>Taller impartido por</dt><dd>${FL.e(i.quien)}</dd><dt>Lugar</dt><dd>${FL.e(i.lugar || '')}</dd></dl><p>${FL.e(i.r)}</p></div>`).join('')}</div></div>` : ''}
     ${x.kit ? `<div class="bloque kit marco"><h2 class="v-h2">Y de regalo…</h2><p>${FL.e(x.kit)}</p>${x.kit_fotos ? `<div class="kit-fotos">${x.kit_fotos.map(f => `<img src="${FL.e(f.src)}" alt="${FL.e(f.alt)}" loading="lazy">`).join('')}</div>` : ''}</div>` : ''}
     ${x.incluye && x.incluye.length ? `<div class="bloque"><h2 class="v-h2">Incluye</h2>${lista(x.incluye)}${x.no_incluye && x.no_incluye.length ? `<h3 class="v-h3">No incluye</h3>${lista(x.no_incluye)}` : ''}</div>` : ''}
     ${FL.esViaje(x) ? `<div class="bloque" id="como"><h2 class="v-h2">Cómo se reserva un viaje</h2>     <p class="v-sub">Los viajes se llenan de boca en boca. Si alguien que ya viajó te recomienda, entras directo.</p>     <ol class="lista">       <li>Responde a la campaña con la palabra del viaje: GUATE, CHARRO, GRITO o MUERTOS.</li>       <li>Mira el viaje: fechas, ruta, anfitrión y precio.</li>       <li>Dinos quién te recomendó. Un minuto.</li>       <li>Aparta tu lugar con la seña. Si nadie te recomienda, te escribimos por WhatsApp.</li>     </ol></div>` : ''}

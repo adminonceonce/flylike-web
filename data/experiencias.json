@@ -1020,11 +1020,11 @@
    "talleres_viaje": [
     {
      "t": "Taller de índigo",
-     "quien": "Impartido por Olga",
+     "quien": "Impartido por Olga Reiche",
      "lugar": "Antigua, Guatemala",
      "duracion": "4 horas aprox.",
      "foto": "img/talleres/indigo.jpg",
-     "r": "De la mano de Olga, experta en tintes naturales, aprendemos a teñir con índigo en su taller de Antigua con la técnica de reserva con stencil."
+     "r": "De la mano de Olga Reiche, experta en tintes naturales, aprendemos a teñir con índigo en su taller de Antigua con la técnica de reserva con stencil."
     },
     {
      "t": "Bordá tu propia faja",
@@ -1056,26 +1056,31 @@
     "items": [
      {
       "t": "Bandana teñida con índigo",
-      "quien": "Con Olga, en Antigua",
-      "r": "Te llevas a casa la bandana teñida por ti.",
-      "foto": "img/llevas/bandana.jpg"
+      "quien": "Olga Reiche",
+      "lugar": "Antigua, Guatemala",
+      "foto": "img/llevas/bandana.jpg",
+      "r": "Te llevas a casa la bandana teñida por vos."
      },
      {
       "t": "Faja bordada",
-      "quien": "Con Manuela y Pascuala, en Chontalá",
-      "r": "Te llevas tu faja y todos los materiales para terminarla en casa.",
-      "foto": "img/llevas/faja.jpg"
+      "quien": "Manuela y Pascuala",
+      "lugar": "Aldea Chontalá, Chichicastenango",
+      "foto": "img/llevas/faja.jpg",
+      "r": "Te llevas tu faja y todos los materiales para terminarla en casa."
      },
      {
       "t": "Servilleta tejida en telar",
-      "quien": "Con tejedoras locales, en San Lucas Tolimán",
-      "r": "Te llevas de regalo una servilleta tejida por las propias artesanas."
+      "quien": "tejedoras locales",
+      "lugar": "San Lucas Tolimán, lago Atitlán",
+      "foto": "img/llevas/servilleta.jpg",
+      "r": "Te regalamos una servilleta tejida por las propias artesanas."
      },
      {
       "t": "Tote bag bordada",
-      "quien": "Con Leti, en San Lucas Tolimán",
-      "r": "Te llevas tu tote bag y los materiales para terminarla en casa.",
-      "foto": "img/llevas/tote.jpg"
+      "quien": "Leti",
+      "lugar": "Hotel Tolimán, San Lucas Tolimán",
+      "foto": "img/llevas/tote-bordada.jpg",
+      "r": "Te llevas tu tote bag y los materiales para terminarla en casa."
      }
     ]
    },
@@ -1097,10 +1102,6 @@
     {
      "src": "img/kit/panuelo.jpg",
      "alt": "Pañuelo Guate × Flylike ilustrado por una artista guatemalteca"
-    },
-    {
-     "src": "img/kit/postales.jpg",
-     "alt": "Postales Bienvenida a Guate"
     }
    ],
    "edicion": "Segunda edición"
@@ -1970,18 +1971,21 @@
  ],
  "prensa": [],
  "galeria": [
-  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789624588369_vaw5g_1789624466306_ws8mb_lago_atitlan_h_h.jpg",
+  "img/talleres/indigo.jpg",
+  "img/llevas/bandana.jpg",
   "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605064739_ed2pd.jpg",
+  "img/talleres/faja.jpg",
+  "img/llevas/faja.jpg",
   "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605022968_fuz64.jpg",
-  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789606056951_ll1yn.jpg",
-  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789606847072_ibsjx.jpg",
+  "img/talleres/telar.jpg",
+  "img/llevas/servilleta.jpg",
   "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789608805622_0h2le.jpg",
+  "img/talleres/tote.jpg",
+  "img/llevas/tote.jpg",
   "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609015229_ref04.jpg",
-  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609688589_n6v05.jpg",
-  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560170971_9a1pm_FLYLIKESTORE-70.jpg",
-  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560174146_rn87y_FLYLIKESTORE-73.jpg",
-  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560777809_6a18m_FLYLIKESTORE-1.jpg",
-  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/taller-de-bordado-con-manuela-y-pascuala-t9e/1790560803347_pwcm7_FLYLIKESTORE-63.jpg"
+  "img/llevas/tote-bordada.jpg",
+  "img/kit/tote-rinonera.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609688589_n6v05.jpg"
  ],
  "nosotros": {
   "frase1": "No vendemos viajes.",
