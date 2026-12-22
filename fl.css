@@ -526,3 +526,4 @@ html,body{overflow-x:hidden}
 .marco-rosa .llevas-g > div{background:#fff}
 .marco-rosa .ll-meta{background:#FBF1EF}
 @media(min-width:1000px){.pag-viaje .tv2{grid-template-columns:repeat(4,1fr)}}
+.v-ig{color:var(--tinta);font-weight:700;text-decoration:underline;text-underline-offset:3px}

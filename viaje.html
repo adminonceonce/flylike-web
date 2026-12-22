@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viaje</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797976569">
+<link rel="stylesheet" href="fl.css?v=1797976855">
 </head>
 <body>
 <div id="cab"></div>
@@ -36,7 +36,7 @@
       <h1 class="v-titulo">${FL.e(x.titulo)}</h1>
       ${x.subtitulo ? `<div style="color:var(--suave);font-size:14px">${FL.e(x.subtitulo)}</div>` : ''}
       <div style="display:flex;flex-wrap:wrap;gap:8px">${chips}</div>
-      ${x.descripcion ? `<p class="lead v-intro" style="margin:0;white-space:pre-line">${FL.e(x.descripcion)}</p>` : ''}
+      ${x.descripcion ? `<p class="lead v-intro" style="margin:0;white-space:pre-line">${FL.e(x.descripcion).replace(/@flylikebuttterfly/g, '<a class="v-ig" href="https://www.instagram.com/flylikebuttterfly/" target="_blank" rel="noopener">@flylikebuttterfly</a>')}</p>` : ''}
       ${pasado ? '' : x.habitaciones && x.habitaciones.length && x.tipo === 'viaje' ? `<div class="habs">${x.habitaciones.map(h => `<div><small>${FL.e(h.tipo)}</small><b>${FL.e(h.precio)}</b>${h.precio_reg ? ` <s>${FL.e(h.precio_reg)}</s>` : ''}<span>${FL.e(h.sub || 'por persona')}</span></div>`).join('')}</div>` : x.precio && !String(x.precio).startsWith('[') ? `<div style="font-size:15px">Desde <strong>${FL.e(x.precio)}</strong>${x.precio_regular ? ` <s style="color:var(--suave)">${FL.e(x.precio_regular)}</s>` : ''}${x.tipo === 'viaje' ? ' por persona' : ''}</div>` : ''}
       ${FL.etiqueta(x) && !FL.agotado(x) ? `<div class="quedan">${/^Quedan/.test(FL.etiqueta(x)) ? '<i></i>¡Solo ' + FL.e(FL.etiqueta(x).replace(/^Quedan /, 'quedan ')) + '!' : FL.e(FL.etiqueta(x))}</div>` : ''}
     </div>
