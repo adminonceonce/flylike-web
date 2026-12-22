@@ -1019,56 +1019,60 @@
    "historia_frase": "Telares, volcanes y un grupo pequeño de mujeres creativas.",
    "talleres_viaje": [
     {
-     "t": "Bordado en Chontalá",
-     "quien": "Manuela y Pascuala",
-     "lugar": "Aldea Chontalá, Chichicastenango",
-     "r": "Vamos a la aldea donde viven Manuela y Pascuala, bordadoras que colaboran con Marianela hace más de 5 años. Almorzamos en su hogar el tradicional caldito de pollo y hacemos el taller de bordado: cada una empieza su faja.",
-     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769573004_6csx4bl2vma.jpg"
-    },
-    {
      "t": "Taller de índigo",
-     "quien": "Olga",
-     "lugar": "Antigua",
-     "r": "Aprendemos a teñir con índigo y cada una tiñe su propia servilleta o bandana.",
-     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792767881436_cksilkyquy4.jpg"
+     "quien": "Impartido por Olga",
+     "lugar": "Antigua, Guatemala",
+     "duracion": "4 horas aprox.",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792767881436_cksilkyquy4.jpg",
+     "r": "De la mano de Olga, experta en tintes naturales, aprendemos a teñir con índigo en su taller de Antigua con la técnica de reserva con stencil."
     },
     {
-     "t": "Telar de cintura",
-     "quien": "Artesanas locales",
-     "lugar": "San Lucas Tolimán, lago Atitlán",
-     "r": "Junto a una comunidad de tejedoras descubrimos la técnica ancestral que usan las mujeres mayas para confeccionar su ropa: su historia, su simbolismo y la práctica del tejido.",
-     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769686421_v9jom2vg0rn.jpg"
+     "t": "Bordá tu propia faja",
+     "quien": "Impartido por Manuela y Pascuala",
+     "lugar": "Aldea Chontalá, Chichicastenango",
+     "duracion": "3 horas aprox.",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769573004_6csx4bl2vma.jpg",
+     "r": "Vamos a la aldea donde viven Manuela y Pascuala, bordadoras que colaboran con Marianela y Flylikestore hace más de 5 años. Con ellas aprendemos sus puntadas y cada una borda su propia faja."
     },
     {
-     "t": "Tote bag bordada",
-     "quien": "Leti",
+     "t": "Tejido en telar de cintura",
+     "quien": "Impartido por tejedoras locales",
      "lugar": "San Lucas Tolimán, lago Atitlán",
-     "r": "Por la tarde, taller con Leti, donde cada una borda su propia tote bag con vistas al lago.",
-     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769968523_1iy5yrykj15.jpg"
+     "duracion": "1 hora y media aprox.",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769686421_v9jom2vg0rn.jpg",
+     "r": "Aprendemos la técnica ancestral que usan las mujeres mayas para confeccionar su ropa: la historia, el simbolismo y la práctica del tejido, guiadas por tejedoras locales."
+    },
+    {
+     "t": "Bordá tu propia tote bag",
+     "quien": "Impartido por Leti",
+     "lugar": "Hotel Tolimán, San Lucas Tolimán",
+     "duracion": "3 horas aprox.",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769968523_1iy5yrykj15.jpg",
+     "r": "En el hotel, con unas vistas preciosas del lago Atitlán, las artesanas le entregan a cada viajera una tote bag hecha por ellas, con el dibujo listo para bordar los pajaritos típicos del lago."
     }
    ],
    "te_llevas": {
     "intro": "Cada taller incluye todos los materiales. Esto es lo que cada viajera se lleva a casa:",
     "items": [
      {
-      "t": "Faja bordada",
-      "quien": "Con Manuela y Pascuala, en Chontalá",
-      "r": "La empiezas en el taller y te llevas todos los materiales para terminarla en casa."
+      "t": "Bandana teñida con índigo",
+      "quien": "Con Olga, en Antigua",
+      "r": "Te llevas a casa la bandana teñida por ti."
      },
      {
-      "t": "Servilleta o bandana teñida con índigo",
-      "quien": "Con Olga, en Antigua",
-      "r": "Teñida por ti con índigo."
+      "t": "Faja bordada",
+      "quien": "Con Manuela y Pascuala, en Chontalá",
+      "r": "Te llevas tu faja y todos los materiales para terminarla en casa."
      },
      {
       "t": "Servilleta tejida en telar",
-      "quien": "Con artesanas locales, en San Lucas Tolimán",
-      "r": "Aprendes la técnica del tejido en telar y te llevas una servilleta tejida por las artesanas."
+      "quien": "Con tejedoras locales, en San Lucas Tolimán",
+      "r": "Te llevas de regalo una servilleta tejida por las propias artesanas."
      },
      {
       "t": "Tote bag bordada",
       "quien": "Con Leti, en San Lucas Tolimán",
-      "r": "Borda tu propia tote bag con vistas al lago Atitlán."
+      "r": "Te llevas tu tote bag y los materiales para terminarla en casa."
      }
     ]
    },

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viaje</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797969008">
+<link rel="stylesheet" href="fl.css?v=1797969648">
 </head>
 <body>
 <div id="cab"></div>
@@ -41,7 +41,7 @@
       ${FL.etiqueta(x) && !FL.agotado(x) ? `<div class="quedan">${/^Quedan/.test(FL.etiqueta(x)) ? '<i></i>¡Solo ' + FL.e(FL.etiqueta(x).replace(/^Quedan /, 'quedan ')) + '!' : FL.e(FL.etiqueta(x))}</div>` : ''}
     </div>
     ${dias ? `<div class="bloque"><h2 class="v-h2">La ruta, día a día</h2>${dias}</div>` : ''}
-    ${x.talleres_viaje && x.talleres_viaje.length ? `<div class="bloque marco marco-rosa"><h2 class="v-h2">Los talleres del viaje</h2><div class="tv">${x.talleres_viaje.map(t => `<article class="it"><img src="${FL.e(t.foto)}" alt="${FL.e(t.t)}" loading="lazy"><div><b>${FL.e(t.t)}</b><small>${FL.e(t.quien)} · ${FL.e(t.lugar)}</small><p>${FL.e(t.r)}</p></div></article>`).join('')}</div></div>` : ''}
+    ${x.talleres_viaje && x.talleres_viaje.length ? `<div class="bloque marco marco-rosa"><h2 class="v-h2">Los talleres del viaje</h2><div class="tv">${x.talleres_viaje.map(t => `<article class="it"><img src="${FL.e(t.foto)}" alt="${FL.e(t.t)}" loading="lazy"><div>${t.duracion ? `<span class="it-dur">${FL.e(t.duracion)}</span>` : ''}<b>${FL.e(t.t)}</b><small>${FL.e(t.quien)}<br>${FL.e(t.lugar)}</small><p>${FL.e(t.r)}</p></div></article>`).join('')}</div></div>` : ''}
     ${x.te_llevas ? `<div class="bloque llevas marco marco-celeste"><h2 class="v-h2">Lo que te llevas a casa</h2><p class="v-sub">${FL.e(x.te_llevas.intro)}</p><div class="llevas-g">${x.te_llevas.items.map(i => `<div><b>${FL.e(i.t)}</b><small>${FL.e(i.quien)}</small><p>${FL.e(i.r)}</p></div>`).join('')}</div></div>` : ''}
     ${x.kit ? `<div class="bloque kit marco"><h2 class="v-h2">Y de regalo…</h2><p>${FL.e(x.kit)}</p>${x.kit_fotos ? `<div class="kit-fotos">${x.kit_fotos.map(f => `<img src="${FL.e(f.src)}" alt="${FL.e(f.alt)}" loading="lazy">`).join('')}</div>` : ''}</div>` : ''}
     ${x.incluye && x.incluye.length ? `<div class="bloque"><h2 class="v-h2">Incluye</h2>${lista(x.incluye)}${x.no_incluye && x.no_incluye.length ? `<h3 class="v-h3">No incluye</h3>${lista(x.no_incluye)}` : ''}</div>` : ''}
