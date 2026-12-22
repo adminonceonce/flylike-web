@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viajes grupales</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797977289">
+<link rel="stylesheet" href="fl.css?v=1797977335">
 </head>
 <body>
 <div id="cab"></div>
@@ -84,7 +84,7 @@
   FL.menuViajes();
   { const g = (FL.todo.galeria || []).slice(0, 6); const el = document.getElementById('igFotos'); if (el) el.innerHTML = g.map(u => `<a href="https://www.instagram.com/flylikeexperiences/" target="_blank" rel="noopener"><img src="${FL.e(typeof u === 'string' ? u : u.src)}" alt="" loading="lazy"></a>`).join(''); }
   // Logos de prensa: cada uno con la misma superficie, así ninguno se ve más grande que otro
-  { const ajusta = () => { const pc = innerWidth >= 900, A = pc ? 7600 : 3300, M = pc ? 190 : 120;
+  { const ajusta = () => { const pc = innerWidth >= 900, A = pc ? 7000 : 2300, M = pc ? 175 : 92;
       document.querySelectorAll('.prensa-logos img').forEach(im => { if (!im.naturalWidth) return;
         const r = im.naturalWidth / im.naturalHeight; let h = Math.sqrt(A / r), w = h * r; if (w > M) { w = M; h = w / r; }
         im.style.width = w.toFixed(0) + 'px'; im.style.height = h.toFixed(0) + 'px'; }); };

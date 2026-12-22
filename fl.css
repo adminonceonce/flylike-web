@@ -549,3 +549,8 @@ html,body{overflow-x:hidden}
 .galeria img[hidden]{display:none}
 @media(min-width:900px){.galeria{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .g-vermas{display:block;margin:20px auto 0;background:#141414;color:#fff;border:0;font-weight:700;font-size:15px;padding:13px 28px;border-radius:999px;cursor:pointer}
+/* Logos más compactos */
+.prensa-banda{padding-top:22px;padding-bottom:22px}
+.prensa-logos{gap:14px 18px;max-width:360px}
+@media(min-width:900px){.prensa-logos{gap:20px 40px;max-width:980px}}
+@media(min-width:900px){.prensa-logos{justify-content:center!important;max-width:860px;gap:22px 44px}}
