@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viaje</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797976855">
+<link rel="stylesheet" href="fl.css?v=1797976882">
 </head>
 <body>
 <div id="cab"></div>
@@ -46,7 +46,7 @@
     ${x.kit ? `<div class="bloque kit marco"><h2 class="v-h2">Y de regalo…</h2><p>${FL.e(x.kit)}</p>${x.kit_fotos ? `<div class="kit-fotos">${x.kit_fotos.map(f => `<img src="${FL.e(f.src)}" alt="${FL.e(f.alt)}" loading="lazy">`).join('')}</div>` : ''}</div>` : ''}
     ${x.incluye && x.incluye.length ? `<div class="bloque"><h2 class="v-h2">Incluye</h2>${lista(x.incluye)}${x.no_incluye && x.no_incluye.length ? `<h3 class="v-h3">No incluye</h3>${lista(x.no_incluye)}` : ''}</div>` : ''}
     ${FL.esViaje(x) ? `<div class="bloque" id="como"><h2 class="v-h2">Cómo se reserva un viaje</h2>     <p class="v-sub">Los viajes se llenan de boca en boca. Si alguien que ya viajó te recomienda, entras directo.</p>     <ol class="lista">       <li>Responde a la campaña con la palabra del viaje: GUATE, CHARRO, GRITO o MUERTOS.</li>       <li>Mira el viaje: fechas, ruta, anfitrión y precio.</li>       <li>Dinos quién te recomendó. Un minuto.</li>       <li>Aparta tu lugar con la seña. Si nadie te recomienda, te escribimos por WhatsApp.</li>     </ol></div>` : ''}
-    <div class="bloque marco anfitriona"><h2 class="v-h2">Quién te acompaña</h2><div class="anf">${host.foto ? `<img src="${FL.e(host.foto)}" alt="${FL.e(host.nombre || '')}">` : ''}<div><b class="anf-nombre">${FL.e(host.nombre || x.anfitrion)}</b>${host.ig ? `<a class="anf-ig" href="${FL.e(host.ig_url || 'https://www.instagram.com/' + String(host.ig).replace(/^@/, '') + '/')}" target="_blank" rel="noopener">${FL.e(host.ig.startsWith('@') ? host.ig : '@' + host.ig)} ↗</a>` : ''}${x.bio_anfitriona ? `<div class="bio">${x.bio_anfitriona.split('\n\n').map(p => `<p>${FL.e(p)}</p>`).join('')}</div>` : ''}</div></div></div>
+    <div class="bloque marco anfitriona"><h2 class="v-h2">Quién te acompaña</h2><div class="anf">${host.foto ? `<img src="${FL.e(host.foto)}" alt="${FL.e(host.nombre || '')}">` : ''}<div><b class="anf-nombre">${FL.e(host.nombre || x.anfitrion)}</b>${host.ig ? `<a class="anf-ig" href="${FL.e(host.ig_url || 'https://www.instagram.com/' + String(host.ig).replace(/^@/, '') + '/')}" target="_blank" rel="noopener">${FL.e(host.ig.startsWith('@') ? host.ig : '@' + host.ig)} ↗</a>` : ''}${x.bio_anfitriona ? `<div class="bio">${x.bio_anfitriona.split('\n\n').map(p => `<p>${FL.e(p).replace('revista Ohlalá!', `<a class="v-ig" href="${FL.e((FL.todo.ohlala || {}).autora || '#')}" target="_blank" rel="noopener">revista Ohlalá!</a>`)}</p>`).join('')}</div>${(FL.todo.ohlala || {}).notas ? `<div class="ohlala"><b>Sus notas en Ohlalá!</b><ul>${FL.todo.ohlala.notas.map(n => `<li><a href="${FL.e(n.u)}" target="_blank" rel="noopener">${FL.e(n.t)} ↗</a></li>`).join('')}</ul><a class="ohlala-todas" href="${FL.e(FL.todo.ohlala.autora)}" target="_blank" rel="noopener">Ver todas sus notas ↗</a></div>` : ''}` : ''}</div></div></div>
     <div class="bloque" id="espera"><h2 style="font-size:22px;margin-bottom:6px">${espera ? 'Lista de espera' : pasado ? '¿Te gustaría vivirlo?' : agot ? 'Avísame del próximo' : '¿No te cuadran las fechas?'}</h2>
       <p style="font-size:14px;color:var(--suave);margin:0 0 12px">Déjanos tus datos y te escribimos cuando abramos lugares o una nueva salida.</p>
       <form id="fEspera" style="display:grid;gap:10px">

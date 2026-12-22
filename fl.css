@@ -527,3 +527,9 @@ html,body{overflow-x:hidden}
 .marco-rosa .ll-meta{background:#FBF1EF}
 @media(min-width:1000px){.pag-viaje .tv2{grid-template-columns:repeat(4,1fr)}}
 .v-ig{color:var(--tinta);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.ohlala{margin-top:16px;padding:14px 16px;background:#fff;border-radius:14px}
+.ohlala b{display:block;font-family:var(--serif);font-weight:600;font-size:20px;margin-bottom:6px}
+.ohlala ul{margin:0 0 8px;padding-left:18px}
+.ohlala li{margin:4px 0;font-size:15px;line-height:1.45}
+.ohlala a{color:var(--tinta)}
+.ohlala-todas{font-weight:700;font-size:14px}
