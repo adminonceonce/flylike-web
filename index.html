@@ -82,7 +82,7 @@
   const d = await FL.cargar();
   document.getElementById('cab').innerHTML = FL.cabecera('viajes', '', d);
   FL.menuViajes();
-  { const g = (FL.todo.galeria || []).slice(0, 6); const el = document.getElementById('igFotos'); if (el) el.innerHTML = g.map(u => `<a href="https://www.instagram.com/flylikebuttterfly/" target="_blank" rel="noopener"><img src="${FL.e(typeof u === 'string' ? u : u.src)}" alt="" loading="lazy"></a>`).join(''); }
+  { const g = (FL.todo.galeria || []).slice(0, 6); const el = document.getElementById('igFotos'); if (el) el.innerHTML = g.map(u => `<a href="https://www.instagram.com/flylikeexperiences/" target="_blank" rel="noopener"><img src="${FL.e(typeof u === 'string' ? u : u.src)}" alt="" loading="lazy"></a>`).join(''); }
   // Logos de prensa: cada uno con la misma superficie, así ninguno se ve más grande que otro
   { const ajusta = () => { const pc = innerWidth >= 900, A = pc ? 7600 : 3300, M = pc ? 190 : 120;
       document.querySelectorAll('.prensa-logos img').forEach(im => { if (!im.naturalWidth) return;
