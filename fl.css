@@ -417,3 +417,18 @@ html,body{overflow-x:hidden}
 .kit p{margin:6px 0 0;font-size:16px;line-height:1.55}
 .bio{margin-top:14px}
 .bio p{margin:0 0 10px;font-size:15px;line-height:1.6}
+
+/* Viaje: cabecera grande y página más ancha, alineada a la izquierda */
+.v-titulo{font-size:34px;line-height:1.08;margin:0}
+.v-fechas{font-size:14px}
+.kit-fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.kit-fotos img{width:100%;height:auto;border-radius:12px}
+@media(min-width:900px){
+  .pag-viaje > .bloque,.pag-viaje > p{max-width:1100px}
+  .v-titulo{font-size:52px}
+  .v-fechas{font-size:16px}
+  .v-intro{font-size:19px;line-height:1.6;max-width:900px}
+  .habs{max-width:760px}
+  .kit-fotos{max-width:820px}
+}
+@media(min-width:1000px){.pag-viaje .tv{grid-template-columns:repeat(4,1fr)}.pag-viaje .llevas-g{grid-template-columns:repeat(4,1fr)}}

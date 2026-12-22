@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viaje</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797965570">
+<link rel="stylesheet" href="fl.css?v=1797967657">
 </head>
 <body>
 <div id="cab"></div>
@@ -31,19 +31,19 @@
     : `<a class="btn btn-terra" href="${FL.siguiente(x)}">${x.acceso === 'recomendacion' ? 'Quiero mi lugar' : 'Reservar'}</a>`;
   document.getElementById('app').innerHTML = `
     <div class="galeria-viaje"><div class="carrusel" id="carr">${carr}</div>${fotos.length > 1 ? `<button class="cv-flecha izq" type="button" aria-label="Foto anterior">‹</button><button class="cv-flecha der" type="button" aria-label="Foto siguiente">›</button><div class="cv-cuenta" id="cvCuenta">1 / ${fotos.length}</div>` : ''}</div>
-    <div class="bloque" style="display:flex;flex-direction:column;gap:12px">
-      <div class="eyebrow">${FL.e(x.fechas)}</div>
-      <h1 style="font-size:30px;line-height:1.1">${FL.e(x.titulo)}</h1>
+    <div class="bloque v-cab" style="display:flex;flex-direction:column;gap:12px">
+      <div class="eyebrow v-fechas">${FL.e(x.fechas)}</div>
+      <h1 class="v-titulo">${FL.e(x.titulo)}</h1>
       ${x.subtitulo ? `<div style="color:var(--suave);font-size:14px">${FL.e(x.subtitulo)}</div>` : ''}
       <div style="display:flex;flex-wrap:wrap;gap:8px">${chips}</div>
-      ${x.descripcion ? `<p class="lead" style="margin:0;white-space:pre-line">${FL.e(x.descripcion)}</p>` : ''}
+      ${x.descripcion ? `<p class="lead v-intro" style="margin:0;white-space:pre-line">${FL.e(x.descripcion)}</p>` : ''}
       ${x.habitaciones && x.habitaciones.length && x.tipo === 'viaje' ? `<div class="habs">${x.habitaciones.map(h => `<div><small>${FL.e(h.tipo)}</small><b>${FL.e(h.precio)}</b>${h.precio_reg ? ` <s>${FL.e(h.precio_reg)}</s>` : ''}<span>${FL.e(h.sub || 'por persona')}</span></div>`).join('')}</div>` : x.precio && !String(x.precio).startsWith('[') ? `<div style="font-size:15px">Desde <strong>${FL.e(x.precio)}</strong>${x.precio_regular ? ` <s style="color:var(--suave)">${FL.e(x.precio_regular)}</s>` : ''}${x.tipo === 'viaje' ? ' por persona' : ''}</div>` : ''}
       ${FL.etiqueta(x) && !FL.agotado(x) ? `<div class="quedan">${/^Quedan/.test(FL.etiqueta(x)) ? '<i></i>¡Solo ' + FL.e(FL.etiqueta(x).replace(/^Quedan /, 'quedan ')) + '!' : FL.e(FL.etiqueta(x))}</div>` : ''}
     </div>
+    ${dias ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:12px">La ruta, día a día</h2>${dias}</div>` : ''}
     ${x.talleres_viaje && x.talleres_viaje.length ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:12px">Los talleres del viaje</h2><div class="tv">${x.talleres_viaje.map(t => `<article class="it"><img src="${FL.e(t.foto)}" alt="${FL.e(t.t)}" loading="lazy"><div><b>${FL.e(t.t)}</b><small>${FL.e(t.quien)} · ${FL.e(t.lugar)}</small><p>${FL.e(t.r)}</p></div></article>`).join('')}</div></div>` : ''}
     ${x.te_llevas ? `<div class="bloque llevas"><h2 style="font-size:22px;margin-bottom:6px">Lo que te llevas a casa</h2><p class="lead" style="margin:0 0 14px;color:var(--suave)">${FL.e(x.te_llevas.intro)}</p><div class="llevas-g">${x.te_llevas.items.map(i => `<div><b>${FL.e(i.t)}</b><small>${FL.e(i.quien)}</small><p>${FL.e(i.r)}</p></div>`).join('')}</div></div>` : ''}
-    ${x.kit ? `<div class="bloque kit"><span class="eyebrow">Y de regalo…</span><p>${FL.e(x.kit)}</p></div>` : ''}
-    ${dias ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:12px">La ruta, día a día</h2>${dias}</div>` : ''}
+    ${x.kit ? `<div class="bloque kit"><span class="eyebrow">Y de regalo…</span><p>${FL.e(x.kit)}</p>${x.kit_fotos ? `<div class="kit-fotos">${x.kit_fotos.map(f => `<img src="${FL.e(f.src)}" alt="${FL.e(f.alt)}" loading="lazy">`).join('')}</div>` : ''}</div>` : ''}
     ${x.incluye && x.incluye.length ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:8px">Incluye</h2>${lista(x.incluye)}${x.no_incluye && x.no_incluye.length ? `<h3 style="font-size:17px;margin:14px 0 6px">No incluye</h3>${lista(x.no_incluye)}` : ''}</div>` : ''}
     ${FL.esViaje(x) ? `<div class="bloque" id="como"><h2 style="font-size:22px;margin-bottom:8px">Cómo se reserva un viaje</h2>     <p class="lead" style="margin:0 0 14px;color:var(--suave)">Los viajes se llenan de boca en boca. Si alguien que ya viajó te recomienda, entras directo.</p>     <ol class="lista" style="color:var(--tinta)">       <li>Responde a la campaña con la palabra del viaje: GUATE, CHARRO, GRITO o MUERTOS.</li>       <li>Mira el viaje: fechas, ruta, anfitrión y precio.</li>       <li>Dinos quién te recomendó. Un minuto.</li>       <li>Aparta tu lugar con la seña. Si nadie te recomienda, te escribimos por WhatsApp.</li>     </ol></div>` : ''}
     <div class="bloque">${x.bio_anfitriona ? `<h2 style="font-size:22px;margin-bottom:12px">Quién te acompaña</h2>` : ''}<div class="host">${host.foto ? `<img src="${FL.e(host.foto)}" alt="">` : '<i></i>'}<div style="font-size:14px"><strong>Con ${FL.e(host.nombre || x.anfitrion)}</strong><br>${host.ig_url ? `<a href="${FL.e(host.ig_url)}" target="_blank" rel="noopener" style="color:var(--jade)">${FL.e(host.ig)}</a>` : `<span style="color:var(--suave)">${FL.e(host.ig || '')}</span>`}</div></div>${x.bio_anfitriona ? `<div class="bio">${x.bio_anfitriona.split('\n\n').map(p => `<p>${FL.e(p)}</p>`).join('')}</div>` : ''}</div>

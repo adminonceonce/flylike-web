@@ -749,7 +749,7 @@
     "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609015229_ref04.jpg",
     "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609688589_n6v05.jpg"
    ],
-   "descripcion": "Este no es un viaje para mirar Guatemala desde la ventana del bus. Es un viaje para conocerla de cerca: la Guatemala real, la de los mercados, los pueblos del lago y las casas de las artesanas.\n\nBordamos, tejemos en telar de cintura, teñimos con plantas y cocinamos junto a las mujeres que guardan estas técnicas desde hace generaciones. Compartimos su mesa, escuchamos sus historias y lo que gastamos queda en sus manos.\n\nViajamos en un grupo pequeño de mujeres creativas, con tiempo para conversar, crear y disfrutar. Vas a volver a casa llena de energía, con las manos llenas de aprendizajes y con amigas nuevas. Viajes creativos que dejan huella.",
+   "descripcion": "Te invitamos a descubrir el país de la eterna primavera, donde los volcanes abrazan lagos sagrados y cada pueblo guarda una memoria ancestral. Este es un viaje para conocer Guatemala a través de sus textiles: de la mano de artesanas con las que Marianela trabaja hace más de 5 años, vamos a bordar, teñir con índigo y tejer en telar. No es un viaje turístico tradicional: es un viaje para crear con las manos, conocer a las mujeres detrás de cada pieza y volver a casa con lo que hicimos nosotras mismas.",
    "incluye": [
     "Traslados aeropuerto–hotel–aeropuerto (con el itinerario de vuelos sugerido) y transporte en lancha.",
     "3 noches Antigua · 2 Chichicastenango · 3 Panajachel · 1 San Lucas Tolimán · 1 Ciudad de Guatemala.",
@@ -1072,7 +1072,21 @@
     ]
    },
    "kit": "El kit de bienvenida Flylike: una tote bag, una riñonera de Flylikestore y productos locales: un pañuelo ilustrado por una artista guatemalteca, stickers, postales, café y dulces típicos.",
-   "bio_anfitriona": "Marianela es la creadora de Flylikestore, una marca ética que conecta la artesanía guatemalteca y argentina a través de accesorios de viaje hechos a mano.\n\nEmprendedora, fotógrafa y viajera, visitó más de 50 países y encontró en Guatemala, en 2020, mucho más que un destino: un territorio de aprendizaje, colaboración y comunidad al que regresa año tras año.\n\nGracias a Flylikestore, ha tejido vínculos reales con mujeres artesanas y sus familias, trabajando juntas para preservar técnicas ancestrales y generar un impacto consciente.\n\nAdemás, crea contenido para marcas, oficinas de turismo y hoteles, y colabora como periodista de viajes en la revista Ohlalá!."
+   "bio_anfitriona": "Marianela es la creadora de Flylikestore, una marca ética que conecta la artesanía guatemalteca y argentina a través de accesorios de viaje hechos a mano.\n\nEmprendedora, fotógrafa y viajera, visitó más de 50 países y encontró en Guatemala, en 2020, mucho más que un destino: un territorio de aprendizaje, colaboración y comunidad al que regresa año tras año.\n\nGracias a Flylikestore, ha tejido vínculos reales con mujeres artesanas y sus familias, trabajando juntas para preservar técnicas ancestrales y generar un impacto consciente.\n\nAdemás, crea contenido para marcas, oficinas de turismo y hoteles, y colabora como periodista de viajes en la revista Ohlalá!.",
+   "kit_fotos": [
+    {
+     "src": "img/kit/tote.jpg",
+     "alt": "Tote bag Flylike Experiences"
+    },
+    {
+     "src": "img/kit/kit.jpg",
+     "alt": "Kit de bienvenida con productos locales"
+    },
+    {
+     "src": "img/kit/rinonera.jpg",
+     "alt": "Riñonera de Flylikestore con strap bordada"
+    }
+   ]
   },
   {
    "slug": "chichi-lista-espera",
