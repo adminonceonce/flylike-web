@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flylike Experiences · Preguntas frecuentes</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="fl.css?v=1797942718">
+</head>
+<body>
+<div id="cab"></div>
+<main class="wrap ancho">
+
+  <section id="preguntas" class="bloque faq" style="margin-top:0">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq-tabs" role="tablist" id="faqTabs"></div>
+    <div id="faqLista"></div>
+  </section>
+  <section class="bloque" style="text-align:center">
+    <h2 style="margin-bottom:10px">¿Te quedó alguna duda?</h2>
+    <p class="lead" style="margin:0 auto 18px;max-width:560px">Escribinos por Instagram y te respondemos.</p>
+    <div class="portada-btns" style="justify-content:center"><a class="pb-1" href="https://www.instagram.com/flylikebuttterfly/" target="_blank" rel="noopener">Escribir por Instagram</a></div>
+  </section>
+  <footer class="pie-web">
+    <div class="pie-cols">
+      <div><b>Viajes</b><a href="index.html#viajes">Próximos viajes</a></div>
+      <div><b>Experiencias</b><a href="talleres.html">Talleres y day trips</a><a href="index.html#viajeras">Testimonios</a><a href="preguntas.html">Preguntas frecuentes</a></div>
+      <div><b>Nosotros</b><a href="nosotros.html">Quiénes somos</a><a href="nosotros.html#equipo">Quién está detrás</a><a href="impacto.html">Impacto</a></div>
+      <div><b>Flylike</b><a href="https://flylikestore.com" target="_blank" rel="noopener">Tienda</a><a href="https://www.instagram.com/flylikestore/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+    <div class="nota">Flylike · accesorios y viajes hechos a mano con artesanas de Guatemala y Argentina</div>
+  </footer>
+</main>
+<script src="fl.js?v=1797942718"></script>
+<script>
+(async () => {
+  const d = await FL.cargar();
+  document.getElementById('cab').innerHTML = FL.cabecera('faq', '', d);
+  FL.menuViajes();
+  const todo = FL.todo, $ = id => document.getElementById(id);
+    const F = todo.faq || [], grupos = [...new Set(F.map(f => f.grupo))];
+  const pintaFaq = g => {
+    $('faqTabs').innerHTML = grupos.map(x => `<button type="button" role="tab" aria-selected="${x === g}" class="${x === g ? 'on' : ''}" data-g="${FL.e(x)}">${FL.e(x)}</button>`).join('');
+    $('faqLista').innerHTML = F.filter(f => f.grupo === g).map(f => `<details class="preg"><summary>${FL.e(f.p)}</summary><p>${FL.e(f.r)}</p></details>`).join('');
+  };
+  $('faqTabs').onclick = e => { const b = e.target.closest('button'); if (b) pintaFaq(b.dataset.g); };
+  if (grupos.length) pintaFaq(grupos[0]); else $('preguntas').hidden = true;
+})();
+</script>
+</body>
+</html>
