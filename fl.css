@@ -303,3 +303,5 @@ html,body{overflow-x:hidden}
   .st-pie p{font-size:18px;line-height:1.5}
   .st-btn{align-self:flex-start;padding:0 32px;height:52px}
 }
+#tituloViajes h2{font-family:var(--ui);font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:26px;line-height:1.15}
+@media(min-width:900px){#tituloViajes h2{font-size:34px}#tituloViajes{padding-left:0;padding-right:0}}
