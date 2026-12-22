@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viaje</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797942047">
+<link rel="stylesheet" href="fl.css?v=1797942304">
 </head>
 <body>
 <div id="cab"></div>
@@ -41,6 +41,7 @@
     </div>
     ${dias ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:12px">La ruta, día a día</h2>${dias}</div>` : ''}
     ${x.incluye && x.incluye.length ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:8px">Incluye</h2>${lista(x.incluye)}${x.no_incluye && x.no_incluye.length ? `<h3 style="font-size:17px;margin:14px 0 6px">No incluye</h3>${lista(x.no_incluye)}` : ''}</div>` : ''}
+    ${FL.esViaje(x) ? `<div class="bloque" id="como"><h2 style="font-size:22px;margin-bottom:8px">Cómo se reserva un viaje</h2>     <p class="lead" style="margin:0 0 14px;color:var(--suave)">Los viajes se llenan de boca en boca. Si alguien que ya viajó te recomienda, entras directo.</p>     <ol class="lista" style="color:var(--tinta)">       <li>Responde a la campaña con la palabra del viaje: GUATE, CHARRO, GRITO o MUERTOS.</li>       <li>Mira el viaje: fechas, ruta, anfitrión y precio.</li>       <li>Dinos quién te recomendó. Un minuto.</li>       <li>Aparta tu lugar con la seña. Si nadie te recomienda, te escribimos por WhatsApp.</li>     </ol></div>` : ''}
     <div class="bloque"><div class="host">${host.foto ? `<img src="${FL.e(host.foto)}" alt="">` : '<i></i>'}<div style="font-size:14px"><strong>Con ${FL.e(host.nombre || x.anfitrion)}</strong><br>${host.ig_url ? `<a href="${FL.e(host.ig_url)}" target="_blank" rel="noopener" style="color:var(--jade)">${FL.e(host.ig)}</a>` : `<span style="color:var(--suave)">${FL.e(host.ig || '')}</span>`}</div></div></div>
     <div class="bloque" id="espera"><h2 style="font-size:22px;margin-bottom:6px">${agot ? 'Avísame del próximo' : '¿No te cuadran las fechas?'}</h2>
       <p style="font-size:14px;color:var(--suave);margin:0 0 12px">Déjanos tus datos y te escribimos cuando abramos lugares o una nueva salida.</p>

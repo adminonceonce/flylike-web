@@ -305,3 +305,13 @@ html,body{overflow-x:hidden}
 }
 #tituloViajes h2{font-family:var(--ui);font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:26px;line-height:1.15}
 @media(min-width:900px){#tituloViajes h2{font-size:34px}#tituloViajes{padding-left:0;padding-right:0}}
+
+/* Logos de prensa más grandes, en dos filas en computadora */
+.prensa-logos img{max-width:104px;max-height:48px}
+@media(min-width:900px){.prensa-logos{max-width:1000px;gap:30px 34px}.prensa-logos img{max-width:150px;max-height:66px}}
+/* Testimonios más chicos */
+.testi{flex-basis:220px}
+.testi blockquote{font-size:14px;line-height:1.5;margin:12px 12px 6px}
+.testi figcaption{margin:auto 12px 12px;font-size:12.5px}
+@media(min-width:900px){.testi{flex-basis:240px}}
+@media(min-width:900px){.prensa-logos{justify-content:center;gap:30px 52px;max-width:960px}}
