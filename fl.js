@@ -103,6 +103,14 @@ FL.envivo = async (lista) => {
     if (d.descripcion) x.descripcion = txt(d.descripcion);
     if (d.duracion || d.card_dias) x.duracion = d.duracion || d.card_dias;
     if (d.card_estado) x.estado = d.card_estado;
+    let P = d.precio; if (typeof P === 'string' && P.trim().startsWith('{')) { try { P = JSON.parse(P); } catch (e) { P = null; } }
+    if (P && typeof P === 'object') {
+      if (P.total) x.cupo = P.total; if (P.ocupados != null) x.ocupados = P.ocupados;
+      const oferta = P.enable_promo !== false && P.promo;
+      if (oferta) { x.precio = P.promo; x.precio_regular = P.enable_regular !== false ? (P.regular || '') : ''; }
+      else if (P.regular) { x.precio = P.regular; x.precio_regular = ''; }
+      if (P.enable_habitaciones !== false && Array.isArray(P.habitaciones) && P.habitaciones.length) x.habitaciones = P.habitaciones.map(h => ({ tipo: h.tipo, sub: h.sub, precio: h.precio, precio_reg: oferta ? h.precio_reg : '' }));
+    }
     if (x.tipo !== 'viaje' && typeof d.precio === 'number') x.precio = 'Q ' + d.precio.toLocaleString('es-GT');
     if (Array.isArray(d.dias) && d.dias.length) x.dias = d.dias.map((y, i) => ({
       fecha: y.fecha || '', lugar: y.lugar || '', titulo: y.titulo || y.lugar || '', foto: y.foto || (x.dias && x.dias[i] && x.dias[i].foto) || '',

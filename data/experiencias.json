@@ -720,22 +720,22 @@
    "fechas": "25 de febrero – 7 de marzo, 2027",
    "duracion": "11 días",
    "lugar": "",
-   "precio": "u$s 2.350",
-   "precio_regular": "u$s 2.700",
+   "precio": "US$ 2.700",
+   "precio_regular": "",
    "cupo": 15,
-   "ocupados": 9,
+   "ocupados": 12,
    "habitaciones": [
     {
      "sub": "por persona",
-     "tipo": "Base doble (Twin)",
-     "precio": "$ 2,350 usd",
-     "precio_reg": "2700"
+     "tipo": "Base doble",
+     "precio": "US$ 2.700",
+     "precio_reg": ""
     },
     {
      "sub": "por persona",
-     "tipo": "Single (individual)",
-     "precio": "$ 2,700 usd",
-     "precio_reg": "3100"
+     "tipo": "Base individual",
+     "precio": "US$ 3.100",
+     "precio_reg": ""
     }
    ],
    "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789624887877_wac52_IMG_3363_Original_v.jpg",

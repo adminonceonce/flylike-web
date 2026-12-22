@@ -341,3 +341,35 @@ html,body{overflow-x:hidden}
 .prensa-logos{gap:18px 26px}
 .prensa-logos img{max-width:120px;max-height:56px}
 @media(min-width:900px){.prensa-logos{max-width:1080px;gap:22px 30px}.prensa-logos img{max-width:180px;max-height:84px}}
+
+/* Página de cada viaje: fotos en carrusel y versión computadora */
+.galeria-viaje{position:relative}
+.carrusel{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.carrusel::-webkit-scrollbar{display:none}
+.carrusel > img{flex:0 0 auto;height:clamp(340px,62vh,520px);width:auto;max-width:92vw;object-fit:contain;background:#F4F1EC;scroll-snap-align:start;border-radius:0}
+.carrusel > .ph{flex:0 0 100%;height:340px}
+.cv-flecha{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 2px 10px rgba(0,0,0,.18);font-size:26px;line-height:1;cursor:pointer;color:var(--tinta)}
+.cv-flecha.izq{left:10px}.cv-flecha.der{right:10px}
+.cv-cuenta{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+.habs{display:flex;flex-wrap:wrap;gap:10px}
+.habs > div{flex:1 1 140px;border:1px solid var(--linea);border-radius:14px;padding:12px 14px}
+.habs small{display:block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--suave)}
+.habs b{font-family:var(--serif);font-size:26px;font-weight:600}
+.habs s{color:var(--suave);font-size:14px}
+.habs span{display:block;font-size:12.5px;color:var(--suave)}
+.quedan{align-self:flex-start;background:var(--terracota);color:#fff;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+@media(min-width:900px){
+  .pag-viaje{max-width:1100px}
+  .pag-viaje .galeria-viaje{margin:16px 0 8px}
+  .pag-viaje .carrusel{border-radius:16px}
+  .pag-viaje .carrusel > img{height:480px;max-width:none;border-radius:12px}
+  .pag-viaje > .bloque,.pag-viaje > p{max-width:760px;margin-left:auto;margin-right:auto}
+}
+@media(max-width:899px){
+  .carrusel{align-items:center;background:#fff}
+  .carrusel > img{width:88vw;height:auto;max-height:68vh;max-width:none;object-fit:contain;background:none;border-radius:10px}
+  .carrusel{padding:8px 0 8px 12px;scroll-padding-left:12px}
+}
+@media(max-width:899px){
+  .carrusel > img{height:320px;width:auto;max-height:none;max-width:none}
+}

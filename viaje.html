@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viaje</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797942879">
+<link rel="stylesheet" href="fl.css?v=1797943377">
 </head>
 <body>
 <div id="cab"></div>
-<main class="wrap" id="app"></main>
-<script src="fl.js?v=1797942879"></script>
+<main class="wrap pag-viaje" id="app"></main>
+<script src="fl.js?v=1797943334"></script>
 <script>
 (async () => {
   document.getElementById('cab').innerHTML = FL.cabecera('viajes', 'index.html');
@@ -30,14 +30,15 @@
   const cta = espera ? `<a class="btn btn-terra" href="#espera">Anotarme en la lista de espera</a>` : agot ? `<a class="btn" href="#espera" style="background:#E8E0D2;color:var(--tinta)">Agotado · avísame del próximo</a>`
     : `<a class="btn btn-terra" href="${FL.siguiente(x)}">${x.acceso === 'recomendacion' ? 'Quiero mi lugar' : 'Reservar'}</a>`;
   document.getElementById('app').innerHTML = `
-    <div class="carrusel">${carr}</div>
+    <div class="galeria-viaje"><div class="carrusel" id="carr">${carr}</div>${fotos.length > 1 ? `<button class="cv-flecha izq" type="button" aria-label="Foto anterior">‹</button><button class="cv-flecha der" type="button" aria-label="Foto siguiente">›</button><div class="cv-cuenta" id="cvCuenta">1 / ${fotos.length}</div>` : ''}</div>
     <div class="bloque" style="display:flex;flex-direction:column;gap:12px">
       <div class="eyebrow">${FL.e(x.fechas)}</div>
       <h1 style="font-size:30px;line-height:1.1">${FL.e(x.titulo)}</h1>
       ${x.subtitulo ? `<div style="color:var(--suave);font-size:14px">${FL.e(x.subtitulo)}</div>` : ''}
       <div style="display:flex;flex-wrap:wrap;gap:8px">${chips}</div>
       ${x.descripcion ? `<p class="lead" style="margin:0;white-space:pre-line">${FL.e(x.descripcion)}</p>` : ''}
-      ${x.precio && !String(x.precio).startsWith('[') ? `<div style="font-size:15px">Desde <strong>${FL.e(x.precio)}</strong>${x.precio_regular ? ` <s style="color:var(--suave)">${FL.e(x.precio_regular)}</s>` : ''}${x.tipo === 'viaje' ? ' por persona' : ''}</div>` : ''}
+      ${x.habitaciones && x.habitaciones.length && x.tipo === 'viaje' ? `<div class="habs">${x.habitaciones.map(h => `<div><small>${FL.e(h.tipo)}</small><b>${FL.e(h.precio)}</b>${h.precio_reg ? ` <s>${FL.e(h.precio_reg)}</s>` : ''}<span>${FL.e(h.sub || 'por persona')}</span></div>`).join('')}</div>` : x.precio && !String(x.precio).startsWith('[') ? `<div style="font-size:15px">Desde <strong>${FL.e(x.precio)}</strong>${x.precio_regular ? ` <s style="color:var(--suave)">${FL.e(x.precio_regular)}</s>` : ''}${x.tipo === 'viaje' ? ' por persona' : ''}</div>` : ''}
+      ${FL.etiqueta(x) && !FL.agotado(x) ? `<div class="quedan">${FL.e(FL.etiqueta(x))}</div>` : ''}
     </div>
     ${dias ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:12px">La ruta, día a día</h2>${dias}</div>` : ''}
     ${x.incluye && x.incluye.length ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:8px">Incluye</h2>${lista(x.incluye)}${x.no_incluye && x.no_incluye.length ? `<h3 style="font-size:17px;margin:14px 0 6px">No incluye</h3>${lista(x.no_incluye)}` : ''}</div>` : ''}
@@ -58,6 +59,15 @@
       </form></div>
     ${x.creditos ? `<p style="font-size:11px;color:var(--suave);padding:0 20px">${FL.e(x.creditos)}</p>` : ''}
     <div class="pegado">${cta}<div style="text-align:center;font-size:12px;color:var(--suave);margin-top:8px">${espera ? 'Sin compromiso · te escribimos cuando haya fecha' : x.acceso === 'recomendacion' ? 'Acceso por recomendación · 1 minuto' : 'Reserva directa'}</div></div>`;
+
+  { const c = document.getElementById('carr'), cu = document.getElementById('cvCuenta');
+    if (c && cu) {
+      const paso = d => { const im = c.children[0]; c.scrollBy({ left: d * (im ? im.getBoundingClientRect().width + 8 : c.clientWidth), behavior: 'smooth' }); };
+      document.querySelector('.cv-flecha.izq').onclick = () => paso(-1);
+      document.querySelector('.cv-flecha.der').onclick = () => paso(1);
+      c.addEventListener('scroll', () => { const ims = [...c.children], x0 = c.getBoundingClientRect().left; let k = 0;
+        ims.forEach((im, j) => { if (im.getBoundingClientRect().left - x0 < 40) k = j; }); cu.textContent = (k + 1) + ' / ' + ims.length; }, { passive: true });
+    } }
   document.getElementById('fEspera').addEventListener('submit', async ev => {
     ev.preventDefault();
     const f = ev.target, b = f.querySelector('button'), m = document.getElementById('eMsg');
