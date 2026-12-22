@@ -750,7 +750,7 @@
     "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609015229_ref04.jpg",
     "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609688589_n6v05.jpg"
    ],
-   "descripcion": "En este viaje vamos a conocer una Guatemala distinta a través de sus textiles, de la mano de artesanas locales. Vamos a bordar, teñir con índigo y tejer en telar: una experiencia única. No es un viaje turístico tradicional. Es un viaje para crear con las manos, conocer a las mujeres detrás de cada pieza y volver a casa con lo que hicimos nosotras mismas.",
+   "descripcion": "En este viaje vamos a descubrir una Guatemala distinta junto a Marianela (@flylikebuttterfly), a través de sus textiles y de la mano de artesanas locales. Vamos a bordar, teñir con índigo y tejer en telar en talleres creativos con ellas: una experiencia única e inolvidable. No es un viaje turístico tradicional. Es un viaje para conocer a las mujeres detrás de cada pieza y volver a casa con algo hecho con nuestras propias manos.",
    "incluye": [
     "Traslados aeropuerto–hotel–aeropuerto (con el itinerario de vuelos sugerido) y transporte en lancha.",
     "3 noches Antigua · 2 Chichicastenango · 3 Panajachel · 1 San Lucas Tolimán · 1 Ciudad de Guatemala.",
@@ -1020,32 +1020,32 @@
    "talleres_viaje": [
     {
      "t": "Taller de índigo",
-     "quien": "Impartido por Olga Reiche",
-     "lugar": "Antigua, Guatemala",
+     "quien": "Olga Reiche",
+     "lugar": "Antigua Guatemala",
      "duracion": "4 horas aprox.",
      "foto": "img/talleres/indigo.jpg",
      "r": "De la mano de Olga Reiche, experta en tintes naturales, aprendemos a teñir con índigo en su taller de Antigua con la técnica de reserva con stencil."
     },
     {
      "t": "Bordá tu propia faja",
-     "quien": "Impartido por Manuela y Pascuala",
-     "lugar": "Aldea Chontalá, Chichicastenango",
+     "quien": "Manuela y Pascuala",
+     "lugar": "Chichicastenango",
      "duracion": "3 horas aprox.",
      "foto": "img/talleres/faja.jpg",
      "r": "Vamos a la aldea donde viven Manuela y Pascuala, bordadoras que colaboran con Marianela y Flylikestore hace más de 5 años. Con ellas aprendemos sus puntadas y cada una borda su propia faja."
     },
     {
      "t": "Tejido en telar de cintura",
-     "quien": "Impartido por tejedoras locales",
-     "lugar": "San Lucas Tolimán, lago Atitlán",
+     "quien": "tejedoras locales",
+     "lugar": "San Lucas Tolimán",
      "duracion": "1 hora y media aprox.",
      "foto": "img/talleres/telar.jpg",
      "r": "Aprendemos la técnica ancestral que usan las mujeres mayas para confeccionar su ropa: la historia, el simbolismo y la práctica del tejido, guiadas por tejedoras locales."
     },
     {
      "t": "Bordá tu propia tote bag",
-     "quien": "Impartido por Leti",
-     "lugar": "Hotel Tolimán, San Lucas Tolimán",
+     "quien": "Leti",
+     "lugar": "San Lucas Tolimán",
      "duracion": "3 horas aprox.",
      "foto": "img/talleres/tote.jpg",
      "r": "En el hotel, con unas vistas preciosas del lago Atitlán, las artesanas le entregan a cada viajera una tote bag hecha por ellas, con el dibujo listo para bordar los pajaritos típicos del lago."
@@ -1104,7 +1104,23 @@
      "alt": "Pañuelo Guate × Flylike ilustrado por una artista guatemalteca"
     }
    ],
-   "edicion": "Segunda edición"
+   "edicion": "Segunda edición",
+   "fotos_extra": [
+    "img/viaje-guate/indigo-olga.jpg",
+    "img/viaje-guate/bandanas.jpg",
+    "img/viaje-guate/tintes.jpg",
+    "img/viaje-guate/faja-chontala.jpg",
+    "img/viaje-guate/faja-manuela.jpg",
+    "img/viaje-guate/telar.jpg",
+    "img/viaje-guate/servilleta.jpg",
+    "img/viaje-guate/tote-taller.jpg",
+    "img/viaje-guate/totes-grupo.jpg",
+    "img/viaje-guate/pajarito.jpg",
+    "img/viaje-guate/lancha.jpg",
+    "img/viaje-guate/cueva.jpg",
+    "img/viaje-guate/guacamayo.jpg",
+    "img/viaje-guate/corte.jpg"
+   ]
   },
   {
    "slug": "chichi-lista-espera",

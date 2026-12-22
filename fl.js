@@ -16,7 +16,7 @@ const FL = {
     const regiones = [['Norteamérica', ['México']], ['Centroamérica', ['Guatemala']]];
     panel.innerHTML = '<div class="mv-cols">' + regiones.map(([r, paises]) => `<div><div class="eyebrow">${r}</div>` + paises.map(p => {
       const vs = viajes.filter(v => this.pais(v) === p);
-      return `<b class="mv-pais">${p}</b>` + (vs.length ? vs.map(v => `<a href="viaje.html?v=${v.slug}"${this.pasado(v) ? ' class="mv-vivida"' : ''}>${this.e(v.titulo)}${v.edicion ? ` <span class="mv-ed">${this.e(v.edicion)}</span>` : ''}${this.pasado(v) ? ' <em class="mv-ya">Experiencia ya vivida</em>' : this.agotado(v) ? ' <em>agotado</em>' : v.estado === 'proximamente' ? ' <em>lista de espera</em>' : ''}</a>`).join('') : '<span class="mv-pronto">Próximamente</span>');
+      return `<b class="mv-pais">${p}</b>` + (vs.length ? vs.map(v => `<a href="viaje.html?v=${v.slug}"${this.pasado(v) ? ' class="mv-vivida"' : ''}>${this.e(v.titulo)}${this.pasado(v) ? ' <em class="mv-ya">Sold out</em>' : this.agotado(v) ? ' <em>agotado</em>' : v.estado === 'proximamente' ? ' <em>lista de espera</em>' : ''}</a>`).join('') : '<span class="mv-pronto">Próximamente</span>');
     }).join('') + '</div>').join('') + '</div>';
     const abre = on => { panel.hidden = !on; btn.setAttribute('aria-expanded', on); };
     btn.onclick = e => { e.stopPropagation(); abre(panel.hidden); };

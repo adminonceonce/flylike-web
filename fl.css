@@ -523,3 +523,6 @@ html,body{overflow-x:hidden}
 .ll-meta dd:last-child{margin-bottom:0}
 .llevas-g img{aspect-ratio:3/4;object-fit:cover;height:auto}
 .pag-viaje .llevas-g{align-items:stretch}
+.marco-rosa .llevas-g > div{background:#fff}
+.marco-rosa .ll-meta{background:#FBF1EF}
+@media(min-width:1000px){.pag-viaje .tv2{grid-template-columns:repeat(4,1fr)}}
