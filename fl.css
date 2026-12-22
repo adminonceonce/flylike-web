@@ -521,3 +521,5 @@ html,body{overflow-x:hidden}
 .ll-meta dt{font-size:10px;margin-top:2px}
 .ll-meta dd{font-size:13.5px;margin:1px 0 6px}
 .ll-meta dd:last-child{margin-bottom:0}
+.llevas-g img{aspect-ratio:3/4;object-fit:cover;height:auto}
+.pag-viaje .llevas-g{align-items:stretch}
