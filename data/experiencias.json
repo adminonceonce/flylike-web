@@ -1015,7 +1015,64 @@
    "foto_pendiente": "",
    "panel": true,
    "historia": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789624887877_wac52_IMG_3363_Original_v.jpg",
-   "historia_frase": "Telares, volcanes y un grupo pequeño de mujeres creativas."
+   "historia_frase": "Telares, volcanes y un grupo pequeño de mujeres creativas.",
+   "talleres_viaje": [
+    {
+     "t": "Bordado en Chontalá",
+     "quien": "Manuela y Pascuala",
+     "lugar": "Aldea Chontalá, Chichicastenango",
+     "r": "Vamos a la aldea donde viven Manuela y Pascuala, bordadoras que colaboran con Marianela hace más de 5 años. Almorzamos en su hogar el tradicional caldito de pollo y hacemos el taller de bordado: cada una empieza su faja.",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769573004_6csx4bl2vma.jpg"
+    },
+    {
+     "t": "Taller de índigo",
+     "quien": "Olga",
+     "lugar": "Antigua",
+     "r": "Aprendemos a teñir con índigo y cada una tiñe su propia servilleta o bandana.",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792767881436_cksilkyquy4.jpg"
+    },
+    {
+     "t": "Telar de cintura",
+     "quien": "Artesanas locales",
+     "lugar": "San Lucas Tolimán, lago Atitlán",
+     "r": "Junto a una comunidad de tejedoras descubrimos la técnica ancestral que usan las mujeres mayas para confeccionar su ropa: su historia, su simbolismo y la práctica del tejido.",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769686421_v9jom2vg0rn.jpg"
+    },
+    {
+     "t": "Tote bag bordada",
+     "quien": "Leti",
+     "lugar": "San Lucas Tolimán, lago Atitlán",
+     "r": "Por la tarde, taller con Leti, donde cada una borda su propia tote bag con vistas al lago.",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769968523_1iy5yrykj15.jpg"
+    }
+   ],
+   "te_llevas": {
+    "intro": "Cada taller incluye todos los materiales. Esto es lo que cada viajera se lleva a casa:",
+    "items": [
+     {
+      "t": "Faja bordada",
+      "quien": "Con Manuela y Pascuala, en Chontalá",
+      "r": "La empiezas en el taller y te llevas todos los materiales para terminarla en casa."
+     },
+     {
+      "t": "Servilleta o bandana teñida con índigo",
+      "quien": "Con Olga, en Antigua",
+      "r": "Teñida por ti con índigo."
+     },
+     {
+      "t": "Servilleta tejida en telar",
+      "quien": "Con artesanas locales, en San Lucas Tolimán",
+      "r": "Aprendes la técnica del tejido en telar y te llevas una servilleta tejida por las artesanas."
+     },
+     {
+      "t": "Tote bag bordada",
+      "quien": "Con Leti, en San Lucas Tolimán",
+      "r": "Borda tu propia tote bag con vistas al lago Atitlán."
+     }
+    ]
+   },
+   "kit": "El kit de bienvenida Flylike: una tote bag, una riñonera de Flylikestore y productos locales: un pañuelo ilustrado por una artista guatemalteca, stickers, postales, café y dulces típicos.",
+   "bio_anfitriona": "Marianela es la creadora de Flylikestore, una marca ética que conecta la artesanía guatemalteca y argentina a través de accesorios de viaje hechos a mano.\n\nEmprendedora, fotógrafa y viajera, visitó más de 50 países y encontró en Guatemala, en 2020, mucho más que un destino: un territorio de aprendizaje, colaboración y comunidad al que regresa año tras año.\n\nGracias a Flylikestore, ha tejido vínculos reales con mujeres artesanas y sus familias, trabajando juntas para preservar técnicas ancestrales y generar un impacto consciente.\n\nAdemás, crea contenido para marcas, oficinas de turismo y hoteles, y colabora como periodista de viajes en la revista Ohlalá!."
   },
   {
    "slug": "chichi-lista-espera",

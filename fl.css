@@ -403,3 +403,17 @@ html,body{overflow-x:hidden}
 /* Portada: por ahora la foto (las 3 viajeras con la artesana); el video queda guardado */
 .portada .portada-video{display:none!important}
 .portada .portada-foto{display:block!important}
+
+/* Viaje: talleres, lo que te llevas, kit y bio */
+.tv{display:grid;gap:14px}
+@media(min-width:700px){.tv{grid-template-columns:repeat(2,1fr)}}
+.llevas-g{display:grid;gap:10px}
+@media(min-width:700px){.llevas-g{grid-template-columns:repeat(2,1fr)}}
+.llevas-g > div{border:1px solid var(--linea);border-radius:14px;padding:14px 16px;background:#FBF8F3}
+.llevas-g b{display:block;font-family:var(--serif);font-weight:600;font-size:20px;line-height:1.2}
+.llevas-g small{display:block;font-size:12.5px;font-weight:600;color:var(--suave);margin:3px 0 6px}
+.llevas-g p{margin:0;font-size:14.5px;line-height:1.5}
+.kit{background:#FFF4D6;border-radius:16px;padding:18px 20px}
+.kit p{margin:6px 0 0;font-size:16px;line-height:1.55}
+.bio{margin-top:14px}
+.bio p{margin:0 0 10px;font-size:15px;line-height:1.6}
