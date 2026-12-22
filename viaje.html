@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viaje</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797943377">
+<link rel="stylesheet" href="fl.css?v=1797944779">
 </head>
 <body>
 <div id="cab"></div>
@@ -38,7 +38,7 @@
       <div style="display:flex;flex-wrap:wrap;gap:8px">${chips}</div>
       ${x.descripcion ? `<p class="lead" style="margin:0;white-space:pre-line">${FL.e(x.descripcion)}</p>` : ''}
       ${x.habitaciones && x.habitaciones.length && x.tipo === 'viaje' ? `<div class="habs">${x.habitaciones.map(h => `<div><small>${FL.e(h.tipo)}</small><b>${FL.e(h.precio)}</b>${h.precio_reg ? ` <s>${FL.e(h.precio_reg)}</s>` : ''}<span>${FL.e(h.sub || 'por persona')}</span></div>`).join('')}</div>` : x.precio && !String(x.precio).startsWith('[') ? `<div style="font-size:15px">Desde <strong>${FL.e(x.precio)}</strong>${x.precio_regular ? ` <s style="color:var(--suave)">${FL.e(x.precio_regular)}</s>` : ''}${x.tipo === 'viaje' ? ' por persona' : ''}</div>` : ''}
-      ${FL.etiqueta(x) && !FL.agotado(x) ? `<div class="quedan">${FL.e(FL.etiqueta(x))}</div>` : ''}
+      ${FL.etiqueta(x) && !FL.agotado(x) ? `<div class="quedan">${/^Quedan/.test(FL.etiqueta(x)) ? '<i></i>¡Solo ' + FL.e(FL.etiqueta(x).replace(/^Quedan /, 'quedan ')) + '!' : FL.e(FL.etiqueta(x))}</div>` : ''}
     </div>
     ${dias ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:12px">La ruta, día a día</h2>${dias}</div>` : ''}
     ${x.incluye && x.incluye.length ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:8px">Incluye</h2>${lista(x.incluye)}${x.no_incluye && x.no_incluye.length ? `<h3 style="font-size:17px;margin:14px 0 6px">No incluye</h3>${lista(x.no_incluye)}` : ''}</div>` : ''}

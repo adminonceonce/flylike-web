@@ -373,3 +373,33 @@ html,body{overflow-x:hidden}
 @media(max-width:899px){
   .carrusel > img{height:320px;width:auto;max-height:none;max-width:none}
 }
+
+/* Logos de prensa: rejilla ordenada, todos con el mismo peso visual */
+.prensa-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:22px 30px;max-width:760px;margin:0 auto}
+.prensa-logos img{max-width:none;max-height:none;object-fit:contain;flex:0 0 auto}
+@media(min-width:900px){.prensa-logos{max-width:1040px;gap:30px 56px}}
+
+/* Aire entre secciones de la portada */
+#viajeras,#momentos{padding-top:56px;margin-top:56px;border-top:1px solid var(--linea)}
+#viajeras{border-top:0;margin-top:40px;padding-top:24px}
+#momentos .seccion,#viajeras .seccion{margin-bottom:10px}
+#impacto{margin-top:64px}
+@media(min-width:900px){#viajeras,#momentos{padding-top:72px;margin-top:72px}#viajeras{margin-top:56px;padding-top:24px}#impacto{margin-top:88px}}
+
+/* Últimos lugares: bien visible */
+.st-urge{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:#FFD84D;color:#141414;font-size:14px;font-weight:800;letter-spacing:.02em;padding:9px 15px;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.st-urge i,.quedan i{width:9px;height:9px;border-radius:50%;background:#D7263D;box-shadow:0 0 0 0 rgba(215,38,61,.6);animation:latido 1.6s infinite}
+.quedan{display:inline-flex;align-items:center;gap:8px;background:#FFD84D;color:#141414;font-size:15px;font-weight:800;padding:9px 16px}
+@keyframes latido{0%{box-shadow:0 0 0 0 rgba(215,38,61,.6)}70%{box-shadow:0 0 0 9px rgba(215,38,61,0)}100%{box-shadow:0 0 0 0 rgba(215,38,61,0)}}
+@media(prefers-reduced-motion:reduce){.st-urge i,.quedan i{animation:none}}
+
+/* Fotos del viaje de punta a punta en computadora */
+@media(min-width:900px){
+  .pag-viaje .galeria-viaje{width:100vw;margin-left:calc(50% - 50vw);margin-top:0}
+  .pag-viaje .carrusel{border-radius:0;gap:6px}
+  .pag-viaje .carrusel > img{height:min(560px,62vh);border-radius:0}
+  .pag-viaje .cv-flecha.izq{left:24px}.pag-viaje .cv-flecha.der{right:24px}.pag-viaje .cv-cuenta{right:24px;bottom:16px}
+}
+/* Portada: por ahora la foto (las 3 viajeras con la artesana); el video queda guardado */
+.portada .portada-video{display:none!important}
+.portada .portada-foto{display:block!important}
