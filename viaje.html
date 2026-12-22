@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viaje</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797942718">
+<link rel="stylesheet" href="fl.css?v=1797942879">
 </head>
 <body>
 <div id="cab"></div>
 <main class="wrap" id="app"></main>
-<script src="fl.js?v=1797942718"></script>
+<script src="fl.js?v=1797942879"></script>
 <script>
 (async () => {
   document.getElementById('cab').innerHTML = FL.cabecera('viajes', 'index.html');
@@ -26,8 +26,8 @@
       <div style="font-size:13.5px;line-height:1.5;color:var(--suave)">${(d.momentos || []).map(m => FL.e(m.texto)).join(' ')}</div></div></div>`).join('');
   const lista = arr => arr && arr.length ? `<ul class="lista">${arr.map(i => `<li>${FL.e(i)}</li>`).join('')}</ul>` : '';
   const host = (x.anfitrionas || [])[0] || { nombre: x.anfitrion };
-  const agot = FL.agotado(x);
-  const cta = agot ? `<a class="btn" href="#espera" style="background:#E8E0D2;color:var(--tinta)">Agotado · avísame del próximo</a>`
+  const agot = FL.agotado(x), espera = x.estado === 'proximamente';
+  const cta = espera ? `<a class="btn btn-terra" href="#espera">Anotarme en la lista de espera</a>` : agot ? `<a class="btn" href="#espera" style="background:#E8E0D2;color:var(--tinta)">Agotado · avísame del próximo</a>`
     : `<a class="btn btn-terra" href="${FL.siguiente(x)}">${x.acceso === 'recomendacion' ? 'Quiero mi lugar' : 'Reservar'}</a>`;
   document.getElementById('app').innerHTML = `
     <div class="carrusel">${carr}</div>
@@ -43,7 +43,7 @@
     ${x.incluye && x.incluye.length ? `<div class="bloque"><h2 style="font-size:22px;margin-bottom:8px">Incluye</h2>${lista(x.incluye)}${x.no_incluye && x.no_incluye.length ? `<h3 style="font-size:17px;margin:14px 0 6px">No incluye</h3>${lista(x.no_incluye)}` : ''}</div>` : ''}
     ${FL.esViaje(x) ? `<div class="bloque" id="como"><h2 style="font-size:22px;margin-bottom:8px">Cómo se reserva un viaje</h2>     <p class="lead" style="margin:0 0 14px;color:var(--suave)">Los viajes se llenan de boca en boca. Si alguien que ya viajó te recomienda, entras directo.</p>     <ol class="lista" style="color:var(--tinta)">       <li>Responde a la campaña con la palabra del viaje: GUATE, CHARRO, GRITO o MUERTOS.</li>       <li>Mira el viaje: fechas, ruta, anfitrión y precio.</li>       <li>Dinos quién te recomendó. Un minuto.</li>       <li>Aparta tu lugar con la seña. Si nadie te recomienda, te escribimos por WhatsApp.</li>     </ol></div>` : ''}
     <div class="bloque"><div class="host">${host.foto ? `<img src="${FL.e(host.foto)}" alt="">` : '<i></i>'}<div style="font-size:14px"><strong>Con ${FL.e(host.nombre || x.anfitrion)}</strong><br>${host.ig_url ? `<a href="${FL.e(host.ig_url)}" target="_blank" rel="noopener" style="color:var(--jade)">${FL.e(host.ig)}</a>` : `<span style="color:var(--suave)">${FL.e(host.ig || '')}</span>`}</div></div></div>
-    <div class="bloque" id="espera"><h2 style="font-size:22px;margin-bottom:6px">${agot ? 'Avísame del próximo' : '¿No te cuadran las fechas?'}</h2>
+    <div class="bloque" id="espera"><h2 style="font-size:22px;margin-bottom:6px">${espera ? 'Lista de espera' : agot ? 'Avísame del próximo' : '¿No te cuadran las fechas?'}</h2>
       <p style="font-size:14px;color:var(--suave);margin:0 0 12px">Déjanos tus datos y te escribimos cuando abramos lugares o una nueva salida.</p>
       <form id="fEspera" style="display:grid;gap:10px">
         <input name="nombre" required placeholder="Tu nombre">
@@ -53,11 +53,11 @@
           <input name="mes" placeholder="¿Qué mes te viene bien?">
           <input name="personas" type="number" min="1" max="20" value="1" aria-label="Personas">
         </div>
-        <button class="btn btn-terra" type="submit">Déjame tus datos</button>
+        <button class="btn btn-terra" type="submit">${espera ? 'Anotarme' : 'Déjame tus datos'}</button>
         <div id="eMsg" style="font-size:13px"></div>
       </form></div>
     ${x.creditos ? `<p style="font-size:11px;color:var(--suave);padding:0 20px">${FL.e(x.creditos)}</p>` : ''}
-    <div class="pegado">${cta}<div style="text-align:center;font-size:12px;color:var(--suave);margin-top:8px">${x.acceso === 'recomendacion' ? 'Acceso por recomendación · 1 minuto' : 'Reserva directa'}</div></div>`;
+    <div class="pegado">${cta}<div style="text-align:center;font-size:12px;color:var(--suave);margin-top:8px">${espera ? 'Sin compromiso · te escribimos cuando haya fecha' : x.acceso === 'recomendacion' ? 'Acceso por recomendación · 1 minuto' : 'Reserva directa'}</div></div>`;
   document.getElementById('fEspera').addEventListener('submit', async ev => {
     ev.preventDefault();
     const f = ev.target, b = f.querySelector('button'), m = document.getElementById('eMsg');

@@ -12,11 +12,11 @@ const FL = {
     const btn = document.querySelector('.nav-viajes'), panel = document.getElementById('menuViajes');
     if (!btn || !panel) return;
     const d = await this.cargar();
-    const viajes = d.filter(x => this.esViaje(x));
+    const viajes = d.filter(x => this.esViaje(x) || x.en_viajes);
     const regiones = [['Norteamérica', ['México']], ['Centroamérica', ['Guatemala']]];
     panel.innerHTML = '<div class="mv-cols">' + regiones.map(([r, paises]) => `<div><div class="eyebrow">${r}</div>` + paises.map(p => {
       const vs = viajes.filter(v => this.pais(v) === p);
-      return `<b>${p}</b>` + (vs.length ? vs.map(v => `<a href="viaje.html?v=${v.slug}">${this.e(v.titulo)}${this.agotado(v) ? ' <em>agotado</em>' : ''}</a>`).join('') : '<span class="mv-pronto">Próximamente</span>');
+      return `<b>${p}</b>` + (vs.length ? vs.map(v => `<a href="viaje.html?v=${v.slug}">${this.e(v.titulo)}${this.agotado(v) ? ' <em>agotado</em>' : v.estado === 'proximamente' ? ' <em>lista de espera</em>' : ''}</a>`).join('') : '<span class="mv-pronto">Próximamente</span>');
     }).join('') + '</div>').join('') + '</div>';
     const abre = on => { panel.hidden = !on; btn.setAttribute('aria-expanded', on); };
     btn.onclick = e => { e.stopPropagation(); abre(panel.hidden); };

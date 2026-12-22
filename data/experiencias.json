@@ -1018,6 +1018,56 @@
    "historia_frase": "Telares, volcanes y un grupo pequeño de mujeres creativas."
   },
   {
+   "slug": "chichi-lista-espera",
+   "tipo": "daytrip",
+   "en_viajes": true,
+   "estado": "proximamente",
+   "titulo": "Day trips a Chichicastenango",
+   "subtitulo": "Desde Ciudad de Guatemala · nuevas fechas en 2027",
+   "historia_frase": "Mercado, textiles y una tarde con Manuela y Pascuala. Anotate y te avisamos de las próximas salidas.",
+   "fechas": "Próximas fechas · lista de espera",
+   "duracion": "1 día",
+   "lugar": "Chichicastenango, Guatemala",
+   "precio": "",
+   "portada": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789660768532_kd269_IMG_2444_v.jpg",
+   "fotos": [
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789699327630_62q3q_IMG_0093.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789699328911_cd8la_IMG_3181__1_.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789699419049_z98gs_IMG_0662.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789699440338_41s7r_IMG_2472.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789752753062_8wzx4_IMG_1105.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789752761381_4npq7_aafe9b07-4194-4677-b532-960482cce5a3.jpeg",
+    "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789752761798_de2od_f8da9f79-7b46-4db1-a0ac-43889c97b8be.jpeg"
+   ],
+   "descripcion": "Un día entero en Chichicastenango: recorremos el mercado más grande de Centroamérica, descubrimos sus textiles y visitamos a Manuela y Pascuala, las bordadoras de Flylike, en su aldea.\n\nTodavía no hay fechas. Si te interesa, dejanos tus datos y te escribimos primero cuando abramos la próxima salida.",
+   "incluye": [
+    "Transporte privado último modelo, con aire acondicionado, seguro de pasajeros. Agua y snacks.",
+    "Recorrido por el mercado de Chichi.",
+    "Visita a proveedores de textiles y huipiles.",
+    "Visita a Chontalá.",
+    "Caldito de pollo tradicional + café y galletas.",
+    "Parada en el mirador de Chichicastenango.",
+    "Acompañamiento y coordinación durante todo el día."
+   ],
+   "no_incluye": [
+    "Desayuno",
+    "Compras personales",
+    "Propinas"
+   ],
+   "dias": [],
+   "anfitrionas": [
+    {
+     "nombre": "Marianela",
+     "ig": "https://www.instagram.com/flylikebuttterfly/",
+     "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/daytrip-chichi/1789677354276_5212v.jpg"
+    }
+   ],
+   "acceso": "espera",
+   "anfitrion": "Marianela",
+   "color": "coral",
+   "foto_pendiente": ""
+  },
+  {
    "slug": "daytrip-chichi",
    "tipo": "daytrip",
    "titulo": "Day trip a Chichicastenango",

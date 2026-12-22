@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viajes grupales</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797942718">
+<link rel="stylesheet" href="fl.css?v=1797942879">
 </head>
 <body>
 <div id="cab"></div>
@@ -69,13 +69,13 @@
     <div class="nota">Flylike · accesorios y viajes hechos a mano con artesanas de Guatemala y Argentina</div>
   </footer>
 </main>
-<script src="fl.js?v=1797942718"></script>
+<script src="fl.js?v=1797942879"></script>
 <script>
 (async () => {
   const d = await FL.cargar();
   document.getElementById('cab').innerHTML = FL.cabecera('viajes', '', d);
   FL.menuViajes();
-  const viajes = d.filter(FL.esViaje).sort((a, b) => FL.agotado(a) - FL.agotado(b));
+  const viajes = d.filter(x => FL.esViaje(x) || x.en_viajes).sort((a, b) => FL.agotado(a) - FL.agotado(b));
   // Viajes como historias de Instagram: una a la vez, barras arriba que avanzan solas
   (() => {
     const lista = viajes.filter(v => !FL.agotado(v)).sort((a, b) => (/charro/i.test(a.anfitrion || '') ? 1 : 0) - (/charro/i.test(b.anfitrion || '') ? 1 : 0));
@@ -98,7 +98,7 @@
         <h2>${FL.e(v.titulo)}</h2>
         ${v.historia_frase || v.subtitulo ? `<p>${FL.e(v.historia_frase || v.subtitulo)}</p>` : ''}
         <div class="st-chips">${v.fechas ? `<span>${FL.e(v.fechas)}</span>` : ''}${et ? `<span>${FL.e(et)}</span>` : ''}</div>
-        <a class="st-btn" href="viaje.html?v=${v.slug}">Ver el viaje</a>
+        <a class="st-btn" href="viaje.html?v=${v.slug}${v.estado === 'proximamente' ? '#espera' : ''}">${v.estado === 'proximamente' ? 'Anotarme en la lista de espera' : 'Ver el viaje'}</a>
         <div class="st-hint">Toca a los lados para ver más viajes</div>`;
       t0 = performance.now(); pinta(0);
     };

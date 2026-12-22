@@ -337,3 +337,7 @@ html,body{overflow-x:hidden}
 .it p{margin:0;font-size:14.5px;line-height:1.55}
 @media(min-width:700px){.imp-talleres{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.imp-talleres{grid-template-columns:repeat(3,1fr);padding:0}}
+/* Logos de prensa: más grandes y más juntos */
+.prensa-logos{gap:18px 26px}
+.prensa-logos img{max-width:120px;max-height:56px}
+@media(min-width:900px){.prensa-logos{max-width:1080px;gap:22px 30px}.prensa-logos img{max-width:180px;max-height:84px}}
