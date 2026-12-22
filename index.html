@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viajes grupales</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797942304">
+<link rel="stylesheet" href="fl.css?v=1797942503">
 </head>
 <body>
 <div id="cab"></div>
@@ -63,13 +63,13 @@
     <div class="pie-cols">
       <div><b>Viajes</b><a href="index.html#viajes">Próximos viajes</a></div>
       <div><b>Experiencias</b><a href="talleres.html">Talleres y day trips</a><a href="index.html#viajeras">Testimonios</a><a href="index.html#preguntas">Preguntas frecuentes</a></div>
-      <div><b>Nosotros</b><a href="nosotros.html">Quiénes somos</a><a href="nosotros.html#equipo">Quién está detrás</a><a href="index.html#impacto">Impacto</a></div>
+      <div><b>Nosotros</b><a href="nosotros.html">Quiénes somos</a><a href="nosotros.html#equipo">Quién está detrás</a><a href="impacto.html">Impacto</a></div>
       <div><b>Flylike</b><a href="https://flylikestore.com">Tienda</a><a href="https://www.instagram.com/flylikestore/" target="_blank" rel="noopener">Instagram</a></div>
     </div>
     <div class="nota">Flylike · accesorios y viajes hechos a mano con artesanas de Guatemala y Argentina</div>
   </footer>
 </main>
-<script src="fl.js?v=1797858731"></script>
+<script src="fl.js?v=1797942503"></script>
 <script>
 (async () => {
   const d = await FL.cargar();
@@ -135,9 +135,12 @@
   if (grupos.length) pintaFaq(grupos[0]); else $('preguntas').hidden = true;
   // Solo viajeras (viajes y day trips); los comentarios de talleres no se muestran aquí
   const T = (FL.todo.testimonios || []).filter(t => !/taller/i.test(t.viaje || ''));
-  // Mezcla: uno del viaje grupal, uno del day trip, y así
-  { const g = T.filter(t => /viaje grupal/i.test(t.viaje || '')), o = T.filter(t => !/viaje grupal/i.test(t.viaje || ''));
-    T.length = 0; for (let i = 0; i < Math.max(g.length, o.length); i++) { if (g[i]) T.push(g[i]); if (o[i]) T.push(o[i]); } }
+  // Mezcla de nacionalidades: una de cada país por vuelta (Argentina, Estados Unidos, España, Colombia, Guatemala, Uruguay…)
+  { const orden = ['Argentina', 'Estados Unidos', 'España', 'Colombia', 'Guatemala', 'Uruguay', 'República Dominicana'], filas = {};
+    T.forEach(t => (filas[t.pais || ''] ||= []).push(t));
+    const paises = [...orden.filter(p => filas[p]), ...Object.keys(filas).filter(p => !orden.includes(p))];
+    T.length = 0; let quedan = true;
+    while (quedan) { quedan = false; for (const p of paises) { const t = filas[p].shift(); if (t) { T.push(t); quedan = true; } } } }
   document.getElementById('testis').innerHTML = T.map(t => `<figure class="testi">${t.foto ? `<img src="${FL.e(t.foto)}" alt="" loading="lazy">` : ''}
     <blockquote>«${FL.e(t.comentario)}»</blockquote><figcaption><b>${FL.e(t.nombre)}</b>${t.pais ? ' · ' + FL.e(t.pais) + FL.bandera(t.pais) : ''}<small>${FL.e(t.viaje)}</small></figcaption></figure>`).join('');
 })();

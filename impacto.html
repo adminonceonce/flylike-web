@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flylike Experiences · Impacto</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="fl.css?v=1797942503">
+</head>
+<body>
+<div id="cab"></div>
+<main class="wrap ancho">
+
+  <section class="impacto" style="margin-top:0">
+    <div class="eyebrow">Impacto</div>
+    <h2 id="impTitulo"></h2>
+    <p class="lead" id="impTexto"></p>
+    <img class="imp-foto" style="height:auto" src="img/impacto-comunidad.jpg" alt="Viajeras junto a las bordadoras de Chontalá y sus familias" width="1357" height="905">
+    <div class="cifras" id="cifras"></div>
+  </section>
+  <section class="bloque gasto">
+    <h2 id="gTitulo"></h2>
+    <p class="lead" id="gTexto"></p>
+    <div class="gasto-total"><b id="gTotal"></b><span>en total</span></div>
+    <div id="gBarras"></div>
+  </section>
+  <section id="talleres-impacto">
+    <div class="seccion"><h2>Talleres con artesanas</h2><span class="eyebrow">Cada taller se paga de forma justa</span></div>
+    <div class="imp-talleres" id="impTalleres"></div>
+  </section>
+  <section class="bloque" style="text-align:center">
+    <h2 style="margin-bottom:10px">Conocé a quienes están detrás</h2>
+    <p class="lead" style="margin:0 auto 18px;max-width:560px">Las artesanas, bordadoras y cocineras que reciben a cada grupo.</p>
+    <div class="portada-btns" style="justify-content:center"><a class="pb-1" href="nosotros.html#equipo">Quién está detrás</a></div>
+  </section>
+  <footer class="pie-web">
+    <div class="pie-cols">
+      <div><b>Viajes</b><a href="index.html#viajes">Próximos viajes</a></div>
+      <div><b>Experiencias</b><a href="talleres.html">Talleres y day trips</a><a href="index.html#viajeras">Testimonios</a><a href="index.html#preguntas">Preguntas frecuentes</a></div>
+      <div><b>Nosotros</b><a href="nosotros.html">Quiénes somos</a><a href="nosotros.html#equipo">Quién está detrás</a><a href="impacto.html">Impacto</a></div>
+      <div><b>Flylike</b><a href="https://flylikestore.com">Tienda</a><a href="https://www.instagram.com/flylikestore/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+    <div class="nota">Flylike · accesorios y viajes hechos a mano con artesanas de Guatemala y Argentina</div>
+  </footer>
+</main>
+<script src="fl.js?v=1797942503"></script>
+<script>
+(async () => {
+  const d = await FL.cargar();
+  document.getElementById('cab').innerHTML = FL.cabecera('imp', '', d);
+  FL.menuViajes();
+  const todo = FL.todo, $ = id => document.getElementById(id);
+  const I = todo.impacto || {}, G = I.gasto || {};
+  $('impTitulo').textContent = I.titulo || ''; $('impTexto').textContent = I.texto || '';
+  $('cifras').innerHTML = (I.cifras || []).map(c => `<div><b>${FL.e(c.n)}</b><span>${FL.e(c.t)}</span></div>`).join('');
+  $('gTitulo').textContent = G.titulo || ''; $('gTexto').textContent = G.texto || ''; $('gTotal').textContent = G.total || '';
+  const max = Math.max(...(G.items || []).map(i => i.usd), 1);
+  $('gBarras').innerHTML = (G.items || []).map(i => `<div class="gb"><div class="gb-t"><span>${FL.e(i.t)}</span><b>US$ ${i.usd.toLocaleString('es-AR')}</b></div><div class="gb-bar"><i style="width:${(i.usd / max * 100).toFixed(1)}%"></i></div><small>${i.lugares} lugares</small></div>`).join('');
+  $('impTalleres').innerHTML = (I.talleres || []).map(t => `<article class="it"><img src="${FL.e(t.foto)}" alt="${FL.e(t.t)}" loading="lazy"><div><b>${FL.e(t.t)}</b><small>${FL.e(t.quien)} · ${FL.e(t.lugar)}</small><p>${FL.e(t.r)}</p></div></article>`).join('');
+})();
+</script>
+</body>
+</html>

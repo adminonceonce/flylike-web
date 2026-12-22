@@ -1949,7 +1949,78 @@
     "t": "artesanas y colectivos con los que trabajamos"
    }
   ],
-  "fuente": ""
+  "fuente": "",
+  "gasto": {
+   "titulo": "A dónde fue lo que gastaron las viajeras",
+   "texto": "Además del precio del viaje, en octubre de 2026 las viajeras compraron directo a artesanas, tiendas y familias de cada pueblo. Esto es lo que quedó en las manos de quienes hacen las piezas.",
+   "total": "US$ 11.366",
+   "items": [
+    {
+     "t": "Artesanías, directo a quienes las hacen",
+     "usd": 5993,
+     "lugares": 23
+    },
+    {
+     "t": "Huipiles, mercerías, jade y otros comercios locales",
+     "usd": 3979,
+     "lugares": 18
+    },
+    {
+     "t": "Comida en mercados y comedores",
+     "usd": 1052,
+     "lugares": 11
+    },
+    {
+     "t": "Hospedaje, guías y transporte locales",
+     "usd": 340,
+     "lugares": 11
+    }
+   ]
+  },
+  "talleres": [
+   {
+    "t": "Bordado en Chontalá",
+    "quien": "Manuela y Pascuala",
+    "lugar": "Aldea Chontalá, Chichicastenango",
+    "r": "Una tarde en su comunidad, aprendiendo sus puntadas y lo que significa cada diseño. Bordan las straps de Flylike hace más de cinco años.",
+    "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769573004_6csx4bl2vma.jpg"
+   },
+   {
+    "t": "Tintes naturales con índigo",
+    "quien": "Olga Reiche",
+    "lugar": "San Juan del Obispo, Antigua",
+    "r": "Teñido con índigo y plantas, con una de las grandes investigadoras textiles de Guatemala.",
+    "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792767881436_cksilkyquy4.jpg"
+   },
+   {
+    "t": "Telar de cintura",
+    "quien": "K’amaya’l",
+    "lugar": "San Lucas Tolimán, lago Atitlán",
+    "r": "La técnica con la que las mujeres mayas tejen su ropa, guiada por tejedoras locales.",
+    "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769686421_v9jom2vg0rn.jpg"
+   },
+   {
+    "t": "Bordado de tote bag",
+    "quien": "Leti",
+    "lugar": "San Lucas Tolimán, lago Atitlán",
+    "r": "Un taller con Leti y la comunidad de bordadoras que acompaña.",
+    "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769968523_1iy5yrykj15.jpg"
+   },
+   {
+    "t": "Cocina maya tz’utujil",
+    "quien": "Esmeralda",
+    "lugar": "San Juan La Laguna, lago Atitlán",
+    "r": "Ingredientes, técnicas y la historia detrás de los platos de su pueblo, cocinando juntas.",
+    "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792769666206_njkqu7xn92.jpg"
+   },
+   {
+    "t": "Strap con cuero argentino",
+    "quien": "María · Sono Handmade",
+    "lugar": "Durante el viaje",
+    "r": "Cada viajera convierte la faja que eligió en el mercado de Chichi en su propia strap.",
+    "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/va/guate-oct2026/1792770081021_n1euji9jz1p.jpg"
+   }
+  ]
  },
  "faq": [
   {
