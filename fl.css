@@ -544,3 +544,8 @@ html,body{overflow-x:hidden}
 .llevas-g b{font-weight:700!important;font-size:23px!important;line-height:1.2!important;margin-bottom:4px}
 .kit .v-h2{font-weight:700}
 @media(max-width:700px){.v-h2{font-size:31px}.llevas-g b{font-size:24px!important}}
+/* Momentos: 8 fotos y "Ver más", encuadre que muestra las caras */
+.galeria img{aspect-ratio:4/5;object-position:50% 25%}
+.galeria img[hidden]{display:none}
+@media(min-width:900px){.galeria{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.g-vermas{display:block;margin:20px auto 0;background:#141414;color:#fff;border:0;font-weight:700;font-size:15px;padding:13px 28px;border-radius:999px;cursor:pointer}

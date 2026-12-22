@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viajes grupales</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797977101">
+<link rel="stylesheet" href="fl.css?v=1797977289">
 </head>
 <body>
 <div id="cab"></div>
@@ -36,7 +36,7 @@
   </section>
   <section id="prensa" class="prensa-banda" aria-label="Nos mencionaron en">
     <div class="eyebrow">Nos mencionaron en</div>
-    <div class="prensa-logos"><img src="img/prensa/marie-claire.png" alt="Marie Claire"><img src="img/prensa/la-nacion.png" alt="La Nación"><img src="img/prensa/ohlala.png" alt="Ohlalá!"><img src="img/prensa/guatemala-com.png" alt="Guatemala.com"><img src="img/prensa/fashion-united.png" alt="Fashion United"><img src="img/prensa/republica.png" alt="República"><img src="img/prensa/airbnb.png" alt="Airbnb"><img src="img/prensa/bio-guia.png" alt="Bio Guía"><img src="img/prensa/balance.png" alt="Balance BTO"><img src="img/prensa/ra.png" alt="R/A"><img src="img/prensa/femenina.png" alt="Femenina"></div>
+    <div class="prensa-logos"><img src="img/prensa/marie-claire.png" alt="Marie Claire"><img src="img/prensa/la-nacion.png" alt="La Nación"><img src="img/prensa/ohlala.png" alt="Ohlalá!"><img src="img/prensa/guatemala-com.png" alt="Guatemala.com"><img src="img/prensa/fashion-united.png" alt="Fashion United"><img src="img/prensa/republica.png" alt="República"><img src="img/prensa/airbnb.png" alt="Airbnb"><img src="img/prensa/bio-guia.png" alt="Bio Guía"><img src="img/prensa/balance.png" alt="Balance BTO"><img src="img/prensa/femenina.png" alt="Femenina"></div>
   </section>
   <section id="viajeras">
     <div class="seccion"><h2>Lo que dicen las viajeras</h2><span class="eyebrow">Testimonios reales</span></div>
@@ -137,7 +137,10 @@
 
   // Momentos, nosotros, equipo, impacto y preguntas (todo sale de data/experiencias.json)
   const todo = FL.todo, $ = id => document.getElementById(id);
-  $('galeria').innerHTML = (todo.galeria || []).map(u => `<img src="${FL.e(u)}" alt="Momento de un viaje Flylike" loading="lazy">`).join('');
+  { const G = todo.galeria || [], el = $('galeria');
+    el.innerHTML = G.map((u, i) => `<img src="${FL.e(u)}" alt="Momento de un viaje Flylike" loading="lazy"${i >= 8 ? ' class="g-mas" hidden' : ''}>`).join('');
+    if (G.length > 8) { const b = document.createElement('button'); b.type = 'button'; b.className = 'g-vermas'; b.textContent = 'Ver más fotos';
+      b.onclick = () => { el.querySelectorAll('.g-mas').forEach(i => i.hidden = false); b.remove(); }; el.after(b); } }
   if (!(todo.galeria || []).length) $('momentos').hidden = true;
   const I = todo.impacto || {};
   $('impTitulo').textContent = I.titulo || ''; $('impTexto').textContent = I.texto || '';

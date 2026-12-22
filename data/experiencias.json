@@ -1124,8 +1124,7 @@
    "transporte": {
     "texto": [
      "Todos los traslados se hacen en un minibús privado de Experiencias Flylike, exclusivo para el grupo y con aire acondicionado.",
-     "Incluye seguro de pasajeros.",
-     "En el lago Atitlán nos movemos en lancha."
+     "Incluye seguro de pasajeros."
     ],
     "foto": "img/viaje-guate/minibus.jpg"
    }
@@ -1996,30 +1995,30 @@
  "prensa": [],
  "galeria": [
   "img/talleres/indigo.jpg",
-  "img/momentos/m01.jpg",
-  "img/llevas/bandana.jpg",
-  "img/momentos/m02.jpg",
-  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605064739_ed2pd.jpg",
-  "img/momentos/m03.jpg",
-  "img/talleres/faja.jpg",
-  "img/momentos/m04.jpg",
-  "img/llevas/faja.jpg",
-  "img/momentos/m05.jpg",
   "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605022968_fuz64.jpg",
-  "img/momentos/m06.jpg",
+  "img/talleres/faja.jpg",
+  "img/momentos/m02.jpg",
   "img/talleres/telar.jpg",
+  "img/momentos/m06.jpg",
+  "img/llevas/tote-bordada.jpg",
+  "img/momentos/m04.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789605064739_ed2pd.jpg",
+  "img/llevas/bandana.jpg",
+  "img/momentos/m09.jpg",
+  "img/llevas/faja.jpg",
   "img/momentos/m07.jpg",
   "img/llevas/servilleta.jpg",
-  "img/momentos/m08.jpg",
   "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789608805622_0h2le.jpg",
-  "img/momentos/m09.jpg",
+  "img/momentos/m08.jpg",
   "img/talleres/tote.jpg",
-  "img/momentos/m10.jpg",
-  "img/llevas/tote.jpg",
+  "img/momentos/m03.jpg",
+  "img/momentos/m01.jpg",
   "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609015229_ref04.jpg",
-  "img/llevas/tote-bordada.jpg",
-  "img/kit/tote-rinonera.jpg",
-  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609688589_n6v05.jpg"
+  "img/llevas/tote.jpg",
+  "img/momentos/m10.jpg",
+  "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609688589_n6v05.jpg",
+  "img/momentos/m05.jpg",
+  "img/kit/tote-rinonera.jpg"
  ],
  "nosotros": {
   "frase1": "No vendemos viajes.",
