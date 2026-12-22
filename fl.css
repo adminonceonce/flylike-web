@@ -489,3 +489,6 @@ html,body{overflow-x:hidden}
 .pag-viaje .dia .mini{flex:0 0 140px;width:140px;height:105px;border-radius:12px}
 @media(min-width:900px){.pag-viaje .dia .mini{flex-basis:240px;width:240px;height:160px}.pag-viaje .dia{padding:16px;gap:22px}}
 @media(max-width:600px){.pag-viaje .dia{flex-direction:column}.pag-viaje .dia .mini{width:100%;flex-basis:auto;height:190px}}
+/* Fotos de talleres completas, sin recortar */
+.pag-viaje .tv{align-items:start}
+.pag-viaje .tv .it img{aspect-ratio:auto;height:auto;object-fit:contain}
