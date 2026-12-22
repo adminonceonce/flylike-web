@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viajes grupales</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797967657">
+<link rel="stylesheet" href="fl.css?v=1797967744">
 </head>
 <body>
 <div id="cab"></div>
@@ -59,12 +59,19 @@
     <div class="faq-tabs" role="tablist" id="faqTabs"></div>
     <div id="faqLista"></div>
   </section>
+  <section class="ig-banda" aria-label="Instagram de Flylike Experiences">
+    <div class="eyebrow">Seguinos en Instagram</div>
+    <h2><a href="https://www.instagram.com/flylikebuttterfly/" target="_blank" rel="noopener">@flylikebuttterfly</a></h2>
+    <p>Viajes, talleres y el día a día con las artesanas de Guatemala.</p>
+    <div class="ig-fotos" id="igFotos"></div>
+    <a class="ig-btn" href="https://www.instagram.com/flylikebuttterfly/" target="_blank" rel="noopener">Ver Instagram</a>
+  </section>
   <footer class="pie-web">
     <div class="pie-cols">
       <div><b>Viajes</b><a href="index.html#viajes">Próximos viajes</a></div>
       <div><b>Experiencias</b><a href="talleres.html">Talleres</a><a href="index.html#viajeras">Testimonios</a><a href="preguntas.html">Preguntas frecuentes</a></div>
       <div><b>Nosotros</b><a href="nosotros.html">Quiénes somos</a><a href="nosotros.html#equipo">Quién está detrás</a><a href="impacto.html">Impacto</a></div>
-      <div><b>Flylike</b><a href="https://flylikestore.com" target="_blank" rel="noopener">Tienda</a><a href="https://www.instagram.com/flylikestore/" target="_blank" rel="noopener">Instagram</a></div>
+      <div><b>Flylike</b><a href="https://flylikestore.com" target="_blank" rel="noopener">Tienda</a><a href="https://www.instagram.com/flylikebuttterfly/" target="_blank" rel="noopener">Instagram de viajes</a><a href="https://www.instagram.com/flylikestore/" target="_blank" rel="noopener">Instagram de la tienda</a></div>
     </div>
     <div class="nota">Flylike · accesorios y viajes hechos a mano con artesanas de Guatemala y Argentina</div>
   </footer>
@@ -75,6 +82,7 @@
   const d = await FL.cargar();
   document.getElementById('cab').innerHTML = FL.cabecera('viajes', '', d);
   FL.menuViajes();
+  { const g = (FL.todo.galeria || []).slice(0, 6); const el = document.getElementById('igFotos'); if (el) el.innerHTML = g.map(u => `<a href="https://www.instagram.com/flylikebuttterfly/" target="_blank" rel="noopener"><img src="${FL.e(typeof u === 'string' ? u : u.src)}" alt="" loading="lazy"></a>`).join(''); }
   // Logos de prensa: cada uno con la misma superficie, así ninguno se ve más grande que otro
   { const ajusta = () => { const pc = innerWidth >= 900, A = pc ? 7600 : 3300, M = pc ? 190 : 120;
       document.querySelectorAll('.prensa-logos img').forEach(im => { if (!im.naturalWidth) return;

@@ -432,3 +432,13 @@ html,body{overflow-x:hidden}
   .kit-fotos{max-width:820px}
 }
 @media(min-width:1000px){.pag-viaje .tv{grid-template-columns:repeat(4,1fr)}.pag-viaje .llevas-g{grid-template-columns:repeat(4,1fr)}}
+
+/* Banda de Instagram al final de la portada */
+.ig-banda{text-align:center;margin:72px 0 8px;padding:48px 16px 40px;border-top:1px solid var(--linea)}
+.ig-banda h2{font-family:var(--serif);font-weight:600;font-size:34px;margin:6px 0 4px}
+.ig-banda h2 a{color:var(--tinta);text-decoration:none}
+.ig-banda p{margin:0 0 20px;color:var(--suave)}
+.ig-fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:1100px;margin:0 auto 22px}
+.ig-fotos img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:8px}
+@media(min-width:900px){.ig-fotos{grid-template-columns:repeat(6,1fr)}.ig-banda h2{font-size:44px}}
+.ig-btn{display:inline-block;background:var(--tinta);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 26px;border-radius:999px}
