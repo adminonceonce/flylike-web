@@ -492,3 +492,12 @@ html,body{overflow-x:hidden}
 /* Fotos de talleres completas, sin recortar */
 .pag-viaje .tv{align-items:start}
 .pag-viaje .tv .it img{aspect-ratio:auto;height:auto;object-fit:contain}
+/* Lo que te llevas: con foto */
+.pag-viaje .llevas-g{align-items:start}
+.llevas-g img{width:calc(100% + 32px);margin:-14px -16px 12px;height:auto;display:block;border-radius:14px 14px 0 0}
+.llevas-g > div{overflow:hidden}
+/* Regalo: varias fotos a la misma altura */
+.kit-fotos{flex-wrap:wrap;max-width:none!important}
+.kit-fotos img{height:clamp(180px,22vw,300px);max-width:none;width:auto}
+.llevas-g img{max-width:none}
+@media(max-width:700px){.kit-fotos{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}.kit-fotos img{height:260px;scroll-snap-align:start}}

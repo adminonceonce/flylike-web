@@ -1057,12 +1057,14 @@
      {
       "t": "Bandana teñida con índigo",
       "quien": "Con Olga, en Antigua",
-      "r": "Te llevas a casa la bandana teñida por ti."
+      "r": "Te llevas a casa la bandana teñida por ti.",
+      "foto": "img/llevas/bandana.jpg"
      },
      {
       "t": "Faja bordada",
       "quien": "Con Manuela y Pascuala, en Chontalá",
-      "r": "Te llevas tu faja y todos los materiales para terminarla en casa."
+      "r": "Te llevas tu faja y todos los materiales para terminarla en casa.",
+      "foto": "img/llevas/faja.jpg"
      },
      {
       "t": "Servilleta tejida en telar",
@@ -1072,7 +1074,8 @@
      {
       "t": "Tote bag bordada",
       "quien": "Con Leti, en San Lucas Tolimán",
-      "r": "Te llevas tu tote bag y los materiales para terminarla en casa."
+      "r": "Te llevas tu tote bag y los materiales para terminarla en casa.",
+      "foto": "img/llevas/tote.jpg"
      }
     ]
    },
@@ -1080,8 +1083,8 @@
    "bio_anfitriona": "Marianela es la creadora de Flylikestore, una marca ética que conecta la artesanía guatemalteca y argentina a través de accesorios de viaje hechos a mano.\n\nEmprendedora, fotógrafa y viajera, visitó más de 50 países y encontró en Guatemala, en 2020, mucho más que un destino: un territorio de aprendizaje, colaboración y comunidad al que regresa año tras año.\n\nGracias a Flylikestore, ha tejido vínculos reales con mujeres artesanas y sus familias, trabajando juntas para preservar técnicas ancestrales y generar un impacto consciente.\n\nAdemás, crea contenido para marcas, oficinas de turismo y hoteles, y colabora como periodista de viajes en la revista Ohlalá!.",
    "kit_fotos": [
     {
-     "src": "img/kit/tote.jpg",
-     "alt": "Tote bag Flylike Experiences"
+     "src": "img/kit/tote-rinonera.jpg",
+     "alt": "Tote bag Flylike Experiences y riñonera de Flylikestore"
     },
     {
      "src": "img/kit/kit.jpg",
@@ -1090,6 +1093,14 @@
     {
      "src": "img/kit/rinonera.jpg",
      "alt": "Riñonera de Flylikestore con strap bordada"
+    },
+    {
+     "src": "img/kit/panuelo.jpg",
+     "alt": "Pañuelo Guate × Flylike ilustrado por una artista guatemalteca"
+    },
+    {
+     "src": "img/kit/postales.jpg",
+     "alt": "Postales Bienvenida a Guate"
     }
    ],
    "edicion": "Segunda edición"
