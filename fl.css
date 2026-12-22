@@ -290,3 +290,16 @@ h1,h2,h3{font-family:var(--serif);font-weight:600}
   .portada-txt{left:max(48px,calc(50vw - 520px))}
 }
 html,body{overflow-x:hidden}
+
+/* Carrusel de viajes alargado en computadora (formato web, no cuadrado de celular) */
+@media (min-width:900px){
+  #viajes{padding:32px 0 8px}
+  .story{width:100%;max-width:1100px;height:clamp(460px,56vw,620px);border-radius:20px}
+  .st-velo{background:linear-gradient(90deg,rgba(20,15,10,.82) 0%,rgba(20,15,10,.55) 34%,rgba(20,15,10,0) 62%),linear-gradient(180deg,rgba(20,15,10,.35) 0%,rgba(20,15,10,0) 18%)}
+  .st-barras{left:24px;right:24px;top:16px}
+  .st-quien{left:24px;top:32px}
+  .st-pie{right:auto;width:min(520px,48%);padding:0 40px 40px}
+  .st-pie h2{font-size:46px}
+  .st-pie p{font-size:18px;line-height:1.5}
+  .st-btn{align-self:flex-start;padding:0 32px;height:52px}
+}
