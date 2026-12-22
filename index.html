@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flylike Experiences · Viajes grupales</title>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="fl.css?v=1797967744">
+<link rel="stylesheet" href="fl.css?v=1797969008">
 </head>
 <body>
 <div id="cab"></div>
@@ -76,7 +76,7 @@
     <div class="nota">Flylike · accesorios y viajes hechos a mano con artesanas de Guatemala y Argentina</div>
   </footer>
 </main>
-<script src="fl.js?v=1797943334"></script>
+<script src="fl.js?v=1797969024"></script>
 <script>
 (async () => {
   const d = await FL.cargar();
@@ -113,7 +113,7 @@
         ${urge ? `<span class="st-urge"><i></i>¡Solo ${FL.e(et.replace(/^Quedan /, 'quedan '))}!</span>` : ''}
         <h2>${FL.e(v.titulo)}</h2>
         ${v.historia_frase || v.subtitulo ? `<p>${FL.e(v.historia_frase || v.subtitulo)}</p>` : ''}
-        <div class="st-chips">${v.fechas ? `<span>${FL.e(v.fechas)}</span>` : ''}${et && !urge ? `<span>${FL.e(et)}</span>` : ''}</div>
+        <div class="st-chips">${v.edicion ? `<span>${FL.e(v.edicion)}</span>` : ''}${v.fechas ? `<span>${FL.e(v.fechas)}</span>` : ''}${et && !urge ? `<span>${FL.e(et)}</span>` : ''}</div>
         <a class="st-btn" href="viaje.html?v=${v.slug}${v.estado === 'proximamente' ? '#espera' : ''}">${v.estado === 'proximamente' ? 'Anotarme en la lista de espera' : 'Ver el viaje'}</a>
         <div class="st-hint">Toca a los lados para ver más viajes</div>`;
       t0 = performance.now(); pinta(0);

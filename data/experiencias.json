@@ -707,10 +707,11 @@
    ],
    "acceso": "recomendacion",
    "anfitrion": "Marianela",
-   "estado": "sold_out",
+   "estado": "pasado",
    "color": "coral",
    "foto_pendiente": "",
-   "panel": true
+   "panel": true,
+   "edicion": "Primera edición"
   },
   {
    "slug": "guatemala",
@@ -749,7 +750,7 @@
     "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609015229_ref04.jpg",
     "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789609688589_n6v05.jpg"
    ],
-   "descripcion": "Te invitamos a descubrir el país de la eterna primavera, donde los volcanes abrazan lagos sagrados y cada pueblo guarda una memoria ancestral. Este es un viaje para conocer Guatemala a través de sus textiles: de la mano de artesanas con las que Marianela trabaja hace más de 5 años, vamos a bordar, teñir con índigo y tejer en telar. No es un viaje turístico tradicional: es un viaje para crear con las manos, conocer a las mujeres detrás de cada pieza y volver a casa con lo que hicimos nosotras mismas.",
+   "descripcion": "En este viaje vamos a conocer una Guatemala distinta a través de sus textiles, de la mano de artesanas locales. Vamos a bordar, teñir con índigo y tejer en telar: una experiencia única. No es un viaje turístico tradicional. Es un viaje para crear con las manos, conocer a las mujeres detrás de cada pieza y volver a casa con lo que hicimos nosotras mismas.",
    "incluye": [
     "Traslados aeropuerto–hotel–aeropuerto (con el itinerario de vuelos sugerido) y transporte en lancha.",
     "3 noches Antigua · 2 Chichicastenango · 3 Panajachel · 1 San Lucas Tolimán · 1 Ciudad de Guatemala.",
@@ -1086,7 +1087,8 @@
      "src": "img/kit/rinonera.jpg",
      "alt": "Riñonera de Flylikestore con strap bordada"
     }
-   ]
+   ],
+   "edicion": "Segunda edición"
   },
   {
    "slug": "chichi-lista-espera",

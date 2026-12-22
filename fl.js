@@ -16,7 +16,7 @@ const FL = {
     const regiones = [['Norteamérica', ['México']], ['Centroamérica', ['Guatemala']]];
     panel.innerHTML = '<div class="mv-cols">' + regiones.map(([r, paises]) => `<div><div class="eyebrow">${r}</div>` + paises.map(p => {
       const vs = viajes.filter(v => this.pais(v) === p);
-      return `<b>${p}</b>` + (vs.length ? vs.map(v => `<a href="viaje.html?v=${v.slug}">${this.e(v.titulo)}${this.agotado(v) ? ' <em>agotado</em>' : v.estado === 'proximamente' ? ' <em>lista de espera</em>' : ''}</a>`).join('') : '<span class="mv-pronto">Próximamente</span>');
+      return `<b>${p}</b>` + (vs.length ? vs.map(v => `<a href="viaje.html?v=${v.slug}">${this.e(v.titulo)}${this.pasado(v) ? ' <em>ya vivida</em>' : this.agotado(v) ? ' <em>agotado</em>' : v.estado === 'proximamente' ? ' <em>lista de espera</em>' : ''}</a>`).join('') : '<span class="mv-pronto">Próximamente</span>');
     }).join('') + '</div>').join('') + '</div>';
     const abre = on => { panel.hidden = !on; btn.setAttribute('aria-expanded', on); };
     btn.onclick = e => { e.stopPropagation(); abre(panel.hidden); };
@@ -39,8 +39,10 @@ const FL = {
     if (u) return `<img class="${clase}" src="${this.e(u)}" alt="${this.e(alt || x.titulo)}" loading="lazy">`;
     return `<div class="${clase} ph ph-${x.color || 'coral'}">${this.e(x.foto_pendiente || 'Foto por poner')}</div>`;
   },
-  agotado(x) { return x.estado === 'sold_out'; },
+  agotado(x) { return x.estado === 'sold_out' || x.estado === 'pasado'; },
+  pasado(x) { return x.estado === 'pasado'; },
   etiqueta(x) {
+    if (x.estado === 'pasado') return 'Experiencia ya vivida';
     if (this.agotado(x)) return 'Agotado';
     if (x.estado === 'nuevo') return 'Nuevo';
     if (x.estado === 'proximamente') return 'Próximamente';
@@ -102,7 +104,7 @@ FL.envivo = async (lista) => {
     if (arr(d.no_incluye)) x.no_incluye = arr(d.no_incluye);
     if (d.descripcion) x.descripcion = txt(d.descripcion);
     if (d.duracion || d.card_dias) x.duracion = d.duracion || d.card_dias;
-    if (d.card_estado) x.estado = d.card_estado;
+    if (d.card_estado && x.estado !== 'pasado') x.estado = d.card_estado;
     let P = d.precio; if (typeof P === 'string' && P.trim().startsWith('{')) { try { P = JSON.parse(P); } catch (e) { P = null; } }
     if (P && typeof P === 'object') {
       if (P.total) x.cupo = P.total; if (P.ocupados != null) x.ocupados = P.ocupados;
