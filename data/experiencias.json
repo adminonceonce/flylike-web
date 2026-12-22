@@ -1120,7 +1120,15 @@
     "img/viaje-guate/cueva.jpg",
     "img/viaje-guate/guacamayo.jpg",
     "img/viaje-guate/corte.jpg"
-   ]
+   ],
+   "transporte": {
+    "texto": [
+     "Todos los traslados se hacen en un minibús privado de Experiencias Flylike, exclusivo para el grupo y con aire acondicionado.",
+     "Incluye seguro de pasajeros.",
+     "En el lago Atitlán nos movemos en lancha."
+    ],
+    "foto": "img/viaje-guate/minibus.jpg"
+   }
   },
   {
    "slug": "chichi-lista-espera",
