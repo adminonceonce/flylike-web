@@ -571,3 +571,9 @@ html,body{overflow-x:hidden}
 /* Transporte: foto más contenida */
 .transporte img{max-height:380px;width:auto;max-width:42%}
 @media(max-width:700px){.transporte img{max-width:100%;width:100%;max-height:none}}
+/* Marca más grande, menú un poco más chico */
+.top .marca img{width:56px;height:56px}
+.top .marca span{font-size:29px}
+.top .barra{height:76px}
+.top nav a,.top nav .nav-viajes{font-size:12px;padding:11px 10px}
+@media(min-width:900px){.top .marca img{width:68px;height:68px}.top .marca span{font-size:36px}.top .barra{height:96px}.top nav a,.top nav .nav-viajes{font-size:13px;padding:12px 14px}}
