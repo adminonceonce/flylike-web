@@ -16,7 +16,7 @@ const FL = {
     const regiones = [['Norteamérica', ['México']], ['Centroamérica', ['Guatemala']]];
     panel.innerHTML = '<div class="mv-cols">' + regiones.map(([r, paises]) => `<div><div class="eyebrow">${r}</div>` + paises.map(p => {
       const vs = viajes.filter(v => this.pais(v) === p);
-      return `<b class="mv-pais">${p}</b>` + (vs.length ? vs.map(v => `<a href="viaje.html?v=${v.slug}"${this.pasado(v) ? ' class="mv-vivida"' : ''}>${this.e(v.titulo)}${this.pasado(v) ? ' <em class="mv-ya">Sold out</em>' : this.agotado(v) ? ' <em>agotado</em>' : v.estado === 'proximamente' ? ' <em>lista de espera</em>' : ''}</a>`).join('') : '<span class="mv-pronto">Próximamente</span>');
+      return `<b class="mv-pais">${p}</b>` + (vs.length ? vs.map(v => `<a href="viaje.html?v=${v.slug}"${this.pasado(v) ? ' class="mv-vivida"' : ''}>${this.e(v.titulo)}${this.pasado(v) ? ' <em class="mv-ya">Sold out</em>' : /^Quedan/.test(this.etiqueta(v)) ? ` <em class="mv-quedan">${this.e(this.etiqueta(v))}</em>` : this.agotado(v) ? ' <em>agotado</em>' : v.estado === 'proximamente' ? ' <em>lista de espera</em>' : ''}</a>`).join('') : '<span class="mv-pronto">Próximamente</span>');
     }).join('') + '</div>').join('') + '</div>';
     const abre = on => { panel.hidden = !on; btn.setAttribute('aria-expanded', on); };
     btn.onclick = e => { e.stopPropagation(); abre(panel.hidden); };
@@ -59,6 +59,11 @@ const FL = {
     const pref = m[1].trim() || '$';
     const f = v => pref + ' ' + v.toLocaleString('es-MX', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     return this.esViaje(x) ? { total: f(n), hoy: f(n / 2), saldo: f(n / 2), pct: '50%' } : { total: f(n), hoy: f(n), saldo: null, pct: '100%' };
+  },
+  bloqueMarianela(titulo, M, bio) {
+    const O = this.todo.ohlala || {}, notas = (O.notas || []).filter(n => n.destacada);
+    const b = (bio || M.bio || '').split('\n\n').map(p => `<p>${this.e(p).replace('revista Ohlalá!', `<a class="v-ig" href="${this.e(O.autora || '#')}" target="_blank" rel="noopener">revista Ohlalá!</a>`)}</p>`).join('');
+    return `<h2 class="v-h2">${this.e(titulo)}</h2><div class="anf">${M.foto ? `<img src="${this.e(M.foto)}" alt="${this.e(M.nombre || '')}">` : ''}<div><b class="anf-nombre">${this.e(M.nombre || '')}</b>${M.ig ? `<a class="anf-ig" href="${this.e(M.ig_url || 'https://www.instagram.com/' + String(M.ig).replace(/^@/, '') + '/')}" target="_blank" rel="noopener">${this.e(M.ig.startsWith('@') ? M.ig : '@' + M.ig)} ↗</a>` : ''}<div class="bio">${b}</div>${notas.length ? `<div class="ohlala"><b>Algunas de sus notas en Ohlalá!</b><ul>${notas.map(n => `<li><a href="${this.e(n.u)}" target="_blank" rel="noopener">${this.e(n.t)} ↗</a></li>`).join('')}</ul><a class="ohlala-todas" href="${this.e(O.autora)}" target="_blank" rel="noopener">Ver todas sus notas ↗</a></div>` : ''}</div></div>`;
   },
   cabecera(activo = 'viajes', volver = '') {
     const izq = volver

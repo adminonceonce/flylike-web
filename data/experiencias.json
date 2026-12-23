@@ -2269,28 +2269,41 @@
   "notas": [
    {
     "t": "Qué hacer en Ciudad de México: 5 highlights, barrios clave y experiencias únicas",
-    "u": "https://www.somosohlala.com/lifestyle/viajes/que-hacer-en-ciudad-de-mexico-5-highlights-barrios-clave-y-experiencias-unicas-nid27032026"
+    "u": "https://www.somosohlala.com/lifestyle/viajes/que-hacer-en-ciudad-de-mexico-5-highlights-barrios-clave-y-experiencias-unicas-nid27032026",
+    "destacada": true
    },
    {
     "t": "Riviera Nayarit: más de 300 kilómetros de playas vírgenes en México",
-    "u": "https://www.somosohlala.com/lifestyle/viajes/riviera-nayarit-mas-de-300-kilometros-de-playas-virgenes-en-mexico-nid12012025"
+    "u": "https://www.somosohlala.com/lifestyle/viajes/riviera-nayarit-mas-de-300-kilometros-de-playas-virgenes-en-mexico-nid12012025",
+    "destacada": true
    },
    {
     "t": "10 balnearios de la Costa Atlántica que tenés que conocer",
-    "u": "https://www.somosohlala.com/lifestyle/viajes/costa-atlantica-2024-guia-con-los-mejores-lugares-de-cada-balneario-para-disfrutar-las-vacaciones-nid29122023"
+    "u": "https://www.somosohlala.com/lifestyle/viajes/costa-atlantica-2024-guia-con-los-mejores-lugares-de-cada-balneario-para-disfrutar-las-vacaciones-nid29122023",
+    "destacada": false
    },
    {
     "t": "Guatemala: estas son las 6 cosas que no deberías perderte si visitás el país que está de moda",
-    "u": "https://www.somosohlala.com/lifestyle/viajes/guatemala-estas-son-las-6-cosas-que-no-deberias-perderte-si-visitas-el-pais-que-esta-de-moda-nid12092023"
+    "u": "https://www.somosohlala.com/lifestyle/viajes/guatemala-estas-son-las-6-cosas-que-no-deberias-perderte-si-visitas-el-pais-que-esta-de-moda-nid12092023",
+    "destacada": true
    },
    {
     "t": "Sicilia: qué tenés que saber antes de recorrer esta isla italiana en auto",
-    "u": "https://www.somosohlala.com/lifestyle/viajes/guia-de-sicilia-en-auto-un-roadtrip-por-la-isla-italiana-que-te-va-a-enamorar-nid23052023"
+    "u": "https://www.somosohlala.com/lifestyle/viajes/guia-de-sicilia-en-auto-un-roadtrip-por-la-isla-italiana-que-te-va-a-enamorar-nid23052023",
+    "destacada": false
    },
    {
     "t": "Qué hacer gratis en Nueva York: 8 actividades que no podés perderte si visitás La Gran Manzana",
-    "u": "https://www.somosohlala.com/lifestyle/viajes/que-hacer-gratis-en-nueva-york-8-actividades-que-no-podes-perderte-si-visitas-la-gran-manzana-nid05032023"
+    "u": "https://www.somosohlala.com/lifestyle/viajes/que-hacer-gratis-en-nueva-york-8-actividades-que-no-podes-perderte-si-visitas-la-gran-manzana-nid05032023",
+    "destacada": false
    }
   ]
+ },
+ "marianela": {
+  "nombre": "Marianela Gette Gil",
+  "ig": "@flylikebuttterfly",
+  "ig_url": "https://www.instagram.com/flylikebuttterfly/",
+  "foto": "https://lxmovwgtfdrtkdfoknhu.supabase.co/storage/v1/object/public/viajes/guatemala/1789612600001_mxare.jpg",
+  "bio": "Marianela es la creadora de Flylikestore, una marca ética que conecta la artesanía guatemalteca y argentina a través de accesorios de viaje hechos a mano.\n\nEmprendedora, fotógrafa y viajera, visitó más de 50 países y encontró en Guatemala, en 2020, mucho más que un destino: un territorio de aprendizaje, colaboración y comunidad al que regresa año tras año.\n\nGracias a Flylikestore, ha tejido vínculos reales con mujeres artesanas y sus familias, trabajando juntas para preservar técnicas ancestrales y generar un impacto consciente.\n\nAdemás, crea contenido para marcas, oficinas de turismo y hoteles, y colabora como periodista de viajes en la revista Ohlalá!."
  }
 }
